@@ -240,7 +240,7 @@ key you pasted there is stored for *PLGrid Forge (Cyfronet)*, and the plugin
 reads it from there.
 
 **If not:** get a key as in
-[page 4, step 1](04-configure-llmlab-api-key.md#step-1-get-an-api-key). Then
+[page 4, step 1](04-configure-llmlab-api-key.md#step-1-get-your-api-key). Then
 start opencode and paste the key as in
 [page 4, step 2](04-configure-llmlab-api-key.md#step-2-give-the-key-to-opencode):
 type `/connect`, search for `cyfron`, click **PLGrid Forge (Cyfronet)**,

@@ -1,21 +1,23 @@
 # 4. Configure opencode for llmlab, part 2: the API key
 
 After [part 1](03-configure-llmlab-endpoint.md), opencode knows where llmlab is.
-Now it needs your **API key**, so that llmlab lets it in and bills your grant.
+Now it needs your **API key**, so that llmlab lets it in.
 
 llmlab (PLGrid Forge) runs large language models on the PLGrid supercomputers
 at ACK Cyfronet, <https://llmlab.plgrid.pl>. Your prompts and data are processed
 in Poland, on PLGrid hardware, and not by a commercial cloud.
 
 - Usage is paid in **credits** from a PLGrid **grant**. The more text the model
-  reads and writes, the more credits it uses.
+  reads and writes, the more credits it uses. For this training, the trainers
+  give you a key on the training grant: you do **not** need a PLGrid account.
 - PLGrid administrators cannot see your prompts or the answers.
 
 ## An API key, never your password
 
 > [!CAUTION]
-> Never give opencode, or any program, script or settings file, your **PLGrid
-> password**. Use an **API key**, made only for this purpose.
+> Never give opencode, or any program, script or settings file, a
+> **password** (for example your PLGrid password, if you have one). Use an
+> **API key**, made only for this purpose.
 
 An **API key** is a long secret string that lets a program (here, opencode) use
 one service on your behalf. Unlike your password, it opens only llmlab, has an
@@ -46,12 +48,27 @@ minutes anyway: it is the cheapest insurance you will ever buy.
 
 </details>
 
-## Step 1. Get an API key
+## Step 1. Get your API key
 
-You need a PLGrid account and membership in a team with a **grant** that has LLM
-credits. Ask the training organisers which grant to use.
+The trainers send you a personal llmlab API key before the training, for
+example by email. You do not need a PLGrid account or a grant.
 
-### 1a. Activate the llmlab service
+- The key starts with `plg-` and is about 45 characters long.
+- It works only for the training: it has an expiry date and a credit limit.
+- Keep it to yourself: do not forward the email, post the key in a chat, or
+  save it in a file inside a project folder.
+
+Did not get a key? Ask the trainers, before or at the start of the training.
+
+<details>
+<summary>Going further: have a PLGrid account? Create your own key</summary>
+
+With a [PLGrid](https://plgrid.pl/) account and a grant with LLM credits, you
+can create keys yourself: for this training, and later for your own research.
+Researchers at Polish scientific institutions can get a PLGrid account free of
+charge at <https://portal.plgrid.pl>.
+
+#### 1a. Activate the llmlab service
 
 Go to <https://portal.plgrid.pl/services/111> and log in with your PLGrid
 account. This is the service *Access to Large Language Models at the Cyfronet
@@ -62,14 +79,14 @@ you still see **Activate**, try again later. Do not click **Deactivate**.
 
 <img src="images/04-key-1-portal-service.png" alt="PLGrid portal: the service Access to Large Language Models at the Cyfronet centre, marked Active" width="700">
 
-### 1b. Log in to llmlab
+#### 1b. Log in to llmlab
 
 Go to <https://llmlab.plgrid.pl> and click **Log in to the service**. Log in
 with your PLGrid account.
 
 <img src="images/04-key-2-llmlab-home.png" alt="LLM-Lab home page with the button Log in to the service and the list of available models" width="700">
 
-### 1c. Choose your grant
+#### 1c. Choose your grant
 
 You land on **Grants**, the list of your active grants. Each shows the credits
 used and the total, here 6,052 of 10,000. Click **Generate API Key** next to the
@@ -81,7 +98,7 @@ On the next page, **Actions**, click **Generate**.
 
 <img src="images/04-key-4-grant-actions.png" alt="Grant actions page with Generate API Key and the Generate button" width="700">
 
-### 1d. Fill in the form
+#### 1d. Fill in the form
 
 ![Generate API Key form: Name, Expires, Monthly Credits Quota, Total Credits Quota, All grant models](images/04-key-5-generate-form.png)
 
@@ -95,7 +112,7 @@ On the next page, **Actions**, click **Generate**.
 
 Click **Create**.
 
-### 1e. Copy the key now: it is shown only once
+#### 1e. Copy the key now: it is shown only once
 
 > [!IMPORTANT]
 > The key is shown **only once**, right after you click **Create**. When you
@@ -113,7 +130,7 @@ did not create yourself.
 If you lost the key before you used it, nothing is broken: generate a new one,
 and archive the old one in **API Keys** (step 1f).
 
-### 1f. Your keys in the list
+#### 1f. Your keys in the list
 
 Under **API Keys → Active Keys** you see all your keys: name, grant, the first
 characters of the key, the expiry date and the models it can use. The full key is
@@ -122,7 +139,12 @@ stops working.
 
 <img src="images/04-key-7-key-list.png" alt="LLM Lab API Keys page: the key llmlab python lecture, Active, grant plgtraining2026, expiring 2026-11-30, all models" width="700">
 
+</details>
+
 ## Step 2. Give the key to opencode
+
+Used the [Windows one-command setup](03-configure-llmlab-endpoint.md#on-windows-one-command-instead-of-pages-3-and-4)?
+It already stored your key: go to [step 3](#step-3-check-that-it-works).
 
 You paste the key once into opencode. It keeps it for the next times.
 
@@ -207,9 +229,9 @@ help you today?* This answer came from llmlab, and used a few of your credits.
   settings file. Go back to [part 1](03-configure-llmlab-endpoint.md), step 4,
   then quit opencode completely (macOS: **Cmd+Q**) and start it again.
 - *Not authenticated*, *401* or *Unauthorized*: the key is wrong or incomplete.
-  Repeat step 2 and paste the key again. If you lost the key, generate a new one
-  (step 1).
-- *not available for grant*: your grant cannot use DeepSeek. Click the model
+  Repeat step 2 and paste the key again. If you lost the key, ask the trainers
+  for a new one (or, with your own account, generate one: step 1).
+- *not available for grant*: the grant behind your key cannot use DeepSeek. Click the model
   name under the text box and pick **Gemma 4 31B (PLGrid)**. See
   [Which model](05-first-steps.md#which-model).
 

@@ -287,7 +287,7 @@ function Invoke-LlmlabSetup {
 
     # ---- 3. API key ---------------------------------------------------------
     Step 'Your llmlab API key'
-    Say '    Create one at https://llmlab.plgrid.pl (Grants -> Generate API Key), page 4, step 1.'
+    Say '    Use the key the trainers sent you (it starts with plg-). With a PLGrid account you can create one at https://llmlab.plgrid.pl.'
     Say '    Paste it below with Ctrl+V or right-click and press Enter. Nothing appears while you paste: that is normal.'
     Say '    Press Enter without pasting to skip this step (for example, to keep a key stored earlier).'
     $plain = $null

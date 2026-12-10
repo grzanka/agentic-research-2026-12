@@ -656,7 +656,7 @@ typed as 0,61, would pass silently. You are still the scientist.
 
 - **The agent only describes what it would do but does not do it.** Reply
   "Go ahead and do it."
-- **"not available for grant"**: your grant cannot use the default model. See
+- **"not available for grant"**: your key cannot use the default model. See
   [Which model](../01-getting-started/05-first-steps.md#which-model).
 - **`pip` fails with a network or proxy error.** Ask the agent to try again; if it
   keeps failing, skip the plot and do step 10 without it.

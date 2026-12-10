@@ -1,7 +1,9 @@
 # Setup scripts
 
-Scripts that do the setup of pages 3 and 4 in one step. **Draft: not tested on
-Windows yet, and no page links to it yet.**
+Scripts that do the setup of pages 3 and 4 in one step. Page 3 links to it
+([On Windows: one command](../03-configure-llmlab-endpoint.md#on-windows-one-command-instead-of-pages-3-and-4)),
+with the manual steps as fallback. **Not yet tested on a real Windows
+computer.**
 
 | File | What it does |
 |---|---|
