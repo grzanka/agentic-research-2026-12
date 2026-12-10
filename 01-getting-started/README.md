@@ -2,7 +2,7 @@
 
 Background and setup. Read the pages in order, then go to the
 [exercises](../02-exercises/README.md). Pages 2–4 are things to do once, on your own
-computer, before the first lecture.
+computer, before the training.
 
 | # | Page | What you do there |
 |---|---|---|
@@ -13,6 +13,7 @@ computer, before the first lecture.
 | 5 | [First steps in opencode](05-first-steps.md) | Open a project folder, ask a question; models and good habits |
 | 6 | [Optional: opencode and Claude Code](06-opencode-vs-claude-code.md) | Read after the exercises: how opencode compares with Claude Code |
 | 7 | [For experts: other ways to set up](07-for-experts.md) | Optional: where settings and key are stored, key as an environment variable, testing the key with `curl`, the terminal version |
+| 8 | [Optional: set up llmlab with the PLGrid plugin](08-plgrid-plugin.md) | If you have Git: instead of page 3's file, a Cyfronet plugin that fetches the llmlab model list by itself |
 
 Screenshots used on these pages are in [`images/`](images/README.md). The
 settings file that page 3 downloads is in [`config/`](config/README.md).

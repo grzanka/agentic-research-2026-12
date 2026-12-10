@@ -328,4 +328,4 @@ opencode run "summarise data.csv"
 
 ---
 
-← Previous: [6. Optional: opencode and Claude Code](06-opencode-vs-claude-code.md) · [Overview](README.md)
+← Previous: [6. Optional: opencode and Claude Code](06-opencode-vs-claude-code.md) · [Overview](README.md) · Next: [8. Optional: the PLGrid plugin](08-plgrid-plugin.md) →

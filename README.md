@@ -54,6 +54,7 @@ The folders are numbered in the order you use them.
    5. [First steps in opencode](01-getting-started/05-first-steps.md)
    6. [opencode and Claude Code](01-getting-started/06-opencode-vs-claude-code.md)
    7. [For experts: other ways to set up](01-getting-started/07-for-experts.md)
+   8. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/08-plgrid-plugin.md)
 2. [`02-exercises/`](02-exercises/README.md) — hands-on tasks with copy-paste prompts:
    0. [Before the exercises: check that Python is installed](02-exercises/00-prerequisites.md)
    1. [Before each exercise: create a project folder](02-exercises/01-project-folder.md)

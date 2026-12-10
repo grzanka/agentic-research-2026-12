@@ -4,6 +4,11 @@ opencode must know where llmlab is and which models it has. The app has no
 screen for this. Instead, you download a small ready-made settings file,
 `opencode.json`, into opencode's settings folder. You do not need Git.
 
+> [!TIP]
+> Have Git installed? You can use the
+> [PLGrid plugin](08-plgrid-plugin.md) instead of this page. It fetches the
+> list of llmlab models by itself, so new models show up without a new file.
+
 At the end of this page, llmlab shows up in opencode, but does not work yet:
 it still needs your API key ([part 2](04-configure-llmlab-api-key.md)).
 
