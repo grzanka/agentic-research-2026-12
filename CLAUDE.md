@@ -1,29 +1,38 @@
 # Guidelines for creating content in this repo
 
-This repo holds lecture materials on **agentic coding for data analysis**, using
-**opencode** and **llmlab at Cyfronet**. The course is for PhD students of the
-KISD doctoral school.
+This repo holds materials for a one-day hands-on training, **Agentic Coding for
+Research**, using **opencode** and **llmlab at Cyfronet**. It takes place on
+16 December 2026 at the Faculty of Physics, University of Warsaw. The materials
+started as a copy of the KISD lectures (`kisd-2026-agents-coding`) and are
+adapted for this audience.
 
 ## 1. Audience
 
-The audience is mixed, and the range is wide:
+Researchers who already write some code or analyse data: mostly physicists,
+plus chemists, biologists and geoscientists from Warsaw institutes. The range:
 
-- Some participants have only basic MS Office-level computer skills. Most of them
-  use **Windows**.
-- Some are experienced programmers who code daily or work part time in software houses.
+- Most do computational work regularly: Python, C++, ROOT, MATLAB, R,
+  simulations, often on Linux or a computing cluster. Many use Git.
+- About one in five are lab researchers who mostly use GUI tools and rarely open
+  a terminal.
+- Expect a mix of **Windows, macOS and Linux** laptops, with a larger share of
+  macOS and Linux than in a typical doctoral-school course.
 
 Write so that both groups are served:
 
-- **Assume no prior terminal, Git, or Python experience** in the main path. Say
-  what a terminal is, where to open it on Windows, and what a successful result
-  looks like.
-- **Do not talk down to experienced readers.** Keep the main path short. Put
-  background in collapsible "Explain" sections and extras in "Going further"
-  sections, so experts can skip the basics and beginners can open them.
-- **Windows first.** Give Windows instructions as the default (PowerShell or
-  Windows Terminal; mention WSL only as an option). Add Linux/macOS variants
-  beside them, not instead of them.
-- Define jargon on first use (agent, token, prompt, shell, repo, environment).
+- **The main path uses the opencode desktop app (GUI)**, not the terminal
+  interface. Keep terminal steps few, and say where to open the terminal on each
+  system.
+- **Do not explain basics in the main path.** Keep it short. Put background
+  (what a terminal is, what PATH is, what a virtual environment is) in
+  collapsible "Explain" sections and extras in "Going further" sections, so
+  experienced readers can skip them and the others can open them.
+- **Treat Windows, macOS and Linux as equals.** Where steps differ, give each
+  system its own clearly labelled variant (for example a small table, or one
+  short subsection per system), in the order Windows, macOS, Linux. Do not hide
+  macOS and Linux in a footnote. On Windows use PowerShell (WSL only as an
+  option); on macOS the Terminal app with zsh; on Linux bash.
+- Define jargon on first use (agent, token, prompt, repo, environment).
 - State the expected output after each step, so a beginner can tell whether it worked.
 - Say what to do when a step fails: the most common errors and their fixes.
 
@@ -52,13 +61,13 @@ Example of the right form:
 Create the project folder:
 
 ```powershell
-mkdir kisd-demo
+mkdir research-demo
 ```
 
 Go into it:
 
 ```powershell
-cd kisd-demo
+cd research-demo
 ```
 
 ## 3. Folder READMEs

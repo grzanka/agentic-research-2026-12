@@ -9,9 +9,9 @@ to limit that. You see the current project under the text box; right after
 installing it is **Default Project**.
 
 For real work, use a separate folder for each task: one project = one folder.
-Click the project name under the text box (or press **Ctrl+Shift+O**), then
-**Add project**, and choose or create your folder. The exercises show this
-step by step, with pictures:
+Click the project name under the text box (or press **Ctrl+Shift+O**; macOS:
+**Cmd+Shift+O**), then **Add project**, and choose or create your folder. The
+exercises show this step by step, with pictures:
 [Create a project folder](../02-exercises/01-project-folder.md).
 
 ## Ask the first question
@@ -29,7 +29,7 @@ folder it says that the folder is empty.
 Useful keys and commands in the text box (type `/` to see them all):
 
 - `/model`: pick another model. The same as clicking the model name under the
-  text box, or pressing **Ctrl+'**.
+  text box, or pressing **Ctrl+'** (macOS: **Cmd+'**).
 - `/init`: let the agent write an `AGENTS.md` that describes your project. opencode
   reads this file at the start of every session.
 - `/undo`: take back the last message and its file changes.

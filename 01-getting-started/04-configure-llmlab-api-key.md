@@ -18,12 +18,19 @@ in Poland, on PLGrid hardware, and not by a commercial cloud.
 > password**. Use an **API key**, made only for this purpose.
 
 An **API key** is a long secret string that lets a program (here, opencode) use
-one service on your behalf. It is not the same as your password:
+one service on your behalf. Unlike your password, it opens only llmlab, has an
+expiry date and a credit limit, and you can archive it in a minute if it leaks.
+
+Also: never paste the key into the opencode chat. Everything you type there is
+sent to the model.
+
+<details>
+<summary>Explain: why a key and not the password</summary>
 
 | | Your PLGrid password | An API key |
 |---|---|---|
 | What it opens | Everything: the PLGrid portal, your grants, the supercomputers, your files there | One service only: llmlab |
-| How many | One | As many as you like: one per project, per computer, per course |
+| How many | One | As many as you like: one per project, per computer, per training |
 | How long it works | Until you change it | Until the expiry date you set |
 | Spending limit | None | A credit quota you set |
 | If it leaks | Someone controls your whole account, in your name; you change the password everywhere | You archive that one key in a minute; the others keep working |
@@ -37,13 +44,12 @@ grant and your data.
 Saving your password once would be quicker than making keys. Take the extra five
 minutes anyway: it is the cheapest insurance you will ever buy.
 
-Also: never paste the key into the opencode chat. Everything you type there is
-sent to the model.
+</details>
 
 ## Step 1. Get an API key
 
 You need a PLGrid account and membership in a team with a **grant** that has LLM
-credits. Ask the course organisers which grant to use.
+credits. Ask the training organisers which grant to use.
 
 ### 1a. Activate the llmlab service
 
@@ -67,7 +73,7 @@ with your PLGrid account.
 
 You land on **Grants**, the list of your active grants. Each shows the credits
 used and the total, here 6,052 of 10,000. Click **Generate API Key** next to the
-course grant.
+training grant.
 
 <img src="images/04-key-3-grants.png" alt="LLM Lab Grants page: grant plgtraining2026 with credits and the Generate API Key button" width="700">
 
@@ -81,8 +87,8 @@ On the next page, **Actions**, click **Generate**.
 
 | Field | What to enter |
 |---|---|
-| **Name** | What the key is for, for example `kisd course, my laptop`. You will see it in the list of keys. |
-| **Expires** | A date soon after the course ends. An empty field means the key never expires: avoid that. |
+| **Name** | What the key is for, for example `FUW training, my laptop`. You will see it in the list of keys. |
+| **Expires** | A date soon after the training ends. An empty field means the key never expires: avoid that. |
 | **Monthly Credits Quota** | The most this key may spend per month. An agent can use many credits quickly; the quota protects you if the key leaks or a session runs away. |
 | **Total Credits Quota** | The most this key may spend in total. Optional. |
 | **All grant models** | Leave it ticked. |
@@ -122,9 +128,16 @@ You paste the key once into opencode. It keeps it for the next times.
 
 ### 2a. Start a new session
 
-If opencode is not running, start it: press the **Windows** key, type
-`opencode`, and press **Enter**. Then start a new, empty session: click the
-**+** at the top of the window (or press **Ctrl+T**).
+If opencode is not running, start it:
+
+| System | How to start opencode |
+|---|---|
+| Windows | Press the **Windows** key, type `opencode`, press **Enter** |
+| macOS | Press **Cmd+Space**, type `opencode`, press **Enter** (or open it from Launchpad) |
+| Linux | Open it from the application menu |
+
+Then start a new, empty session: click the **+** at the top of the window (or
+press **Ctrl+T**; macOS: **Cmd+T**).
 
 ![The + button at the top of the opencode window, with the tooltip "New session"](images/04-key-8-new-session.png)
 
@@ -155,8 +168,8 @@ key.
 
 ![Connect PLGrid Forge (Cyfronet) window with an empty API key field and a Continue button](images/04-key-12-key-field.png)
 
-Click the field, paste your key with **Ctrl+V**, and click **Continue**. The
-key starts with `plg-`. In the picture below most of it is hidden; yours is
+Click the field, paste your key with **Ctrl+V** (macOS: **Cmd+V**), and click
+**Continue**. The key starts with `plg-`. In the picture below most of it is hidden; yours is
 shown in full.
 
 ![The same window with a key starting with plg- pasted; most of the key is hidden in this picture](images/04-key-13-key-pasted.png)
@@ -192,7 +205,7 @@ help you today?* This answer came from llmlab, and used a few of your credits.
 
 - **PLGrid Forge (Cyfronet)** is not found in step 2c: opencode did not read the
   settings file. Go back to [part 1](03-configure-llmlab-endpoint.md), step 4,
-  then close opencode completely and start it again.
+  then quit opencode completely (macOS: **Cmd+Q**) and start it again.
 - *Not authenticated*, *401* or *Unauthorized*: the key is wrong or incomplete.
   Repeat step 2 and paste the key again. If you lost the key, generate a new one
   (step 1).
