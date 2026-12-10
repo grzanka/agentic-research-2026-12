@@ -40,7 +40,7 @@ Two lessons from it:
 
 ### A1. Create the project folder
 
-Create the folder `kisd-myproject` and open it in opencode, as in
+Create the folder `research-myproject` and open it in opencode, as in
 [Create a project folder](01-project-folder.md). Do **not** put your data in
 it yet.
 
@@ -48,7 +48,7 @@ it yet.
 
 ```text
 Download this file into the project folder as AGENTS.md:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/interview/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/interview/AGENTS.md
 Then show me its content. Do nothing else.
 ```
 

@@ -8,9 +8,9 @@ need to tell them apart: which facts were **checked**, and which were only
 
 This page has two parts: a **demo**, in which the lecturer shows how a real
 research project keeps its facts (with Claude Code), and an **exercise**, in
-which you do the same, small, for the Galton facts in your `kisd-wiki`.
+which you do the same, small, for the Galton facts in your `research-wiki`.
 
-- You need: [Exercise 8](10-wiki.md) done, in the folder `kisd-wiki`.
+- You need: [Exercise 8](10-wiki.md) done, in the folder `research-wiki`.
 - Time: 15 minutes demo, 25 minutes exercise.
 - You learn: the order of sources, the labels *basis* and *checked*, why a
   document is not a check, what to do when sources disagree, and generated
@@ -51,7 +51,7 @@ are data, not prose.
 
 ## Part B: exercise, the Galton facts
 
-Open the project `kisd-wiki` in opencode and start a new session.
+Open the project `research-wiki` in opencode and start a new session.
 
 ### B1. Add the rules
 

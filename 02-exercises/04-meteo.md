@@ -32,7 +32,7 @@ The agent does this for you, because the rules in `AGENTS.md` say so.
 So that 30 people do not download 1,000 files each from a small institute's
 server at the same time, we keep an unchanged copy of the whole archive as one
 ZIP file (16 MB) in this course's
-[GitHub release](https://github.com/grzanka/kisd-2026-agents-coding/releases/tag/data-gig-meteo-2006-2026).
+[GitHub release](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026).
 
 </details>
 
@@ -40,7 +40,7 @@ ZIP file (16 MB) in this course's
 
 ### A1. Create the project folder
 
-Create the folder `kisd-meteo` and open it in opencode, as in
+Create the folder `research-meteo` and open it in opencode, as in
 [Create a project folder](01-project-folder.md).
 
 ### A2. Get the rules file
@@ -49,7 +49,7 @@ Paste this prompt. The long address must stay on one line:
 
 ```text
 Download this file into the project folder as AGENTS.md:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/meteo/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/meteo/AGENTS.md
 Then show me its content. Do nothing else.
 ```
 
@@ -81,7 +81,7 @@ the right panel, **Open file**), and start another new session.
 ```text
 We will analyse the weather data of the GIG station in Katowice, 2006-2026.
 The whole archive is one ZIP file:
-https://github.com/grzanka/kisd-2026-agents-coding/releases/download/data-gig-meteo-2006-2026/gig-meteo-2006-2026.zip
+https://github.com/grzanka/agentic-research-2026-12/releases/download/data-gig-meteo-2006-2026/gig-meteo-2006-2026.zip
 Plan how to download it, unpack it into data/raw,
 check the files, and combine them into one clean table.
 Do not download or run anything yet.
@@ -433,7 +433,7 @@ In which file and on which line is the 90% threshold set?
 Do not change it. Just tell me.
 ```
 
-Open that file in Notepad (in File Explorer, go to your `kisd-meteo` folder,
+Open that file in Notepad (in File Explorer, go to your `research-meteo` folder,
 right-click the file, **Open with**, **Notepad**). Change `90` to `80`, and save.
 Predict: more humid hours or fewer? Then:
 
@@ -530,8 +530,8 @@ No prompt here. Answer on paper, or explain to your neighbour:
   questions). It did not read `AGENTS.md`: start a new session.
 - **The download fails.** Ask the agent to try again. If the network blocks
   GitHub, download the ZIP in your browser from the
-  [release page](https://github.com/grzanka/kisd-2026-agents-coding/releases/tag/data-gig-meteo-2006-2026),
-  put it into your `kisd-meteo` folder, and tell the agent where it is.
+  [release page](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026),
+  put it into your `research-meteo` folder, and tell the agent where it is.
 - **`pip install pyarrow` fails.** Ask the agent to use `polars` instead of
   `pandas` and `pyarrow`. It also writes Parquet files.
 - **The agent tries to read the whole CSV into the conversation.** Stop it

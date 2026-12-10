@@ -100,7 +100,7 @@ Expected result:
 **Windows** (PowerShell):
 
 ```powershell
-curl.exe -fLo "$HOME\.config\opencode\opencode.json" https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/01-getting-started/config/opencode.json
+curl.exe -fLo "$HOME\.config\opencode\opencode.json" https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/config/opencode.json
 ```
 
 Type `curl.exe`, not `curl`: in Windows PowerShell, `curl` is a different
@@ -109,13 +109,13 @@ command. `curl.exe` is part of Windows 10 (since 2018) and Windows 11.
 **macOS** (Terminal, zsh):
 
 ```bash
-curl -fLo ~/.config/opencode/opencode.json https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/01-getting-started/config/opencode.json
+curl -fLo ~/.config/opencode/opencode.json https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/config/opencode.json
 ```
 
 **Linux** (bash):
 
 ```bash
-curl -fLo ~/.config/opencode/opencode.json https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/01-getting-started/config/opencode.json
+curl -fLo ~/.config/opencode/opencode.json https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/config/opencode.json
 ```
 
 Expected result, on all three systems: a small progress table. The first
@@ -162,7 +162,7 @@ All systems:
   PowerShell download command instead. It works on every Windows:
 
   ```powershell
-  Invoke-WebRequest -Uri "https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/01-getting-started/config/opencode.json" -OutFile "$HOME\.config\opencode\opencode.json"
+  Invoke-WebRequest -Uri "https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/config/opencode.json" -OutFile "$HOME\.config\opencode\opencode.json"
   ```
 
   Expected result: no output, the cursor just returns.
@@ -199,7 +199,7 @@ All systems:
   Or use `wget`, which many systems have instead:
 
   ```bash
-  wget -O ~/.config/opencode/opencode.json https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/01-getting-started/config/opencode.json
+  wget -O ~/.config/opencode/opencode.json https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/config/opencode.json
   ```
 
 </details>

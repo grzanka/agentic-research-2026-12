@@ -10,6 +10,6 @@ do not need to open them here; the agent downloads them for you.
 The photo is not in this repository. The exercise downloads an unchanged copy
 of [Robbins NC Clock](https://commons.wikimedia.org/wiki/File:Robbins_NC_Clock.jpg)
 (Wikimedia Commons, photo by Jayron32, licence CC BY-SA 4.0) from the release
-[GIG Katowice weather data 2006-2026](https://github.com/grzanka/kisd-2026-agents-coding/releases/tag/data-gig-meteo-2006-2026).
+[GIG Katowice weather data 2006-2026](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026).
 
 [← Back to the exercises](../README.md) · [Main README](../../README.md)

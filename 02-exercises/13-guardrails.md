@@ -9,10 +9,10 @@ source", "never edit a generated file". Those can be turned into a **check**:
 a small program that runs, and fails when a rule is broken.
 
 This page has a **demo** (the lecturer, with Claude Code, on a real research
-project) and an **exercise** (you, with opencode, in `kisd-wiki`).
+project) and an **exercise** (you, with opencode, in `research-wiki`).
 
 - You need: [Exercise 8](10-wiki.md) and [Exercise 9](11-registry.md) done,
-  in the folder `kisd-wiki`.
+  in the folder `research-wiki`.
 - Time: 15 minutes demo, 25 minutes exercise.
 - You learn: three levels of rules (request, permission, check), turning a
   rule into a script, and what makes a check run without the model.
@@ -67,7 +67,7 @@ The lecturer opens the research repository of
 
 ## Part B: exercise, a check for your wiki
 
-Open the project `kisd-wiki` in opencode and start a new session.
+Open the project `research-wiki` in opencode and start a new session.
 
 ### B1. Write the check
 

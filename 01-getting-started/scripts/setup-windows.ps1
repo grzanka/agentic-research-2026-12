@@ -1,4 +1,4 @@
-# setup-windows.ps1 -- DRAFT, not published, not tested on Windows yet. The raw URLs work only once this repo is public.
+# setup-windows.ps1 -- DRAFT, not published, not tested on Windows yet.
 #
 # One-command setup of the opencode desktop app for llmlab (PLGrid Forge,
 # Cyfronet) on Windows. It replaces pages 3 and 4 (step 2) of the training.

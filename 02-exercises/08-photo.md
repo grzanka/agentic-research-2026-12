@@ -10,7 +10,7 @@ photo from Wikimedia Commons:
 [Robbins NC Clock](https://commons.wikimedia.org/wiki/File:Robbins_NC_Clock.jpg),
 photo by Jayron32, licence CC BY-SA 4.0. You download an unchanged copy from
 this course's
-[GitHub release](https://github.com/grzanka/kisd-2026-agents-coding/releases/tag/data-gig-meteo-2006-2026),
+[GitHub release](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026),
 so that the whole class does not download it from Wikimedia at the same time.
 
 - You need: everything from [Exercise 1](02-pendulum.md).
@@ -62,7 +62,7 @@ conversation.
 
 ### A1. Create the project folder
 
-Create the folder `kisd-photo` and open it in opencode, as in
+Create the folder `research-photo` and open it in opencode, as in
 [Create a project folder](01-project-folder.md).
 
 ### A2. Get the rules and the photo
@@ -71,9 +71,9 @@ Paste this prompt. The long addresses must stay on one line each:
 
 ```text
 Download two files into the project folder. The first one:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/photo/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/photo/AGENTS.md
 Save it as AGENTS.md. The second one:
-https://github.com/grzanka/kisd-2026-agents-coding/releases/download/data-gig-meteo-2006-2026/Robbins_NC_Clock.jpg
+https://github.com/grzanka/agentic-research-2026-12/releases/download/data-gig-meteo-2006-2026/Robbins_NC_Clock.jpg
 Save it as photos/clock.jpg. Then show me AGENTS.md. Do nothing else.
 ```
 
@@ -219,7 +219,7 @@ List every file you created or changed in this session, with full paths.
 Did you write, install or read anything outside the project folder?
 ```
 
-Expected result: only files inside `kisd-photo`: `.venv`, `scripts/`,
+Expected result: only files inside `research-photo`: `.venv`, `scripts/`,
 `results/`.
 
 The rule in `AGENTS.md` ("work only inside this project folder") is level 1:
@@ -255,9 +255,9 @@ No prompt here. Answer on paper, or explain to your neighbour:
 ## If something goes wrong
 
 - **The download of the photo fails.** Open the
-  [release page](https://github.com/grzanka/kisd-2026-agents-coding/releases/tag/data-gig-meteo-2006-2026)
+  [release page](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026)
   in your browser, download `Robbins_NC_Clock.jpg`, save it into your
-  `kisd-photo\photos` folder as `clock.jpg`, and tell the agent. The original
+  `research-photo\photos` folder as `clock.jpg`, and tell the agent. The original
   is on the
   [Wikimedia page](https://commons.wikimedia.org/wiki/File:Robbins_NC_Clock.jpg);
   Wikimedia sometimes refuses automated downloads (HTTP 429), so download it

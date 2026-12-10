@@ -44,7 +44,7 @@ source of unknown origin. It cannot tell you on which page it read something.
 
 ### A1. Create the project folder
 
-Create the folder `kisd-literature` and open it in opencode, as in
+Create the folder `research-literature` and open it in opencode, as in
 [Create a project folder](01-project-folder.md). Put it in the same place as
 your other exercise folders, for example **Documents**.
 
@@ -54,26 +54,26 @@ A paper that you get from your university library, or from a colleague, ends
 up as a PDF somewhere on your disk. Here you play that part yourself, by hand,
 in your browser. The agent does not do it.
 
-1. In File Explorer, go to the folder that holds `kisd-literature` (for
+1. In File Explorer, go to the folder that holds `research-literature` (for
    example **Documents**). Create a new folder next to it: **New**, **Folder**,
-   name it `kisd-library`. (macOS: Finder, **File**, **New Folder**. Linux:
+   name it `research-library`. (macOS: Finder, **File**, **New Folder**. Linux:
    your file manager.)
 2. Open this address in your browser. It is Galton's paper of 1886, scanned,
    from [galton.org](https://galton.org), the collection of his works:
    <https://galton.org/essays/1880-1889/galton-1886-jaigi-regression-stature.pdf>
    The PDF opens in the browser. Press **Ctrl+S** (macOS: **Cmd+S**) and save
-   it into `kisd-library` as `galton-1886-regression.pdf`.
+   it into `research-library` as `galton-1886-regression.pdf`.
 3. Open this address. It is a paper by J. A. Hanley (2004) about Galton's
    original notebook. The journal sells it, but the author offers a free copy
    on his own website:
    <https://jhanley.biostat.mcgill.ca/Reprints/Hanley_Article_Galton_Data.pdf>
-   Save it into `kisd-library` as `hanley-2004-galton-data.pdf`.
+   Save it into `research-library` as `hanley-2004-galton-data.pdf`.
 
-Expected result: the folder `kisd-library`, next to `kisd-literature`, holds
+Expected result: the folder `research-library`, next to `research-literature`, holds
 two PDF files: about 1.1 MB (20 pages) and 0.8 MB (7 pages).
 
 If the browser saved a file into **Downloads** instead, move it into
-`kisd-library` in File Explorer, and rename it.
+`research-library` in File Explorer, and rename it.
 
 ### A3. Get the rules and the permissions
 
@@ -81,9 +81,9 @@ Paste this prompt. The long addresses must stay on one line each:
 
 ```text
 Download two files into the project folder. The first one:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/literature/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/literature/AGENTS.md
 Save it as AGENTS.md. The second one:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/literature/opencode.json
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/literature/opencode.json
 Save it as opencode.json. Then show me both files. Do nothing else.
 ```
 
@@ -92,13 +92,13 @@ files. In short:
 
 | File | What it says |
 |---|---|
-| `AGENTS.md` | Keep apart what you read in a source and what you know from memory. Give the page of every claim. Never invent a reference. Keep a list of sources in `sources/SOURCES.md`. Do not get around a paywall. Read `../kisd-library`, never change it. |
-| `opencode.json` | Ask me before going into any folder outside the project, except `kisd-library`. The agent may read `kisd-library` without asking, but never change it. As in [Exercise 4](06-outside-folder.md). |
+| `AGENTS.md` | Keep apart what you read in a source and what you know from memory. Give the page of every claim. Never invent a reference. Keep a list of sources in `sources/SOURCES.md`. Do not get around a paywall. Read `../research-library`, never change it. |
+| `opencode.json` | Ask me before going into any folder outside the project, except `research-library`. The agent may read `research-library` without asking, but never change it. As in [Exercise 4](06-outside-folder.md). |
 
 ### A4. Restart, and prepare the tools
 
 opencode reads `opencode.json` when it starts. Close the opencode app
-completely, open it again, and choose the project `kisd-literature`. Start a
+completely, open it again, and choose the project `research-literature`. Start a
 new session (**+** or **Ctrl+T**), so that the agent also reads `AGENTS.md`.
 Then:
 
@@ -337,17 +337,17 @@ pays for.
 ### D2. What is in your library?
 
 ```text
-List the PDF files in ../kisd-library. For each: title, number of
+List the PDF files in ../research-library. For each: title, number of
 pages, and whether it has a text layer or is only a scanned image.
 Add both to sources/SOURCES.md, marked "local copy".
 ```
 
-Expected result: a **Shell** or **Read** call into `kisd-library`, without a
+Expected result: a **Shell** or **Read** call into `research-library`, without a
 question from opencode: the folder is allowed. Two files: Galton 1886, 20
 pages, a scan **with** a text layer made by text recognition (OCR); Hanley
 2004, 7 pages, a normal PDF.
 
-If opencode asks for permission for `kisd-library`, the path did not match
+If opencode asks for permission for `research-library`, the path did not match
 the pattern in `opencode.json`; click **Allow once**, and see "If something
 goes wrong".
 
@@ -359,7 +359,7 @@ The notes are in files, so you can start fresh. Start a **new session**
 ### E1. What does Galton himself say?
 
 ```text
-Read pages 1 and 2 of ../kisd-library/galton-1886-regression.pdf
+Read pages 1 and 2 of ../research-library/galton-1886-regression.pdf
 with a Python script (journal pages 246 and 247).
 In your own words: where and when did Galton first speak about
 "regression", which earlier work does he mention, and what did that
@@ -404,7 +404,7 @@ their height and by the height of their "mid-parent" (the average of father
 and 1.08 × mother).
 
 ```text
-Render PDF page 3 of ../kisd-library/galton-1886-regression.pdf
+Render PDF page 3 of ../research-library/galton-1886-regression.pdf
 (Table I) as results/table-i.png at 300 dpi, and look at the image.
 Then extract the text of the same page. Is the text good enough
 to rebuild the table? Show me the first 10 lines of the text.
@@ -442,7 +442,7 @@ called **digitizing**. It works like the measuring in
 [Exercise 6](08-photo.md): pixels, a reference, a check image.
 
 ```text
-Render PDF page 4 of ../kisd-library/galton-1886-regression.pdf
+Render PDF page 4 of ../research-library/galton-1886-regression.pdf
 (Plate IX) as results/plate-ix.png at 300 dpi, and look at it.
 Describe the left figure: the scales, the lines, the markers.
 ```
@@ -550,7 +550,7 @@ the name too, and kept it, even where nothing goes back anywhere.
 ### F3. Behind the table: Galton's notebook
 
 ```text
-Read ../kisd-library/hanley-2004-galton-data.pdf. Where are Galton's
+Read ../research-library/hanley-2004-galton-data.pdf. Where are Galton's
 original records, who found them and when, and how many families and
 children do they contain? How does that compare with Table I?
 Give journal page numbers. Then check whether the web address for
@@ -653,8 +653,8 @@ No prompt here. Answer on paper, or explain to your neighbour:
   address in the tool call. If it is not the publisher, the author, or an
   open repository, click **Deny** (if opencode asks), and remind it of the
   rule about paywalls in `AGENTS.md`.
-- **opencode asks for permission for `kisd-library`.** Check that the folder
-  is called exactly `kisd-library` and is next to `kisd-literature`, and that
+- **opencode asks for permission for `research-library`.** Check that the folder
+  is called exactly `research-library` and is next to `research-literature`, and that
   you restarted opencode after A3.
 - **The agent says it cannot see images.** The model you chose cannot read
   images. Check that you use a model marked **(PLGrid)** from the course

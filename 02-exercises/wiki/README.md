@@ -1,7 +1,7 @@
 # Files for exercises 8 to 11
 
 Files that [Exercise 8](../10-wiki.md) downloads into the project folder
-`kisd-wiki`. Exercises 9 to 11 continue in the same folder. You do not need to
+`research-wiki`. Exercises 9 to 11 continue in the same folder. You do not need to
 open them here; the agent downloads them for you.
 
 | File | What it is |

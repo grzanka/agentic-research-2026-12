@@ -71,10 +71,10 @@ then approve it.
 
 ## Before you start: open the project
 
-Create the folder `kisd-pendulum` and open it as the project in opencode, as in
+Create the folder `research-pendulum` and open it as the project in opencode, as in
 [Before each exercise: create a project folder](01-project-folder.md).
 
-Expected result: under the text box you see the project `kisd-pendulum`, and the
+Expected result: under the text box you see the project `research-pendulum`, and the
 model **PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid)**.
 
 ## Step 1: A plain question (chat mode)
@@ -139,7 +139,7 @@ On Windows the agent may report *"Python was not found; run without arguments to
 install from the Microsoft Store"*. Close the opencode window and follow
 [Before the exercises: check that Python is installed](00-prerequisites.md).
 Then start the opencode app again. If the project under the text box is not
-`kisd-pendulum`, click it and choose `kisd-pendulum` from the list. Repeat this
+`research-pendulum`, click it and choose `research-pendulum` from the list. Repeat this
 step.
 
 </details>
@@ -222,7 +222,7 @@ in English CSV files, so it splits the Polish decimal commas instead of the
 semicolons. Your own analysis must not make the same mistake. Watch whether the
 agent's script does in step 4.
 
-You can also open the file in File Explorer: go to your `kisd-pendulum` folder
+You can also open the file in File Explorer: go to your `research-pendulum` folder
 and open `pendulum.csv` in Notepad.
 
 ## Step 4: Analyse (`Write` + `Shell` + the loop)
@@ -522,7 +522,7 @@ credits. The plot was already visible after step 8; this step was not needed,
 but now you know where to find it.
 
 In the right panel, the zoom buttons at the bottom right make the plot larger.
-You can also open `pendulum.png` from File Explorer, in your `kisd-pendulum`
+You can also open `pendulum.png` from File Explorer, in your `research-pendulum`
 folder.
 
 

@@ -43,7 +43,7 @@ commands; **Explore** can only read and search. You can also define your own
 
 ### A1. Create the project folder
 
-Create the folder `kisd-parallel` and open it in opencode, as in
+Create the folder `research-parallel` and open it in opencode, as in
 [Create a project folder](01-project-folder.md).
 
 ### A2. Get the rules and the data
@@ -52,9 +52,9 @@ Paste this prompt. The long addresses must stay on one line each:
 
 ```text
 Download two files into the project folder. The first one:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/parallel/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/parallel/AGENTS.md
 Save it as AGENTS.md. The second one:
-https://github.com/grzanka/kisd-2026-agents-coding/releases/download/data-gig-meteo-2006-2026/meteo.parquet
+https://github.com/grzanka/agentic-research-2026-12/releases/download/data-gig-meteo-2006-2026/meteo.parquet
 Save it as data/meteo.parquet. Then show me AGENTS.md. Do nothing else.
 ```
 
@@ -64,7 +64,7 @@ archive of 2006-2026, combined into one table, as in part B of
 [Exercise 2](04-meteo.md).
 
 If you did Exercise 2, you can copy your own `data/meteo.parquet` from the
-`kisd-meteo` folder instead.
+`research-meteo` folder instead.
 
 ### A3. Prepare what all agents share
 
@@ -282,9 +282,9 @@ No prompt here. Answer on paper, or explain to your neighbour:
 - **Two subagents wrote into the same folder.** Ask the main agent which file
   comes from which subagent, and to run the affected task again, alone.
 - **The download of `meteo.parquet` fails.** Open the
-  [release page](https://github.com/grzanka/kisd-2026-agents-coding/releases/tag/data-gig-meteo-2006-2026)
+  [release page](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026)
   in your browser, download `meteo.parquet`, and put it into
-  `kisd-parallel\data`.
+  `research-parallel\data`.
 
 <details>
 <summary>Going further</summary>

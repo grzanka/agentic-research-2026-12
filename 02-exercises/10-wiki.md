@@ -45,7 +45,7 @@ reading is done once and kept.
 
 ### A1. Create the project folder
 
-Create the folder `kisd-wiki` and open it in opencode, as in
+Create the folder `research-wiki` and open it in opencode, as in
 [Create a project folder](01-project-folder.md).
 
 ### A2. Get the schema and the sources
@@ -54,7 +54,7 @@ Long addresses stay on their own lines:
 
 ```text
 Download these files into the project folder. The first one as AGENTS.md:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/wiki/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/wiki/AGENTS.md
 The next ones into raw/, with the names given:
 https://galton.org/essays/1880-1889/galton-1886-jaigi-regression-stature.pdf
 as raw/galton-1886.pdf,

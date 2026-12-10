@@ -9,7 +9,7 @@ You do not need to open them here; the agent downloads them for you.
 
 The data file `meteo.parquet` is not in this repository. It is attached to the
 release
-[GIG Katowice weather data 2006-2026](https://github.com/grzanka/kisd-2026-agents-coding/releases/tag/data-gig-meteo-2006-2026):
+[GIG Katowice weather data 2006-2026](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026):
 the whole archive combined into one table, as in part B of
 [Exercise 2](../04-meteo.md). Licence CC BY 4.0.
 

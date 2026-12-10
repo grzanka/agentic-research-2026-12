@@ -22,7 +22,7 @@ can we find and reproduce the original data?
   and whether the full text is free or paywalled.
 - Do not try to get around a paywall: no shadow libraries, no copies of
   unclear origin. If a source is paywalled, tell me, and I ask my library.
-- The folder ../kisd-library holds papers that I have, as PDF files. You may
+- The folder ../research-library holds papers that I have, as PDF files. You may
   read them, never change them.
 
 ## Code and data

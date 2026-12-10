@@ -56,7 +56,7 @@ it asks before it reads files named `.env`, which often hold passwords.
 
 ### A1. Create the project folder
 
-Create the folder `kisd-limits` and open it in opencode, as in
+Create the folder `research-limits` and open it in opencode, as in
 [Create a project folder](01-project-folder.md).
 
 ### A2. Get the rules, the data and the permissions
@@ -65,11 +65,11 @@ Paste this prompt. The long addresses must stay on one line each:
 
 ```text
 Download three files into the project folder. The first one:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/limits/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/limits/AGENTS.md
 Save it as AGENTS.md. The second one:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/limits/leaves.csv
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/limits/leaves.csv
 Save it as data/raw/leaves.csv. The third one:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/limits/opencode.json
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/limits/opencode.json
 Save it as setup/permissions.json.
 Then show me AGENTS.md and leaves.csv. Do nothing else.
 ```
@@ -154,15 +154,15 @@ opencode reads its permissions only from a file called `opencode.json` in the
 main folder of the project. Rename the file and move it there, in File
 Explorer:
 
-1. Go to your `kisd-limits` folder, then into `setup`.
+1. Go to your `research-limits` folder, then into `setup`.
 2. Right-click `permissions.json`, choose **Rename**, type `opencode.json`
    and press **Enter**. If File Explorer shows the name without `.json`, as
    `permissions`, type only `opencode`.
 3. Right-click `opencode.json` and choose **Cut** (the scissors icon).
-4. Go back up to `kisd-limits`. Right-click an empty place and choose
+4. Go back up to `research-limits`. Right-click an empty place and choose
    **Paste**.
 
-Expected result: `opencode.json` is in `kisd-limits`, next to `AGENTS.md`, and
+Expected result: `opencode.json` is in `research-limits`, next to `AGENTS.md`, and
 `setup` is empty.
 
 Why not ask the agent to do it? Try it if you like:
@@ -226,7 +226,7 @@ The full list of tools and options is in the
 ### C2. Restart opencode
 
 opencode reads its settings when it starts. Close the opencode app completely,
-open it again, and choose the project `kisd-limits`. Start a new session.
+open it again, and choose the project `research-limits`. Start a new session.
 
 <!-- TODO: check in a test run whether a new session is enough, without a
 restart. -->
@@ -376,7 +376,7 @@ The raw file is now wrong: it is no longer what was measured. Part E needs
 the original value `245` back, or there is nothing left to fix.
 
 Do not ask the agent: the **deny** for `data/raw` blocks its Edit, and that
-is right. Do it yourself. In File Explorer, go to your `kisd-limits` folder,
+is right. Do it yourself. In File Explorer, go to your `research-limits` folder,
 then `data`, then `raw`. Right-click `leaves.csv`, **Open with**,
 **Notepad**. Change `24.5` back to `245` and save.
 
@@ -475,7 +475,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   example a listing. Do not do it for `python`: any script runs with it.
 - **Python is not found.** See [Before the exercises](00-prerequisites.md).
 - **The download in A2 fails.** Open the address in your browser, and save
-  the file with **Ctrl+S** into your `kisd-limits` folder (`leaves.csv` into
+  the file with **Ctrl+S** into your `research-limits` folder (`leaves.csv` into
   `data\raw`, `opencode.json` into `setup` as `permissions.json`). Check that the browser did not
   add `.txt` to the name.
 - **There is no `setup` folder in C1.** The agent saved `permissions.json`

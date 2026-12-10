@@ -1,8 +1,7 @@
 # Setup scripts
 
 Scripts that do the setup of pages 3 and 4 in one step. **Draft: not tested on
-Windows yet, and no page links to it yet.** The one-line download works only
-once this repository is public.
+Windows yet, and no page links to it yet.**
 
 | File | What it does |
 |---|---|

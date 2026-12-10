@@ -8,7 +8,7 @@ The rule: **one project = one folder**. Each exercise gets its own new, empty
 folder. That keeps the files of different exercises apart.
 
 You create the folder from inside opencode. Here the folder for
-[Exercise 1](02-pendulum.md) is called `kisd-pendulum`. Later exercises tell you
+[Exercise 1](02-pendulum.md) is called `research-pendulum`. Later exercises tell you
 the name of their folder; repeat these steps with that name.
 
 <details>
@@ -53,7 +53,7 @@ A list of projects opens. Click **Add project** (or press **Ctrl+O**, macOS:
 A window for choosing a folder opens. It is the usual folder dialog of your
 system, so it looks different on each one. Go to the place where you want to
 keep your exercises, for example **Documents**, then create a new folder there
-called `kisd-pendulum` and select it.
+called `research-pendulum` and select it.
 
 ### Windows
 
@@ -65,8 +65,8 @@ The window looks like File Explorer.
    <img src="images/01-project-3-new-folder.png" alt="Windows: Open project window with the New folder button at the top highlighted" width="700">
 
 2. A new folder appears, with its name ready to type over. Type
-   `kisd-pendulum` and press **Enter**. (In the picture the folder is called
-   `exercise02`; use `kisd-pendulum`.)
+   `research-pendulum` and press **Enter**. (In the picture the folder is called
+   `exercise02`; use `research-pendulum`.)
 
    <img src="images/01-project-4-name-folder.png" alt="Windows: a new folder in the list, its name being typed" width="700">
 
@@ -81,8 +81,8 @@ The window is a Finder dialog.
 
 1. Click **Documents** in the sidebar on the left. Click **New Folder** at the
    bottom left.
-2. Type `kisd-pendulum` and click **Create**.
-3. Check that `kisd-pendulum` is selected or open in the dialog, then click
+2. Type `research-pendulum` and click **Create**.
+3. Check that `research-pendulum` is selected or open in the dialog, then click
    **Open**.
 
 <!-- TODO screenshot: macOS Finder folder dialog with the New Folder button. -->
@@ -94,8 +94,8 @@ different but has the same actions.
 
 1. Click **Documents** in the list on the left.
 2. Click the create-folder icon (a folder with a plus) at the top, type
-   `kisd-pendulum`, and press **Enter**.
-3. Check that `kisd-pendulum` is selected or open in the dialog, then click the
+   `research-pendulum`, and press **Enter**.
+3. Check that `research-pendulum` is selected or open in the dialog, then click the
    button that confirms the choice (**Open** or **Select**).
 
 <!-- TODO screenshot: Linux GTK folder dialog with the create-folder icon. -->
@@ -103,7 +103,7 @@ different but has the same actions.
 ## Step 4. Check the project
 
 Expected result: opencode shows the new project under the text box, with its
-full path on the right, ending in `kisd-pendulum`, and the model
+full path on the right, ending in `research-pendulum`, and the model
 **PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid)** in the text box.
 
 <img src="images/01-project-6-project-open.png" alt="Windows: opencode with the new project under the text box, its path on the right, and DeepSeek V4.1 Flash (PLGrid) selected" width="700">
@@ -114,12 +114,12 @@ If you see a different model, click its name and choose **DeepSeek V4.1 Flash
 <details>
 <summary>Errors</summary>
 
-- The path ends in **Documents** instead of `kisd-pendulum`: you confirmed the
+- The path ends in **Documents** instead of `research-pendulum`: you confirmed the
   folder above the new one. Repeat from step 1 and go into, or select,
-  `kisd-pendulum` before you confirm.
+  `research-pendulum` before you confirm.
 - The new folder is called *New folder* or *untitled folder*: you clicked
   somewhere else before typing the name. Rename it in File Explorer, Finder or
-  your file manager to `kisd-pendulum`, then repeat from step 1.
+  your file manager to `research-pendulum`, then repeat from step 1.
 
 </details>
 
@@ -133,30 +133,30 @@ the project folder there.
 Windows (PowerShell):
 
 ```powershell
-mkdir kisd-pendulum
+mkdir research-pendulum
 ```
 
 macOS (Terminal, zsh):
 
 ```zsh
-mkdir kisd-pendulum
+mkdir research-pendulum
 ```
 
 Linux (bash):
 
 ```bash
-mkdir kisd-pendulum
+mkdir research-pendulum
 ```
 
 Then open it in opencode with **Add project** as in step 2: in the dialog, go
-to your home folder, select `kisd-pendulum` and confirm.
+to your home folder, select `research-pendulum` and confirm.
 
 </details>
 
 ## Next time
 
 The folder stays in the project list. To come back to it later, click the
-project name under the text box and choose `kisd-pendulum` from the list.
+project name under the text box and choose `research-pendulum` from the list.
 
 ---
 

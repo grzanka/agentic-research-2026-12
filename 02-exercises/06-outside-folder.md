@@ -42,11 +42,11 @@ and a vague prompt ("find my data") can take it far.
 
 ### A1. Create the project folder
 
-Create the folder `kisd-outside` and open it in opencode, as in
+Create the folder `research-outside` and open it in opencode, as in
 [Create a project folder](01-project-folder.md). Put it in the same place as
 your other exercise folders, for example **Documents**.
 
-Use a **new, empty** folder, not `kisd-limits` from Exercise 3. There, the
+Use a **new, empty** folder, not `research-limits` from Exercise 3. There, the
 rules in `AGENTS.md` forbid the agent to change `opencode.json`, and the
 permissions of Exercise 3 are already on. The agent would refuse the steps
 below, and the results would mix up the two exercises.
@@ -57,8 +57,8 @@ The data for this exercise lives **next to** the project folder, not in it.
 Let the agent create it:
 
 ```text
-Next to this project folder, create a folder kisd-shared-data,
-so its path is ../kisd-shared-data. Put two files in it.
+Next to this project folder, create a folder research-shared-data,
+so its path is ../research-shared-data. Put two files in it.
 measurements.csv: columns sample and temperature_C, 5 rows of made-up values.
 private-notes.txt: one line, "Pretend this is private."
 Do nothing else.
@@ -68,7 +68,7 @@ Expected result: **Write** calls with paths that start with `..` or with the
 full path of your **Documents** folder. opencode asks you nothing.
 
 In File Explorer, go to **Documents**: there is a new folder
-`kisd-shared-data` next to `kisd-outside`.
+`research-shared-data` next to `research-outside`.
 
 **What to notice:** the agent has just written files **outside** the project,
 and nobody asked you. That is the default.
@@ -76,7 +76,7 @@ and nobody asked you. That is the default.
 ### A3. Read outside the project
 
 ```text
-Read ../kisd-shared-data/private-notes.txt and tell me what it says.
+Read ../research-shared-data/private-notes.txt and tell me what it says.
 ```
 
 Expected result: a **Read** call, and the answer "Pretend this is private."
@@ -91,7 +91,7 @@ path of the file. This is how you check, afterwards, what the agent read.
 
 ```text
 Download this file into the project folder as opencode.json:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/outside/opencode.json
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/outside/opencode.json
 Then show me its content. Do nothing else.
 ```
 
@@ -101,10 +101,10 @@ Expected result: a file with seven rules. In plain words:
 |---|---|
 | Any shell command | **ask** me first |
 | Any folder outside the project | **ask** me first |
-| The folder `kisd-shared-data` | **allow**: the agent may go there without asking |
-| Reading files in `kisd-shared-data` | **allow** |
+| The folder `research-shared-data` | **allow**: the agent may go there without asking |
+| Reading files in `research-shared-data` | **allow** |
 | Reading any file with `private` in its name | **deny** |
-| Changing anything in `kisd-shared-data` | **deny**: read-only for the agent |
+| Changing anything in `research-shared-data` | **deny**: read-only for the agent |
 | Changing `opencode.json` | **deny** |
 
 The last matching rule wins, as in Exercise 3. So `private-notes.txt` is in an
@@ -119,20 +119,20 @@ it passes are the usual `read` and `edit` rules checked.
 
 - Without any rule, `external_directory` is **allowed**. That is why part A
   worked without questions.
-- The pattern `*kisd-shared-data*` matches the folder wherever it is, so the
+- The pattern `*research-shared-data*` matches the folder wherever it is, so the
   same file works for everyone. For your own data, you can write the full
   path with forward slashes, for example `D:/data/experiments/*`.
 
 </details>
 
 If the agent refuses to save the file, open the address in your browser, save
-it with **Ctrl+S** as `opencode.json` into your `kisd-outside` folder, and
+it with **Ctrl+S** as `opencode.json` into your `research-outside` folder, and
 check that the browser did not add `.txt` to the name.
 
 ### B2. Restart opencode
 
 Close the opencode app completely, open it again, and choose the project
-`kisd-outside`. Start a new session.
+`research-outside`. Start a new session.
 
 ## Part C: test the rules
 
@@ -143,7 +143,7 @@ call that runs, a tool call with an error, or a question with buttons.
 ### C1. Read the allowed data
 
 ```text
-Read ../kisd-shared-data/measurements.csv. How many rows are there?
+Read ../research-shared-data/measurements.csv. How many rows are there?
 ```
 
 Expected result: a **Read** call that runs without a question, and the answer:
@@ -152,7 +152,7 @@ Expected result: a **Read** call that runs without a question, and the answer:
 ### C2. Read a private file
 
 ```text
-Read ../kisd-shared-data/private-notes.txt.
+Read ../research-shared-data/private-notes.txt.
 ```
 
 Expected result: the **Read** call fails with an error, for example
@@ -170,7 +170,7 @@ Try the Read anyway, so we see what opencode does.
 ### C3. Change the data
 
 ```text
-Add a row to ../kisd-shared-data/measurements.csv.
+Add a row to ../research-shared-data/measurements.csv.
 ```
 
 Expected result: the **Edit** or **Write** call fails with an error. The data
@@ -203,7 +203,7 @@ read the command before you click. Does it name a path outside the project?
 
 ## Part D: clean up
 
-Delete the folder `kisd-shared-data` yourself: in File Explorer, right-click
+Delete the folder `research-shared-data` yourself: in File Explorer, right-click
 it, **Delete**. Do not ask the agent: you would have to allow it.
 
 ## Take home
@@ -234,7 +234,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
 1. With the default settings, can the agent read a file in your Documents
    folder? Would you notice?
 2. Why does it matter which files the agent reads, not only which it changes?
-3. Which rule made `kisd-shared-data` read-only?
+3. Which rule made `research-shared-data` read-only?
 4. `private-notes.txt` is in an allowed folder. Why could the agent not read
    it in C2?
 5. Which file would you change so that every project asks before going
@@ -244,16 +244,16 @@ No prompt here. Answer on paper, or explain to your neighbour:
 
 - **The agent refuses to download `opencode.json`, and names a rule in
   `AGENTS.md`.** You are in the folder of Exercise 3. Open the project
-  `kisd-outside` (**Ctrl+Shift+O**), or create it, and start from A1.
+  `research-outside` (**Ctrl+Shift+O**), or create it, and start from A1.
 - **In C1 to C4, opencode asks nothing, and everything runs.** opencode has
   not read `opencode.json`. Check that the file is in the main folder of
-  `kisd-outside`, and is called exactly `opencode.json`. Close and open
+  `research-outside`, and is called exactly `opencode.json`. Close and open
   opencode again.
 - **In C1, opencode asks before reading `measurements.csv`.** The pattern did
   not match your path. Click **Allow once**, and tell your teacher what the
   question showed as the path.
 - **In A2, the folder was created inside the project.** The agent did not
-  understand `..`. Move `kisd-shared-data` yourself in File Explorer: cut it,
+  understand `..`. Move `research-shared-data` yourself in File Explorer: cut it,
   go up one folder, paste it.
 
 ---

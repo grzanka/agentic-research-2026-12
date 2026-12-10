@@ -7,7 +7,7 @@ yourself takes long. Let another agent do the first pass: a **checker** that
 may only read, and a **second model** that answers the same questions
 independently.
 
-- You need: [Exercise 8](10-wiki.md) done, in the folder `kisd-wiki`.
+- You need: [Exercise 8](10-wiki.md) done, in the folder `research-wiki`.
 - Time: about 30 minutes.
 - You learn: a read-only checker subagent, checking citations page by page,
   why a check by the same model is weaker, and comparing two models.
@@ -35,7 +35,7 @@ Long addresses stay on their own lines:
 
 ```text
 Download this file as .opencode/agents/checker.md:
-https://raw.githubusercontent.com/grzanka/kisd-2026-agents-coding/main/02-exercises/review/checker.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-exercises/review/checker.md
 Then show me its content. Do nothing else.
 ```
 
