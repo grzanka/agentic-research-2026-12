@@ -6,9 +6,10 @@ A one-day hands-on training on using AI coding agents in research.
 
 | | |
 |---|---|
-| **When** | Wednesday 16 December 2026, 11:00–17:00 (Europe/Warsaw) |
+| **When** | Wednesday 16 December 2026, 11:00–16:00 (Europe/Warsaw) |
 | **Where** | Room 0.03a, Faculty of Physics, University of Warsaw |
 | **Trainers** | Leszek Grzanka, Klemens Noga (ACC Cyfronet AGH) |
+| **Event page** | [events.plgrid.pl/event/169](https://events.plgrid.pl/event/169/) |
 
 ## Who it is for
 
@@ -30,14 +31,10 @@ Setup instructions to follow before the event will be added here.
 
 ## Plan of the day
 
-| Time | Topic |
+| Time | Session |
 |---|---|
-| 11:00–11:15 | Welcome and setup check |
-| 11:15–11:45 | Agent vs chatbot: the same model in two tools; the agent loop |
-| 11:45–12:45 | Data and code: a messy dataset; changing an existing program (plan, implement, review) |
-| 12:45–13:15 | Safety: a hidden instruction in a file; permissions (allow, ask, deny) and their limits |
-| 13:15–14:00 | Lunch |
-| 14:00–15:15 | Literature: Wikipedia and arXiv with parallel agents; checking claims; a scanned historical paper; a knowledge base |
-| 15:15–15:30 | Break |
-| 15:30–16:30 | Extending the agent: skills, MCP servers, images, plots and PDFs; write your own skill |
-| 16:30–17:00 | OpenCode + LLMLab vs commercial tools such as Claude Code; open Q&A |
+| 11:00–13:00 | **From chatbot to agent: analysing data under control.** Setup, what an agent is, analysing real data through code, controlling what the agent may read and change. |
+| 13:00–13:30 | Break |
+| 13:30–15:00 | **Literature research with parallel agents.** Wikipedia and arXiv, parallel agents, a knowledge base that outlasts the session. |
+| 15:00–15:15 | Break |
+| 15:15–16:00 | **Extending agents: skills, MCP, multimodality and commercial tools, followed by Q&A.** Skills, MCP servers, multimodal features (images, plots, PDFs, screenshots), and paid tools such as Claude, compared with the free OpenCode + LLMLab setup. Questions and answers. |
