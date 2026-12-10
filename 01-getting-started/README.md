@@ -16,6 +16,7 @@ computer, before the training.
 | 8 | [Optional: set up llmlab with the PLGrid plugin](08-plgrid-plugin.md) | If you have Git: instead of page 3's file, a Cyfronet plugin that fetches the llmlab model list by itself |
 
 Screenshots used on these pages are in [`images/`](images/README.md). The
-settings file that page 3 downloads is in [`config/`](config/README.md).
+settings file that page 3 downloads is in [`config/`](config/README.md). A
+draft one-step setup script for Windows is in [`scripts/`](scripts/README.md).
 
 [← Back to the main README](../README.md)

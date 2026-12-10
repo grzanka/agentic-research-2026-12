@@ -73,7 +73,9 @@ The folders are numbered in the order you use them.
    14. [Exercise 12: the agent interviews you](02-exercises/14-interview.md)
 
 The settings file that page 3 downloads is in
-[`01-getting-started/config/`](01-getting-started/config/README.md).
+[`01-getting-started/config/`](01-getting-started/config/README.md). A draft
+one-step setup script for Windows is in
+[`01-getting-started/scripts/`](01-getting-started/scripts/README.md).
 
 ## How this repository was made
 
