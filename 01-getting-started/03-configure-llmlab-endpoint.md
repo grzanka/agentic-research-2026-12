@@ -344,8 +344,9 @@ Start opencode the way you did on the previous page:
 If it was already open, quit it completely first (on macOS: **Cmd+Q**), so that
 it reads the new settings.
 
-Under the text box you still see a free model, here *Nemotron 3.5 Lightning
-Free*. That is expected: opencode keeps a free model until it has your key.
+Under the text box you still see a free model (in the screenshot below
+*Nemotron 3.5 Lightning Free*; yours may differ, for example *Big Pickle*).
+That is expected: opencode keeps a free model until it has your key.
 
 Click the model name. The model list opens. The tooltip shows a keyboard
 shortcut for this: **Ctrl+'** on Windows and Linux, **Cmd+'** on macOS.
