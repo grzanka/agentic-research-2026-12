@@ -143,7 +143,7 @@ stops working.
 
 ## Step 2. Give the key to opencode
 
-Used the [Windows one-command setup](03-configure-llmlab-endpoint.md#on-windows-one-command-instead-of-pages-3-and-4)?
+Used the [one-command setup for Windows or Linux](03-configure-llmlab-endpoint.md#on-windows-and-linux-one-command-instead-of-pages-3-and-4)?
 It already stored your key: go to [step 3](#step-3-check-that-it-works).
 
 You paste the key once into opencode. It keeps it for the next times.
