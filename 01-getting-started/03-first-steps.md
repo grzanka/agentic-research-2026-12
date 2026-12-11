@@ -6,7 +6,20 @@ opencode always works in one folder, called the **project**. It reads and
 changes the files in that folder. With the default settings it can also reach
 files outside it; [Exercise 4](../02-exercises/06-outside-folder.md) shows how
 to limit that. You see the current project under the text box; right after
-installing it is **Default Project**.
+installing it is **Default Project**. On the right of the same line opencode
+shows its folder, a folder *Default Project* that it creates in your
+*Documents* folder:
+
+| System | Folder of *Default Project* |
+|---|---|
+| Windows | `C:\Users\yourname\Documents\Default Project` |
+| macOS | `/Users/yourname/Documents/Default Project` |
+| Linux | `/home/yourname/Documents/Default Project` |
+
+On a system in another language, *Documents* has the translated name, for
+example `Dokumenty` in Polish.
+
+<!-- TODO verify: the macOS path, seen so far only on Windows (C:\Users\...\Documents) and Linux Mint (~/Dokumenty) -->
 
 For real work, use a separate folder for each task: one project = one folder.
 Click the project name under the text box (or press **Ctrl+Shift+O**; macOS:
