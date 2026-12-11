@@ -2,7 +2,8 @@
 
 Screenshots used by the pages in `01-getting-started`. Each file name starts
 with the number of the page it belongs to, then the part of the setup
-(`install`, `endpoint`, `key`, or `quick` for page 2a), then the step.
+(`install`, `endpoint`, `key`, or `quick` for page 2a; `python` for page 4),
+then the step.
 
 | Image | Used in |
 |---|---|
@@ -33,5 +34,8 @@ with the number of the page it belongs to, then the part of the setup
 | [02-key-14-connected.png](02-key-14-connected.png) | 2b, step 3.2e: connected, choose the model |
 | [02-key-15-first-message.png](02-key-15-first-message.png) | [2b, step 3.3](../02-setup-opencode-llmlab_b.md#33-check-that-it-works): first message to llmlab |
 | [02-key-16-first-answer.png](02-key-16-first-answer.png) | 2b, step 3.3: first answer from llmlab |
+| [04-python-1-version.png](04-python-1-version.png) | [4. Check that Python is installed](../04-check-python.md), Windows, step 2: `python --version` prints the version |
+| [04-python-2-pip.png](04-python-2-pip.png) | 4, Windows, step 3: `python -m pip --version` prints the pip version |
+| [04-python-3-python-org.png](04-python-3-python-org.png) | 4, Windows, Install Python: the python.org home page |
 
 [← Back to Getting started](../README.md) · [Main README](../../README.md)

@@ -160,4 +160,4 @@ project name under the text box and choose `research-pendulum` from the list.
 
 ---
 
-← Previous: [Before the exercises: Python](00-prerequisites.md) · [Overview](README.md) · Next: [Exercise 1 →](02-pendulum.md)
+← Previous: [4. Check that Python is installed](../01-getting-started/04-check-python.md) · [Overview](README.md) · Next: [Exercise 1 →](02-pendulum.md)

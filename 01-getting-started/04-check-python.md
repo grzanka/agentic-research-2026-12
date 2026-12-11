@@ -1,4 +1,4 @@
-# Before the exercises: check that Python is installed
+# 4. Check that Python is installed
 
 In the exercises the agent writes small **Python** programs and runs them on your
 computer. It creates a virtual environment for each project and installs the
@@ -45,7 +45,7 @@ python --version
 Expected result: one line with the version, for example `Python 3.15.0`. Any
 version from **3.10** up is fine.
 
-![Windows, PowerShell: python --version prints Python 3.15.0](images/00-python-1-version.png)
+![Windows, PowerShell: python --version prints Python 3.15.0](images/04-python-1-version.png)
 
 If instead you see one of these, Python is missing. Go to
 [Install Python on Windows](#install-python-on-windows):
@@ -74,7 +74,7 @@ python -m pip --version
 Expected result: one line that starts with `pip` and a version number, then the
 folder it lives in and the Python version in brackets.
 
-<img src="images/00-python-2-pip.png" alt="Windows, PowerShell: python -m pip --version prints pip 26.2.1 from C:\Users\...\pythoncore-3.15-64\Lib\site-packages\pip (python 3.15)" width="700">
+<img src="images/04-python-2-pip.png" alt="Windows, PowerShell: python -m pip --version prints pip 26.2.1 from C:\Users\...\pythoncore-3.15-64\Lib\site-packages\pip (python 3.15)" width="700">
 
 ### 4. Check venv
 
@@ -88,7 +88,7 @@ Expected result: no output. After a few seconds the prompt comes back. You can
 leave the test folder where it is.
 
 If all steps worked, you are ready: go to
-[Create a project folder](01-project-folder.md).
+[Create a project folder](../02-exercises/01-project-folder.md).
 
 ### Install Python on Windows
 
@@ -97,7 +97,7 @@ Install the newest Python, **3.15**, from the official website.
 1. Open <https://www.python.org> in your web browser and point at
    **Downloads** in the blue menu.
 
-   <img src="images/00-python-3-python-org.png" alt="The python.org home page with the menu: About, Downloads, Documentation, Community" width="700">
+   <img src="images/04-python-3-python-org.png" alt="The python.org home page with the menu: About, Downloads, Documentation, Community" width="700">
 
 2. The page recognises Windows and offers a big yellow button,
    **Download Python install manager**. Click it and save the file.
@@ -244,7 +244,7 @@ python3 -m venv /tmp/venv-check
 Expected result: no output. After a few seconds the prompt comes back.
 
 If all steps worked, you are ready: go to
-[Create a project folder](01-project-folder.md).
+[Create a project folder](../02-exercises/01-project-folder.md).
 
 ### Install Python on macOS
 
@@ -321,7 +321,7 @@ Expected result: no output. After a few seconds the prompt comes back. If you
 see *ensurepip is not available*, install venv (below).
 
 If all steps worked, you are ready: go to
-[Create a project folder](01-project-folder.md).
+[Create a project folder](../02-exercises/01-project-folder.md).
 
 ### Install pip and venv on Linux
 
@@ -385,4 +385,4 @@ name your environment in the prompt, for example *Use my conda environment
 
 ---
 
-← Previous: [3. First steps in opencode](../01-getting-started/03-first-steps.md) · [Overview](README.md) · Next: [Create a project folder →](01-project-folder.md)
+← Previous: [3. First steps in opencode](03-first-steps.md) · [Overview](README.md) · Next: [Exercises →](../02-exercises/README.md)

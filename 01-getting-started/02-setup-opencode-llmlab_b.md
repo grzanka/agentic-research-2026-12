@@ -250,7 +250,7 @@ screen for this. Instead, you download a small ready-made settings file,
 
 > [!TIP]
 > Have Git installed? You can use the
-> [PLGrid plugin](06-plgrid-plugin.md) instead of this part. It fetches the
+> [PLGrid plugin](07-plgrid-plugin.md) instead of this part. It fetches the
 > list of llmlab models by itself, so new models show up without a new file.
 
 At the end of this part, llmlab shows up in opencode, but does not work yet:
@@ -785,7 +785,7 @@ help you today?* This answer came from llmlab, and used a few of your credits.
 
 Where opencode keeps the settings and the key, how to find these files and how
 to remove everything, and other ways to give opencode the key, are described in
-[5. For experts: other ways to set up](05-for-experts.md).
+[6. For experts: other ways to set up](06-for-experts.md).
 
 ## Sources
 

@@ -1,8 +1,8 @@
 # 1. Getting started
 
 Background and setup. Read the pages in order, then go to the
-[exercises](../02-exercises/README.md). Page 2 is the setup you do once, on your
-own computer, before the training. It comes in two versions with the same
+[exercises](../02-exercises/README.md). Pages 2 and 4 are the setup you do once, on
+your own computer, before the training. It comes in two versions with the same
 result: pick one.
 
 | # | Page | What you do there |
@@ -11,9 +11,10 @@ result: pick one.
 | 2a | [Set up opencode and llmlab: the quick way](02-setup-opencode-llmlab_a.md) | Install the app, connect it to llmlab with one command (Windows, Linux) or a few steps (macOS), check that it answers |
 | 2b | [Set up opencode and llmlab: step by step](02-setup-opencode-llmlab_b.md) | The same by hand, every click explained, Windows screenshots; macOS and Linux in folded sections |
 | 3 | [First steps in opencode](03-first-steps.md) | Open a project folder, ask a question; models and good habits |
-| 4 | [Optional: opencode and Claude Code](04-opencode-vs-claude-code.md) | Read after the exercises: how opencode compares with Claude Code |
-| 5 | [For experts: other ways to set up](05-for-experts.md) | Optional: where settings and key are stored, key as an environment variable, testing the key with `curl`, the terminal version |
-| 6 | [Optional: set up llmlab with the PLGrid plugin](06-plgrid-plugin.md) | If you have Git: instead of page 2's settings file, a Cyfronet plugin that fetches the llmlab model list by itself |
+| 4 | [Check that Python is installed](04-check-python.md) | Check Python and pip, install Python if it is missing; needed for the exercises |
+| 5 | [Optional: opencode and Claude Code](05-opencode-vs-claude-code.md) | Read after the exercises: how opencode compares with Claude Code |
+| 6 | [For experts: other ways to set up](06-for-experts.md) | Optional: where settings and key are stored, key as an environment variable, testing the key with `curl`, the terminal version |
+| 7 | [Optional: set up llmlab with the PLGrid plugin](07-plgrid-plugin.md) | If you have Git: instead of page 2's settings file, a Cyfronet plugin that fetches the llmlab model list by itself |
 
 Screenshots used on these pages are in [`images/`](images/README.md). The
 settings file that page 2 downloads is in [`config/`](config/README.md). The

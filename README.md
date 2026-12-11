@@ -34,7 +34,7 @@ researchers at Polish scientific institutions can get one free of charge.
 
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
 with page 2 in [`01-getting-started/`](01-getting-started/README.md), and
-check Python with [this page](02-exercises/00-prerequisites.md). It takes about
+check Python with [this page](01-getting-started/04-check-python.md). It takes about
 20 minutes. Page 2 comes in two versions with the same result:
 [2a, the quick way](01-getting-started/02-setup-opencode-llmlab_a.md), with
 one command on Windows and Linux, and
@@ -61,11 +61,11 @@ The folders are numbered in the order you use them.
       [2a. The quick way](01-getting-started/02-setup-opencode-llmlab_a.md) or
       [2b. Step by step](01-getting-started/02-setup-opencode-llmlab_b.md)
    3. [First steps in opencode](01-getting-started/03-first-steps.md)
-   4. [opencode and Claude Code](01-getting-started/04-opencode-vs-claude-code.md)
-   5. [For experts: other ways to set up](01-getting-started/05-for-experts.md)
-   6. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/06-plgrid-plugin.md)
+   4. [Check that Python is installed](01-getting-started/04-check-python.md)
+   5. [opencode and Claude Code](01-getting-started/05-opencode-vs-claude-code.md)
+   6. [For experts: other ways to set up](01-getting-started/06-for-experts.md)
+   7. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/07-plgrid-plugin.md)
 2. [`02-exercises/`](02-exercises/README.md) — hands-on tasks with copy-paste prompts:
-   0. [Before the exercises: check that Python is installed](02-exercises/00-prerequisites.md)
    1. [Before each exercise: create a project folder](02-exercises/01-project-folder.md)
    2. [Exercise 1: your first agent session — measuring *g* with a pendulum](02-exercises/02-pendulum.md)
    3. [Learning with an agent: sessions, AGENTS.md and learning mode](02-exercises/03-learning-with-an-agent.md)

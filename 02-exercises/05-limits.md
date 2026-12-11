@@ -473,7 +473,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
 - **The agent asks you about every small step.** That is the price of
   **ask**. You can click **Allow always** for commands that only read, for
   example a listing. Do not do it for `python`: any script runs with it.
-- **Python is not found.** See [Before the exercises](00-prerequisites.md).
+- **Python is not found.** See [Check that Python is installed](../01-getting-started/04-check-python.md).
 - **The download in A2 fails.** Open the address in your browser, and save
   the file with **Ctrl+S** into your `research-limits` folder (`leaves.csv` into
   `data\raw`, `opencode.json` into `setup` as `permissions.json`). Check that the browser did not

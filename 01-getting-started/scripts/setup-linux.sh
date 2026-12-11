@@ -388,7 +388,7 @@ except Exception: print(0)')
     fi
     if [ -n "${PLGRID_API_KEY:-}" ] ||
         grep -qs 'PLGRID_API_KEY' "$HOME/.bashrc" "$HOME/.profile" "$HOME/.bash_profile" "$HOME/.zshrc"; then
-        say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 5).'
+        say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 6).'
         say '    A key stored in opencode takes precedence over it.'
     fi
     say ''

@@ -1,4 +1,4 @@
-# 6. Optional: set up llmlab with the PLGrid plugin
+# 7. Optional: set up llmlab with the PLGrid plugin
 
 Cyfronet publishes an opencode **plugin** for llmlab:
 [cyfronet/opencode-plugin-plgrid](https://github.com/cyfronet/opencode-plugin-plgrid).
@@ -53,7 +53,7 @@ You need:
 - **git** (check it with `git --version`, as in
   [step 1](#step-1-check-that-git-is-installed));
 - **the terminal version of opencode**, the `opencode` command
-  ([page 5](05-for-experts.md#the-terminal-version-of-opencode)). Check it with
+  ([page 6](06-for-experts.md#the-terminal-version-of-opencode)). Check it with
   `opencode --version`.
 
 Quit the opencode app first (on macOS: **Cmd+Q**), and open a terminal
@@ -328,7 +328,7 @@ opencode auth login plgrid
 ```
 
 The environment variable `PLGRID_API_KEY`
-([page 5](05-for-experts.md#give-opencode-the-key-as-an-environment-variable))
+([page 6](06-for-experts.md#give-opencode-the-key-as-an-environment-variable))
 is **not enough on its own** with the file from step 2. The plugin uses it to
 fetch the model list, so the models appear. But the plugin does not tell
 opencode to send that variable with your messages, so a chat ends with
@@ -350,7 +350,7 @@ when that service starts. Restart it in one of these ways:
 |---|---|
 | All systems | Restart your computer. |
 | All systems, without a restart | In the app open **Settings** (**Ctrl+,**; macOS: **Cmd+,**), and under **General** turn off **Keep running in the background**. Quit the app (macOS: **Cmd+Q**) and start it again. You can turn the setting back on afterwards. |
-| Terminal version | Run `opencode service restart`. On macOS you get the terminal version from the app's menu, **Install CLI…** ([page 5](05-for-experts.md#the-terminal-version-of-opencode)). |
+| Terminal version | Run `opencode service restart`. On macOS you get the terminal version from the app's menu, **Install CLI…** ([page 6](06-for-experts.md#the-terminal-version-of-opencode)). |
 
 The first start after step 2 takes a little longer: opencode downloads the
 plugin with git.
@@ -435,4 +435,4 @@ Then restart the background service (step 4).
 
 ---
 
-← Previous: [5. For experts: other ways to set up](05-for-experts.md) · [Overview](README.md)
+← Previous: [6. For experts: other ways to set up](06-for-experts.md) · [Overview](README.md)

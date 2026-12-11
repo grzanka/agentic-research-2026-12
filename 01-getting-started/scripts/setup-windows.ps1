@@ -381,7 +381,7 @@ function Invoke-LlmlabSetup {
         Say  "    Start opencode and paste your key with /connect, as on $HelpPage4."
     }
     if ([Environment]::GetEnvironmentVariable('PLGRID_API_KEY', 'User')) {
-        Say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 5).'
+        Say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 6).'
         Say '    A key stored in opencode takes precedence over it.'
     }
     Write-Host ''

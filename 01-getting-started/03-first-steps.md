@@ -83,7 +83,7 @@ An agent needs function calling to run commands and edit files.
   `@general find where the plots are saved`.
 - Test your key without opencode, store it as an environment variable, or use
   the terminal version of opencode: see
-  [5. For experts: other ways to set up](05-for-experts.md).
+  [6. For experts: other ways to set up](06-for-experts.md).
 
 </details>
 
@@ -94,4 +94,4 @@ An agent needs function calling to run commands and edit files.
 
 ---
 
-← Previous: [2. Set up opencode and llmlab](02-setup-opencode-llmlab_a.md) · [Overview](README.md) · Next: [Exercises →](../02-exercises/README.md)
+← Previous: [2. Set up opencode and llmlab](02-setup-opencode-llmlab_a.md) · [Overview](README.md) · Next: [4. Check that Python is installed →](04-check-python.md)

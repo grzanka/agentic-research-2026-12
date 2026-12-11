@@ -1,4 +1,4 @@
-# 5. For experts: other ways to set up
+# 6. For experts: other ways to set up
 
 Background and alternatives to the main path, for participants who use a
 terminal every day. If you followed page 2, you do not need anything here.
@@ -328,4 +328,4 @@ opencode run "summarise data.csv"
 
 ---
 
-← Previous: [4. Optional: opencode and Claude Code](04-opencode-vs-claude-code.md) · [Overview](README.md) · Next: [6. Optional: the PLGrid plugin](06-plgrid-plugin.md) →
+← Previous: [5. Optional: opencode and Claude Code](05-opencode-vs-claude-code.md) · [Overview](README.md) · Next: [7. Optional: the PLGrid plugin](07-plgrid-plugin.md) →
