@@ -70,4 +70,4 @@ A real run of this task might look like this:
 
 ---
 
-[Overview](README.md) · Next: [2. Install the opencode app →](02-install-opencode.md)
+[Overview](README.md) · Next: [2a. Set up opencode and llmlab: the quick way →](02-setup-opencode-llmlab_a.md)

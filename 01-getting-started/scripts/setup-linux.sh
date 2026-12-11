@@ -2,7 +2,7 @@
 # setup-linux.sh -- DRAFT, not tested on Linux yet.
 #
 # One-command setup of the opencode desktop app for llmlab (PLGrid Forge,
-# Cyfronet) on Linux. It replaces pages 3 and 4 (step 2) of the training.
+# Cyfronet) on Linux. It is step 2 of page 2a of the training (parts 2 and 3 of page 2b by hand).
 # The Linux twin of setup-windows.ps1: same steps, same messages.
 #
 # Run (bash, as your normal user, NOT with sudo):
@@ -46,7 +46,7 @@ main() {
     local INTEGRATION_ID='plgrid'
     local CREDENTIAL_LABEL='llmlab (setup script)'
     local APP_ID='ai.opencode.desktop'
-    local HELP_PAGE4='page 4, step 2 ("Give the key to opencode")'
+    local HELP_PAGE4='page 2b, step 3.2 ("Give the key to opencode")'
 
     # ---- Output helpers -----------------------------------------------------
     local C_CYAN='' C_GREEN='' C_YELLOW='' C_RED='' C_OFF=''
@@ -192,8 +192,8 @@ for entry in data if isinstance(data, list) else []:
     step 'Checking this computer'
     case $(uname -s) in
         Linux) ;;
-        Darwin) fail 'This script is for Linux. On macOS follow pages 3 and 4.'; return 1 ;;
-        *) fail 'This script is for Linux. On Windows use setup-windows.ps1 (page 3).'; return 1 ;;
+        Darwin) fail 'This script is for Linux. On macOS follow page 2a.'; return 1 ;;
+        *) fail 'This script is for Linux. On Windows use setup-windows.ps1 (page 2a).'; return 1 ;;
     esac
     if [ "$(id -u)" -eq 0 ]; then
         fail 'This script runs as root (with sudo, or in a root shell).'
@@ -220,7 +220,7 @@ for entry in data if isinstance(data, list) else []:
         warn 'The opencode desktop app was not found.'
         say  '    If you use the AppImage: start it once, close it, and run this command again.'
         warn 'Continuing without the app: the settings file is written, but the key cannot be stored.'
-        say  '    Install the app from https://opencode.ai/ (page 2), then run this command again.'
+        say  '    Install the app from https://opencode.ai/ (page 2a, step 1), then run this command again.'
     else
         ok "found: $CLI_SOURCE"
     fi
@@ -376,7 +376,7 @@ except Exception: print(0)')
     # ---- 5. Next steps ------------------------------------------------------
     step 'Done'
     if [ "$stored" = 1 ]; then
-        say '    Start opencode from the application menu (or start the AppImage, as on page 2).'
+        say '    Start opencode from the application menu (or start the AppImage, as on page 2a).'
         say '    Under the text box choose PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid),'
         say '    type hi and press Enter. You should get a short answer within seconds.'
     elif [ "$got_key" = 1 ]; then
@@ -388,7 +388,7 @@ except Exception: print(0)')
     fi
     if [ -n "${PLGRID_API_KEY:-}" ] ||
         grep -qs 'PLGRID_API_KEY' "$HOME/.bashrc" "$HOME/.profile" "$HOME/.bash_profile" "$HOME/.zshrc"; then
-        say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 7).'
+        say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 6).'
         say '    A key stored in opencode takes precedence over it.'
     fi
     say ''
