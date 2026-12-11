@@ -86,10 +86,17 @@ cd research-demo
   (screenshots, settings files) go in an unnumbered subfolder of the folder that
   uses them: `01-getting-started/images/`, `01-getting-started/config/`.
 - Pages in `01-getting-started/` and `02-exercises/` have a two-digit prefix in reading order:
-  `01-chatbot-or-agent.md`, `02-install-opencode.md`, … One page covers one
+  `01-chatbot-or-agent.md`, `03-first-steps.md`, … One page covers one
   stage of the setup or one exercise.
+- The setup is the one exception: it is a pair of parallel pages with the same
+  number and the same result. `02-setup-opencode-llmlab_a.md` is short and
+  script-based; `02-setup-opencode-llmlab_b.md` is long, step by step. Keep the
+  two in step: a change to what the setup does goes into both.
+- On the `_b` page Windows is the main path, with Windows screenshots; macOS
+  and Linux get folded sections under each step. This is the only place where
+  the systems are not treated as equals.
 - Images in `01-getting-started/images/` start with the number of the page that uses them,
-  then the step: `03-endpoint-2-mkdir.png`.
+  then the step: `02-endpoint-2-mkdir.png`.
 - Embed wide screenshots (browser pages, app windows) with
   `<img src="..." alt="..." width="700">`, so they line up with the tables
   instead of filling the whole page width.

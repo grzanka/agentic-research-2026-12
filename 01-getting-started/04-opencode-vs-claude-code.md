@@ -1,4 +1,4 @@
-# 6. Optional: opencode and Claude Code
+# 4. Optional: opencode and Claude Code
 
 Read this after the exercises, when you have used opencode for a while.
 
@@ -39,4 +39,4 @@ yourself.
 
 ---
 
-← Previous: [5. First steps in opencode](05-first-steps.md) · [Overview](README.md) · Next: [7. For experts: other ways to set up →](07-for-experts.md)
+← Previous: [3. First steps in opencode](03-first-steps.md) · [Overview](README.md) · Next: [5. For experts: other ways to set up →](05-for-experts.md)

@@ -14,7 +14,7 @@ them.
 You do **not** need to write or read any Python. You only type prompts and
 watch.
 
-- You need: the opencode app connected to llmlab (pages 2–4 of
+- You need: the opencode app connected to llmlab (page 2 of
   [Getting started](../01-getting-started/README.md)), Python installed
   ([Before the exercises](00-prerequisites.md)), and an empty project folder
   ([Create a project folder](01-project-folder.md)).
@@ -417,7 +417,7 @@ packages with it, such as **numpy**; they are all inside `.venv`.
   `.venv\Scripts\python.exe` directly always works.
 - **"From now on, in this session".** The agent remembers this only in the
   current conversation. In a new session, say it again, or write it into
-  `AGENTS.md` (see [`/init`](../01-getting-started/05-first-steps.md)), which
+  `AGENTS.md` (see [`/init`](../01-getting-started/03-first-steps.md)), which
   opencode reads at the start of every session.
 
 On Linux and macOS the path is `.venv/bin/python` instead of
@@ -619,7 +619,7 @@ Because the whole conversation is sent again with every call, a session that
 goes on and on gets slower and costs more credits per prompt. For a new task,
 start a new session (the **+** at the top, or **Ctrl+T**). Things the agent
 should always know, such as "use .venv", go into `AGENTS.md` (see
-[`/init`](../01-getting-started/05-first-steps.md)), not into a long
+[`/init`](../01-getting-started/03-first-steps.md)), not into a long
 conversation.
 
 </details>
@@ -657,7 +657,7 @@ typed as 0,61, would pass silently. You are still the scientist.
 - **The agent only describes what it would do but does not do it.** Reply
   "Go ahead and do it."
 - **"not available for grant"**: your key cannot use the default model. See
-  [Which model](../01-getting-started/05-first-steps.md#which-model).
+  [Which model](../01-getting-started/03-first-steps.md#which-model).
 - **`pip` fails with a network or proxy error.** Ask the agent to try again; if it
   keeps failing, skip the plot and do step 10 without it.
 - **The agent stops without a result.** Check whether the expected file exists.
@@ -706,7 +706,7 @@ test run.
   terminal version of opencode also has a read-only `plan` agent.)
 - `metadata.model` names the provider `"plgrid"` and the model
   `"deepseek-ai/DeepSeek-V4.1-Flash"`. Both come from the settings file of
-  [part 1](../01-getting-started/03-configure-llmlab-endpoint.md): `plgrid` is
+  [page 2](../01-getting-started/02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is): `plgrid` is
   the name of the provider in
   [opencode.json](../01-getting-started/config/opencode.json), the model name is
   what llmlab calls it.

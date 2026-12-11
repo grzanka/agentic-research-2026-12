@@ -658,7 +658,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   you restarted opencode after A3.
 - **The agent says it cannot see images.** The model you chose cannot read
   images. Check that you use a model marked **(PLGrid)** from the course
-  settings (see [First steps in opencode](../01-getting-started/05-first-steps.md)).
+  settings (see [First steps in opencode](../01-getting-started/03-first-steps.md)).
   If it still cannot, be its eyes: open `results/table-i.png` yourself, and
   type the numbers of one row at a time into the prompt.
 - **The digitized points are far off (more than 0.3 inch).** Ask the agent

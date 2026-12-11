@@ -1,9 +1,9 @@
 # Setup scripts
 
-Scripts that do the setup of pages 3 and 4 in one step, on Windows and on
-Linux. Page 3 links to them
-([On Windows and Linux: one command](../03-configure-llmlab-endpoint.md#on-windows-and-linux-one-command-instead-of-pages-3-and-4)),
-with the manual steps as fallback. Both do the same steps and print the same
+Scripts that connect opencode to llmlab in one step, on Windows and on
+Linux. Page 2a runs them
+([step 2](../02-setup-opencode-llmlab_a.md#step-2-connect-it-to-llmlab)),
+and page 2b, parts 2 and 3, gives the manual steps as fallback. Both do the same steps and print the same
 messages.
 
 | File | What it does |

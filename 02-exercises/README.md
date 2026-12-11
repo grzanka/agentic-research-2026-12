@@ -26,9 +26,9 @@ prompts are ready to copy and paste. You do not need to know Python.
 
 Go through [1. Getting started](../01-getting-started/README.md) in order. You need:
 
-- the opencode app installed ([2. Install the opencode app](../01-getting-started/02-install-opencode.md));
-- opencode configured for llmlab: the address ([part 1](../01-getting-started/03-configure-llmlab-endpoint.md)) and
-  your API key ([part 2](../01-getting-started/04-configure-llmlab-api-key.md));
+- the opencode app installed and connected to llmlab with your API key
+  ([2a. The quick way](../01-getting-started/02-setup-opencode-llmlab_a.md) or
+  [2b. Step by step](../01-getting-started/02-setup-opencode-llmlab_b.md));
 - Python installed ([Before the exercises](00-prerequisites.md)).
 
 Do the exercises in order. Each one runs in its own new project folder

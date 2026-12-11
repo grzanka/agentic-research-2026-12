@@ -214,7 +214,7 @@ that block it.
   a whole new file.
 - **Where the file lives.** `opencode.json` in the project folder applies to
   this project only. The file you set up in
-  [Configure opencode for llmlab](../01-getting-started/03-configure-llmlab-endpoint.md)
+  [Configure opencode for llmlab](../01-getting-started/02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is)
   applies to all projects. opencode reads both: first the global one, then the
   project one.
 
@@ -491,7 +491,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   to explore and plan.
 - **Limits for all projects.** Put a `permissions` list in your global
   settings file (the one from
-  [Configure opencode for llmlab](../01-getting-started/03-configure-llmlab-endpoint.md))
+  [Configure opencode for llmlab](../01-getting-started/02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is))
   to apply it everywhere. Project rules are read after it, so they win.
 - **Files outside the project.** See [Exercise 4](06-outside-folder.md).
 - **Secrets.** Add a rule with the action `read`, resource `*secret*` and

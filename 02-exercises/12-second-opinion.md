@@ -85,7 +85,7 @@ different permissions. The checker cannot change what it judges.
 The same questions, answered by two models, each in its own session, with no
 wiki: only the sources. In opencode, the model is chosen under the text box
 (or with `/model`), see
-[First steps](../01-getting-started/05-first-steps.md).
+[First steps](../01-getting-started/03-first-steps.md).
 
 ### B1. Model one
 

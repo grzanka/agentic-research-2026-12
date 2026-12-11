@@ -1,4 +1,4 @@
-# 5. First steps in opencode
+# 3. First steps in opencode
 
 ## Open a project folder
 
@@ -70,7 +70,7 @@ An agent needs function calling to run commands and edit files.
   `@general find where the plots are saved`.
 - Test your key without opencode, store it as an environment variable, or use
   the terminal version of opencode: see
-  [7. For experts: other ways to set up](07-for-experts.md).
+  [5. For experts: other ways to set up](05-for-experts.md).
 
 </details>
 
@@ -81,4 +81,4 @@ An agent needs function calling to run commands and edit files.
 
 ---
 
-← Previous: [4. Configure opencode for llmlab, part 2: the API key](04-configure-llmlab-api-key.md) · [Overview](README.md) · Next: [Exercises →](../02-exercises/README.md)
+← Previous: [2. Set up opencode and llmlab](02-setup-opencode-llmlab_a.md) · [Overview](README.md) · Next: [Exercises →](../02-exercises/README.md)

@@ -385,4 +385,4 @@ name your environment in the prompt, for example *Use my conda environment
 
 ---
 
-← Previous: [5. First steps in opencode](../01-getting-started/05-first-steps.md) · [Overview](README.md) · Next: [Create a project folder →](01-project-folder.md)
+← Previous: [3. First steps in opencode](../01-getting-started/03-first-steps.md) · [Overview](README.md) · Next: [Create a project folder →](01-project-folder.md)

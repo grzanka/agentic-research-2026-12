@@ -29,15 +29,17 @@ Everything runs on two free tools:
 You do **not** need a PLGrid account: the trainers send each participant a
 personal llmlab API key before the training (for example by email). If you
 have a [PLGrid](https://plgrid.pl/) account, you can also
-[create your own key](01-getting-started/04-configure-llmlab-api-key.md#step-1-get-your-api-key);
+[create your own key](01-getting-started/02-setup-opencode-llmlab_b.md#31-get-your-api-key);
 researchers at Polish scientific institutions can get one free of charge.
 
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
-with pages 2–4 in [`01-getting-started/`](01-getting-started/README.md), and
+with page 2 in [`01-getting-started/`](01-getting-started/README.md), and
 check Python with [this page](02-exercises/00-prerequisites.md). It takes about
-20 minutes. On Windows and Linux, after installing the app,
-[one command](01-getting-started/03-configure-llmlab-endpoint.md#on-windows-and-linux-one-command-instead-of-pages-3-and-4)
-does pages 3 and 4 for you.
+20 minutes. Page 2 comes in two versions with the same result:
+[2a, the quick way](01-getting-started/02-setup-opencode-llmlab_a.md), with
+one command on Windows and Linux, and
+[2b, step by step](01-getting-started/02-setup-opencode-llmlab_b.md), with
+every click explained.
 
 ## Plan of the day
 
@@ -55,13 +57,13 @@ The folders are numbered in the order you use them.
 
 1. [`01-getting-started/`](01-getting-started/README.md) — what an agent is, and setting up opencode with llmlab:
    1. [Chatbot or agent](01-getting-started/01-chatbot-or-agent.md)
-   2. [Install the opencode app](01-getting-started/02-install-opencode.md)
-   3. [Configure opencode for llmlab, part 1: the address](01-getting-started/03-configure-llmlab-endpoint.md)
-   4. [Configure opencode for llmlab, part 2: the API key](01-getting-started/04-configure-llmlab-api-key.md)
-   5. [First steps in opencode](01-getting-started/05-first-steps.md)
-   6. [opencode and Claude Code](01-getting-started/06-opencode-vs-claude-code.md)
-   7. [For experts: other ways to set up](01-getting-started/07-for-experts.md)
-   8. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/08-plgrid-plugin.md)
+   2. Set up opencode and llmlab, one of:
+      [2a. The quick way](01-getting-started/02-setup-opencode-llmlab_a.md) or
+      [2b. Step by step](01-getting-started/02-setup-opencode-llmlab_b.md)
+   3. [First steps in opencode](01-getting-started/03-first-steps.md)
+   4. [opencode and Claude Code](01-getting-started/04-opencode-vs-claude-code.md)
+   5. [For experts: other ways to set up](01-getting-started/05-for-experts.md)
+   6. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/06-plgrid-plugin.md)
 2. [`02-exercises/`](02-exercises/README.md) — hands-on tasks with copy-paste prompts:
    0. [Before the exercises: check that Python is installed](02-exercises/00-prerequisites.md)
    1. [Before each exercise: create a project folder](02-exercises/01-project-folder.md)
@@ -79,7 +81,7 @@ The folders are numbered in the order you use them.
    13. [Exercise 11: rules that run](02-exercises/13-guardrails.md)
    14. [Exercise 12: the agent interviews you](02-exercises/14-interview.md)
 
-The settings file that page 3 downloads is in
+The settings file that page 2 downloads is in
 [`01-getting-started/config/`](01-getting-started/config/README.md). The
 one-step setup scripts for Windows and Linux are in
 [`01-getting-started/scripts/`](01-getting-started/scripts/README.md).

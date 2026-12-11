@@ -217,7 +217,7 @@ it, **Delete**. Do not ask the agent: you would have to allow it.
 
 - **For all your projects**, put the rule `external_directory`, `*`, **ask**
   into your global settings file, the one from
-  [Configure opencode for llmlab](../01-getting-started/03-configure-llmlab-endpoint.md).
+  [Configure opencode for llmlab](../01-getting-started/02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is).
   Then every project starts with it.
 - **Tell the agent too**, in `AGENTS.md`: where the data is, that it is
   read-only, and that it should work through code and not read big files into
