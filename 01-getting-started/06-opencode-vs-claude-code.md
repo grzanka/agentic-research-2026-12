@@ -7,8 +7,8 @@ both read and edit your files, run commands and ask for permission. The main
 difference is **which models they can use**.
 
 - opencode is **open source** and works with **many model providers**, including
-  PLGrid Forge. You pay only for the model, here with credits from your PLGrid
-  grant, and your data stays on PLGrid hardware.
+  PLGrid Forge. You pay only for the model, here with credits from a PLGrid
+  grant (for this training, the trainers'), and your data stays on PLGrid hardware.
 - Claude Code works only with **Anthropic's Claude models** and needs a paid
   Claude subscription or API account. Your data is sent to Anthropic.
 

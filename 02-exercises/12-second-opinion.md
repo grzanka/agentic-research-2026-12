@@ -118,7 +118,7 @@ memory. Give the file and page (journal page where printed) for each.
 Save the answers as results/answers-gemma.md.
 ```
 
-If your grant can use only one of the two models, pair up with a neighbour
+If your key can use only one of the two models, pair up with a neighbour
 who has the other.
 
 ### B3. Compare

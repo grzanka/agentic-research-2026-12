@@ -65,7 +65,7 @@ A real run of this task might look like this:
   grows.
 - **There is a limit.** The model can read about a million **tokens** (pieces of
   words) at once. Near the limit, opencode summarises older messages.
-- **You pay per token.** On llmlab, every call uses credits from your grant.
+- **You pay per token.** On llmlab, every call uses credits from the grant behind your key.
   Small, clear tasks are cheaper and work better.
 
 ---

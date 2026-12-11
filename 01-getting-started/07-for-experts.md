@@ -260,7 +260,7 @@ answer complains about a missing key, the variable is not set in this window.
 <details>
 <summary>Going further: send one message to a model</summary>
 
-The model list shows that the key is valid. To check that your grant can also
+The model list shows that the key is valid. To check that the grant behind your key can also
 use a model, send it one short message. This uses a few of your credits.
 
 Windows (PowerShell):
@@ -277,7 +277,7 @@ curl https://llmlab.plgrid.pl/api/v1/chat/completions -H "Authorization: Bearer 
 
 Expected result: a JSON answer with a `choices` field that holds the model's
 reply. Replace `google/gemma-4-31B` with `deepseek-ai/DeepSeek-V4.1-Flash` to
-test DeepSeek. *not available for grant* means your grant cannot use that model.
+test DeepSeek. *not available for grant* means the grant behind your key cannot use that model.
 
 </details>
 

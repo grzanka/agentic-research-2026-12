@@ -41,7 +41,7 @@ Useful keys and commands in the text box (type `/` to see them all):
 | DeepSeek V4.1 Flash (PLGrid) | `deepseek-ai/DeepSeek-V4.1-Flash` | Default. Fast, large context, good at agentic work. **Only some grants can use it.** |
 | Gemma 4 31B (PLGrid) | `google/gemma-4-31B` | Fallback. Also used for the short session titles. |
 
-If you see the error *"not available for grant 'N'"*, your grant cannot use the
+If you see the error *"not available for grant 'N'"*, the grant behind your key cannot use the
 default model. Pick **Gemma 4 31B (PLGrid)** in the model list, or ask the PLGrid
 Helpdesk for access.
 

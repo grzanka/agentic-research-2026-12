@@ -4,6 +4,80 @@ opencode must know where llmlab is and which models it has. The app has no
 screen for this. Instead, you download a small ready-made settings file,
 `opencode.json`, into opencode's settings folder. You do not need Git.
 
+## On Windows: one command instead of pages 3 and 4
+
+On Windows, one command does this page and step 2 of
+[page 4](04-configure-llmlab-api-key.md) for you. It writes the settings
+file, asks for your API key, tests it with llmlab and stores it in opencode.
+
+You need:
+
+- the opencode app installed and started once ([page 2](02-install-opencode.md));
+- your API key from the trainers ([page 4, step 1](04-configure-llmlab-api-key.md#step-1-get-your-api-key)).
+
+Quit opencode first: right-click its icon in the taskbar and choose **Close
+window**. Then press the **Windows** key, type `PowerShell` and press
+**Enter**. Do not choose *Run as administrator*.
+
+Paste this command and press **Enter**:
+
+```powershell
+irm https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-windows.ps1 | iex
+```
+
+When it asks for your key, paste it (**Ctrl+V** or right-click) and press
+**Enter**. Nothing appears while you paste; that is normal.
+
+Expected result: a few steps marked `==>`, green `OK:` lines, and at the end
+`==> Done` with the next steps. Then go to
+[page 4, step 3](04-configure-llmlab-api-key.md#step-3-check-that-it-works) to
+check that it works.
+
+If you see a red `PROBLEM:` line, an error about scripts being disabled, or a
+warning from your antivirus (common on laptops managed by your institution),
+do the steps below by hand instead. They give the same result.
+
+<details>
+<summary>Explain: what the command does, and how to read it first</summary>
+
+`irm` (Invoke-RestMethod) downloads the script
+[`setup-windows.ps1`](scripts/setup-windows.ps1) from this repository, and
+`iex` (Invoke-Expression) runs it. The script:
+
+1. checks that it runs as your normal user, not as administrator;
+2. finds the opencode app; if it is missing, it offers to install it with
+   winget and asks first;
+3. writes `opencode.json` into your settings folder; an existing, different
+   file is kept as a dated backup;
+4. asks for your key without showing it, and tests it with llmlab (three tries);
+5. stores the key in opencode with the command-line program that comes with the
+   app, the same place where pasting the key in the app (page 4, step 2) puts
+   it. The key never appears on screen, in a log or in an environment variable.
+
+Running a script straight from the internet means trusting its author. The
+habit is the same as with an agent's commands: read before you run. To do
+that, download the script:
+
+```powershell
+curl.exe -fLo setup-windows.ps1 https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-windows.ps1
+```
+
+Read it:
+
+```powershell
+notepad setup-windows.ps1
+```
+
+Run it:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup-windows.ps1
+```
+
+</details>
+
+## By hand, on any system
+
 > [!TIP]
 > Have Git installed? You can use the
 > [PLGrid plugin](08-plgrid-plugin.md) instead of this page. It fetches the
@@ -270,8 +344,9 @@ Start opencode the way you did on the previous page:
 If it was already open, quit it completely first (on macOS: **Cmd+Q**), so that
 it reads the new settings.
 
-Under the text box you still see a free model, here *Nemotron 3.5 Lightning
-Free*. That is expected: opencode keeps a free model until it has your key.
+Under the text box you still see a free model (in the screenshot below
+*Nemotron 3.5 Lightning Free*; yours may differ, for example *Big Pickle*).
+That is expected: opencode keeps a free model until it has your key.
 
 Click the model name. The model list opens. The tooltip shows a keyboard
 shortcut for this: **Ctrl+'** on Windows and Linux, **Cmd+'** on macOS.
@@ -302,7 +377,7 @@ If you type `deep` instead, you see two DeepSeek models in two groups:
 | In the list | Group | Who runs it | Use it in this training? |
 |---|---|---|---|
 | DeepSeek V4.1 Flash **Free** | OpenCode | opencode's free service, outside PLGrid | **No** |
-| DeepSeek V4.1 Flash **(PLGrid)** | PLGrid Forge (Cyfronet) | llmlab, on PLGrid computers, paid by your grant | **Yes** |
+| DeepSeek V4.1 Flash **(PLGrid)** | PLGrid Forge (Cyfronet) | llmlab, on PLGrid computers, paid by the grant behind your key | **Yes** |
 
 It is the same model, run by two different services. Your text goes to the one
 you pick. Always check the group name, and pick the one with **(PLGrid)**.

@@ -214,16 +214,16 @@ If it fails:
 On every system you see a window like this, with the large **opencode** logo
 and a text box that says *Ask anything, / for commands, @ for context...*:
 
-<img src="images/02-install-3-first-start.png" alt="opencode window on Windows after the first start: logo, text box, free model and Default Project. On macOS and Linux it looks the same apart from the window frame." width="700">
+<img src="images/02-install-3-first-start.png" alt="opencode window on Windows after the first start: logo, text box with Build and the free model Big Pickle, Default Project below, and a link Connect to 75+ providers at the bottom. On macOS and Linux it looks the same apart from the window frame." width="700">
 
 *The screenshot is from Windows. On macOS and Linux the window looks the same,
 apart from the title bar and the folder path.*
 
 <!-- TODO screenshot: the same first-start window on macOS (and optionally Linux) -->
 
-- Under the text box you see a free model run by opencode (here *Nemotron 3.5
-  Lightning Free*; yours may differ). It is not llmlab yet: pages 3 and 4 change
-  that.
+- Under the text box you see **Build**, the agent mode (leave it as it is), and
+  a free model run by opencode (here *Big Pickle*; yours may differ). It is not
+  llmlab yet: pages 3 and 4 change that.
 - Below it you see the project, **Default Project**, the folder opencode works in.
 
 ## Sources

@@ -24,13 +24,20 @@ Everything runs on two free tools:
 - [OpenCode](https://opencode.ai/) is an open-source agent app. It runs on your
   own laptop, reads and writes files, and runs code.
 - [LLMLab](https://llmlab.plgrid.pl/), run by [Cyfronet](https://cyfronet.pl/),
-  provides the language models that power the agent. Researchers with a
-  [PLGrid](https://plgrid.pl/) account can use it free of charge.
+  provides the language models that power the agent.
+
+You do **not** need a PLGrid account: the trainers send each participant a
+personal llmlab API key before the training (for example by email). If you
+have a [PLGrid](https://plgrid.pl/) account, you can also
+[create your own key](01-getting-started/04-configure-llmlab-api-key.md#step-1-get-your-api-key);
+researchers at Polish scientific institutions can get one free of charge.
 
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
 with pages 2–4 in [`01-getting-started/`](01-getting-started/README.md), and
 check Python with [this page](02-exercises/00-prerequisites.md). It takes about
-20 minutes.
+20 minutes. On Windows, after installing the app,
+[one command](01-getting-started/03-configure-llmlab-endpoint.md#on-windows-one-command-instead-of-pages-3-and-4)
+does pages 3 and 4 for you.
 
 ## Plan of the day
 
@@ -73,7 +80,7 @@ The folders are numbered in the order you use them.
    14. [Exercise 12: the agent interviews you](02-exercises/14-interview.md)
 
 The settings file that page 3 downloads is in
-[`01-getting-started/config/`](01-getting-started/config/README.md). A draft
+[`01-getting-started/config/`](01-getting-started/config/README.md). The
 one-step setup script for Windows is in
 [`01-getting-started/scripts/`](01-getting-started/scripts/README.md).
 
