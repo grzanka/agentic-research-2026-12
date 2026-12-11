@@ -21,8 +21,15 @@ page 2: for the training both give the same result.
   opencode 2. The plugin does not work with opencode 1.x.
 - **No Node.js needed.** The plugin's own description asks for Node.js 18 or
   newer, but opencode runs plugins in its own built-in JavaScript runtime.
-- **Did page 2 already?** Do steps 1, 2, 4 and 5 below. Your key from
-  page 2 stays valid; the plugin uses it.
+- **Did page 2 already?** Your key from page 2 stays valid; the plugin uses
+  it.
+
+There are two ways to set it up. Both end with the same result:
+
+- **[The short way](#the-short-way-two-commands):** two commands in a terminal.
+  You need git and the terminal version of opencode.
+- **[Step by step](#step-1-check-that-git-is-installed):** you write the
+  settings file yourself and paste the key in the app. You need only git.
 
 <details>
 <summary>Explain: what is a plugin, and what is git?</summary>
@@ -38,6 +45,70 @@ published as a git repository (repo: a project folder with its history),
 so opencode calls git to download it. You do not need to know git yourself.
 
 </details>
+
+## The short way: two commands
+
+You need:
+
+- **git** (check it with `git --version`, as in
+  [step 1](#step-1-check-that-git-is-installed));
+- **the terminal version of opencode**, the `opencode` command
+  ([page 5](05-for-experts.md#the-terminal-version-of-opencode)). Check it with
+  `opencode --version`.
+
+Quit the opencode app first (on macOS: **Cmd+Q**), and open a terminal
+(Windows: PowerShell; macOS: Terminal; Linux: your usual terminal).
+
+**Followed page 2?** Then your settings file has a `provider` section that
+would hide the plugin's model list
+([why](#step-2-write-the-settings-file)). Move that file aside first; it stays
+as a backup.
+
+Windows (PowerShell):
+
+```powershell
+Move-Item -Force "$HOME\.config\opencode\opencode.json" "$HOME\.config\opencode\opencode.json.bak"
+```
+
+macOS (zsh) and Linux (bash):
+
+```bash
+mv ~/.config/opencode/opencode.json ~/.config/opencode/opencode.json.bak
+```
+
+Did not follow page 2? Skip this; *Cannot find path* or *No such file or
+directory* here means the same.
+
+Now the two commands. They are the same on all three systems.
+
+Add the plugin. opencode downloads it with git and adds it to `plugins` in
+your settings file:
+
+```bash
+opencode plugin add https://github.com/cyfronet/opencode-plugin-plgrid.git
+```
+
+Store your API key. The command asks for it: paste it (nothing appears while
+you paste) and press **Enter**:
+
+```bash
+opencode auth login plgrid
+```
+
+Followed page 2? Your key is already stored, so you can skip this command.
+
+Then restart opencode's background service, so the plugin fetches the model
+list ([step 4](#step-4-restart-opencodes-background-service) says why):
+
+```bash
+opencode service restart
+```
+
+Expected result: `opencode plugin list` shows the plugin, and `opencode models`
+lists models that start with `plgrid/`. Then check the app as in
+[step 5](#step-5-check-that-it-works).
+
+<!-- TODO verify: that `opencode plugin add` creates ~/.config/opencode/opencode.json when there is none, and the exact output of the three commands -->
 
 ## Step 1. Check that git is installed
 
@@ -220,16 +291,10 @@ Expected result: the one line from the start of this step.
   `provider` → `plgrid` section if you have one. The key is `plugins`
   (plural); opencode 2 still accepts the old `plugin`, but `plugins` is the
   current name.
-- **The terminal version** ([page 5](05-for-experts.md#the-terminal-version-of-opencode)):
-  this downloads the plugin and adds it to `plugins` in your global settings
-  file:
-
-  ```bash
-  opencode plugin add https://github.com/cyfronet/opencode-plugin-plgrid.git
-  ```
-
-  It does **not** remove page 2's `provider` section: delete that by hand.
-  `opencode plugin list` shows the installed plugins.
+- **The terminal version:** `opencode plugin add`, as in
+  [the short way](#the-short-way-two-commands). It does **not** remove
+  page 2's `provider` section: move the file aside first, or delete that
+  section by hand. `opencode plugin list` shows the installed plugins.
 
 </details>
 
