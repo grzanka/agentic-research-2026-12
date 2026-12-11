@@ -1,6 +1,6 @@
-# Files for exercise 7
+# Files for exercise 2.3
 
-Files that [Exercise 7](../09-literature.md) downloads into the project folder.
+Files that [Exercise 2.3](../23-literature.md) downloads into the project folder.
 You do not need to open them here; the agent downloads them for you.
 
 | File | What it is |

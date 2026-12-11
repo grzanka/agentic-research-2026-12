@@ -1,6 +1,6 @@
-# Files for exercise 3
+# Files for exercise 1.4
 
-Files that [Exercise 3](../05-limits.md) downloads into the project folder. You
+Files that [Exercise 1.4](../14-limits.md) downloads into the project folder. You
 do not need to open them here; the agent downloads them for you.
 
 | File | What it is |

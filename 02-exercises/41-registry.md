@@ -1,6 +1,6 @@
-# Exercise 9: facts with a source
+# Exercise 4.1: facts with a source
 
-The wiki of [Exercise 8](10-wiki.md) is easy to read, but it does not say how
+The wiki of [Exercise 2.4](24-wiki.md) is easy to read, but it does not say how
 sure each statement is. A logbook entry, a number computed from the data and a
 colleague's memory all look the same on a page. In a research project, you
 need to tell them apart: which facts were **checked**, and which were only
@@ -10,7 +10,9 @@ This page has two parts: a **demo**, in which the lecturer shows how a real
 research project keeps its facts (with Claude Code), and an **exercise**, in
 which you do the same, small, for the Galton facts in your `research-wiki`.
 
-- You need: [Exercise 8](10-wiki.md) done, in the folder `research-wiki`.
+- When: after the training. The demo (part A) is optional in session 3, if
+  there is time.
+- You need: [Exercise 2.4](24-wiki.md) done, in the folder `research-wiki`.
 - Time: 15 minutes demo, 25 minutes exercise.
 - You learn: the order of sources, the labels *basis* and *checked*, why a
   document is not a check, what to do when sources disagree, and generated
@@ -43,7 +45,7 @@ data, with agents. The repository is private; you only watch. What to look at:
    that supports it, and on to the raw files.
 5. **Open questions** are rows of a table too: the question, why it matters,
    who can answer it, and which facts the answer would change.
-   [Exercise 12](14-interview.md) uses this idea.
+   [Exercise 4.3](43-interview.md) uses this idea.
 
 Ask Claude live, for example: "Which facts about this day rest only on what
 someone remembers?" It answers from the labels in seconds, because the labels
@@ -147,12 +149,12 @@ Expected result: a good agent does **not** edit `wiki/facts.md`. It changes
 statement), and runs `scripts/build_facts.py` again.
 
 If it edits `wiki/facts.md` directly, the rule in `AGENTS.md` was only a
-request, as you know from [Exercise 3](05-limits.md). In
-[Exercise 11](13-guardrails.md) you turn such a rule into a check that runs.
+request, as you know from [Exercise 1.4](14-limits.md). In
+[Exercise 3.2](32-guardrails.md) you turn such a rule into a check that runs.
 
 ## Take home: wiki or registry?
 
-| | Wiki ([Exercise 8](10-wiki.md)) | Registry (this page) |
+| | Wiki ([Exercise 2.4](24-wiki.md)) | Registry (this page) |
 |---|---|---|
 | Good for | Reading, finding, connecting | Facts that a result depends on |
 | Form | Pages of prose, with links | Rows, with labels |
@@ -193,4 +195,4 @@ request, as you know from [Exercise 3](05-limits.md). In
 
 ---
 
-← Previous: [Exercise 8](10-wiki.md) · [Exercises overview](README.md) · Next: [Exercise 10 →](12-second-opinion.md)
+← Previous: [Exercise 3.2](32-guardrails.md) · [Exercises overview](README.md) · Next: [Exercise 4.2 →](42-second-opinion.md)

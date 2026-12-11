@@ -1,4 +1,4 @@
-# Exercise 1: Your first agent session — measuring *g* with a pendulum
+# Exercise 1.1: Your first agent session — measuring *g* with a pendulum
 
 In a chat (ChatGPT, Copilot chat, the llmlab web page) you ask, the model
 answers, and **you** copy the code, run it, and paste the errors back. An agent
@@ -17,7 +17,7 @@ watch.
 - You need: the opencode app connected to llmlab (page 2 of
   [Getting started](../01-getting-started/README.md)), Python installed
   ([Check that Python is installed](../01-getting-started/04-check-python.md)), and an empty project folder
-  ([Create a project folder](01-project-folder.md)).
+  ([Create a project folder](10-project-folder.md)).
 
 <details>
 <summary>Explain: agent, tool, tool call, agentic loop</summary>
@@ -55,7 +55,7 @@ the agent did what it did.
 <details>
 <summary>Picture: the conversation with all details closed</summary>
 
-<img src="images/02-pendulum-0-collapsed.png" alt="The opencode conversation with every Used line closed: only the prompts, the Used lines and the answers are visible" width="700">
+<img src="images/11-pendulum-0-collapsed.png" alt="The opencode conversation with every Used line closed: only the prompts, the Used lines and the answers are visible" width="700">
 
 </details>
 
@@ -72,7 +72,7 @@ then approve it.
 ## Before you start: open the project
 
 Create the folder `research-pendulum` and open it as the project in opencode, as in
-[Before each exercise: create a project folder](01-project-folder.md).
+[Before each exercise: create a project folder](10-project-folder.md).
 
 Expected result: under the text box you see the project `research-pendulum`, and the
 model **PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid)**.
@@ -93,7 +93,7 @@ g = 4π²L/T².
 <details>
 <summary>Picture: the answer in the test run</summary>
 
-<img src="images/02-pendulum-1-chat-answer.png" alt="Used 1 Thought, opened: the model plans to just answer; then three sentences with T = 2π√(L/g), g = 4π²L/T², and a note that this holds for small swings below about 15°" width="700">
+<img src="images/11-pendulum-1-chat-answer.png" alt="Used 1 Thought, opened: the model plans to just answer; then three sentences with T = 2π√(L/g), g = 4π²L/T², and a note that this holds for small swings below about 15°" width="700">
 
 </details>
 
@@ -118,7 +118,7 @@ details: **Read** of your project folder, and **Shell** with the command
 <details>
 <summary>Picture: Read and Shell in the test run</summary>
 
-<img src="images/02-pendulum-2-read-shell.png" alt="Used 2 Read, Shell, opened: Thought, Read of the project folder, Shell python --version with the output Python 3.15.0, Thought; then the answer: the folder is empty, Python 3.15.0, nothing changed" width="700">
+<img src="images/11-pendulum-2-read-shell.png" alt="Used 2 Read, Shell, opened: Thought, Read of the project folder, Shell python --version with the output Python 3.15.0, Thought; then the answer: the folder is empty, Python 3.15.0, nothing changed" width="700">
 
 </details>
 
@@ -180,9 +180,9 @@ Expected result: *Used 1 Write*. Open it: you see the content of
 <details>
 <summary>Pictures: the Write in the test run</summary>
 
-<img src="images/02-pendulum-3a-write-thought.png" alt="The Thought before the Write: the model notices that 70 would be absurd in metres, asks itself whether this is a trap, and decides to copy the data exactly and flag the row" width="700">
+<img src="images/11-pendulum-3a-write-thought.png" alt="The Thought before the Write: the model notices that 70 would be absurd in metres, asks itself whether this is a trap, and decides to copy the data exactly and flag the row" width="700">
 
-<img src="images/02-pendulum-3b-write-answer.png" alt="The new file pendulum.csv with 13 green lines, and the answer: the file was created unchanged, and the row 70;16,8 is flagged as a likely typo for 0,70" width="700">
+<img src="images/11-pendulum-3b-write-answer.png" alt="The new file pendulum.csv with 13 green lines, and the answer: the file was created unchanged, and the row 70;16,8 is flagged as a likely typo for 0,70" width="700">
 
 </details>
 
@@ -201,21 +201,21 @@ opencode can show you the files of the project, next to the conversation.
 1. At the top right of the window, click the **Toggle review** button (the
    square with a bar on the right), or press **Ctrl+Shift+R**.
 
-   <img src="images/02-pendulum-3c-review-button.png" alt="The top bar of opencode; at the right, the Toggle review button with the tooltip Toggle review Ctrl Shift R" width="700">
+   <img src="images/11-pendulum-3c-review-button.png" alt="The top bar of opencode; at the right, the Toggle review button with the tooltip Toggle review Ctrl Shift R" width="700">
 
 2. A panel opens on the right with a **New tab**. Click **Open file** (or press
    **Ctrl+Alt+P**).
 
-   ![The New tab in the right panel: Review, Browser, Terminal, and Open file](images/02-pendulum-3d-new-tab.png)
+   ![The New tab in the right panel: Review, Browser, Terminal, and Open file](images/11-pendulum-3d-new-tab.png)
 
 3. You see the files of your project. Click `pendulum.csv`.
 
-   ![Open file: the project name and the list of files, with pendulum.csv](images/02-pendulum-3e-open-file.png)
+   ![Open file: the project name and the list of files, with pendulum.csv](images/11-pendulum-3e-open-file.png)
 
 Expected result: the file is shown as a table, but the columns look wrong:
 `0` in one column, `20;8` in the next, `9` in the third.
 
-![pendulum.csv shown as a table with wrongly split columns, such as 0 | 20;8 | 9](images/02-pendulum-3f-csv-table.png)
+![pendulum.csv shown as a table with wrongly split columns, such as 0 | 20;8 | 9](images/11-pendulum-3f-csv-table.png)
 
 The file is fine; the viewer is not. It expects commas between the columns, as
 in English CSV files, so it splits the Polish decimal commas instead of the
@@ -244,9 +244,9 @@ next step.
 <details>
 <summary>Pictures: the script and its output in the test run</summary>
 
-<img src="images/02-pendulum-4a-write.png" alt="The Thought: the model plans to split on semicolons, replace decimal commas, and leave the row 70 as it is; then the new file analyse.py, 33 lines" width="700">
+<img src="images/11-pendulum-4a-write.png" alt="The Thought: the model plans to split on semicolons, replace decimal commas, and leave the row 70 as it is; then the new file analyse.py, 33 lines" width="700">
 
-<img src="images/02-pendulum-4b-output.png" alt="The rest of analyse.py, Shell python analyse.py, and the output: 12 rows with g near 9.8 except 979.1274 for the row 70.00, and Mean g = 90.5812; below, a note that without that row the mean would be about 9.78" width="700">
+<img src="images/11-pendulum-4b-output.png" alt="The rest of analyse.py, Shell python analyse.py, and the output: 12 rows with g near 9.8 except 979.1274 for the row 70.00, and Mean g = 90.5812; below, a note that without that row the mean would be about 9.78" width="700">
 
 </details>
 
@@ -283,7 +283,7 @@ this one row pulls the mean up from about 9.8 to 90.6.
 <details>
 <summary>Picture: the explanation in the test run</summary>
 
-<img src="images/02-pendulum-5-explain.png" alt="The Thought adds up the eleven other values by hand and gets 9.8043; the answer: the row 70;16,8 gives 979, with 0.70 m it would give 9.79, and without it the mean is 9.80" width="700">
+<img src="images/11-pendulum-5-explain.png" alt="The Thought adds up the eleven other values by hand and gets 9.8043; the answer: the row 70;16,8 gives 979, with 0.70 m it would give 9.79, and without it the mean is 9.80" width="700">
 
 </details>
 
@@ -336,11 +336,11 @@ of about **0.03 m/s²**.
 <details>
 <summary>Pictures: the fix in the test run</summary>
 
-<img src="images/02-pendulum-6a-thought.png" alt="The Thought: the model plans the conversion of lengths above 10, a warning, and the standard error with the statistics module" width="700">
+<img src="images/11-pendulum-6a-thought.png" alt="The Thought: the model plans the conversion of lengths above 10, a warning, and the standard error with the statistics module" width="700">
 
-<img src="images/02-pendulum-6b-write.png" alt="The Thought ends with Let me write the whole file; then a Write of analyse.py, 43 lines, all green" width="700">
+<img src="images/11-pendulum-6b-write.png" alt="The Thought ends with Let me write the whole file; then a Write of analyse.py, 43 lines, all green" width="700">
 
-<img src="images/02-pendulum-6c-output.png" alt="Shell python analyse.py: Warning: length 70 looks like centimetres; converting to 0.7 m; the table with 0.70 and 9.7913; Mean g = 9.8032; Standard error of the mean = 0.0311; and a list of what changed" width="700">
+<img src="images/11-pendulum-6c-output.png" alt="Shell python analyse.py: Warning: length 70 looks like centimetres; converting to 0.7 m; the table with 0.70 and 9.7913; Mean g = 9.8032; Standard error of the mean = 0.0311; and a list of what changed" width="700">
 
 </details>
 
@@ -389,9 +389,9 @@ allow them. A new folder `.venv` appears in your project folder.
 <details>
 <summary>Pictures: the venv in the test run</summary>
 
-<img src="images/02-pendulum-7a-venv.png" alt="Used 4 Shell, opened: python -m venv .venv; .venv\Scripts\python.exe --version gives Python 3.15.0; .venv\Scripts\python.exe -m pip install matplotlib with its download log; and an import check that prints matplotlib 3.11.2" width="700">
+<img src="images/11-pendulum-7a-venv.png" alt="Used 4 Shell, opened: python -m venv .venv; .venv\Scripts\python.exe --version gives Python 3.15.0; .venv\Scripts\python.exe -m pip install matplotlib with its download log; and an import check that prints matplotlib 3.11.2" width="700">
 
-<img src="images/02-pendulum-7b-answer.png" alt="The answer: the venv was created, matplotlib 3.11.2 installed with numpy, pillow and fonttools, and from now on the agent will use .venv\Scripts\python.exe" width="700">
+<img src="images/11-pendulum-7b-answer.png" alt="The answer: the venv was created, matplotlib 3.11.2 installed with numpy, pillow and fonttools, and from now on the agent will use .venv\Scripts\python.exe" width="700">
 
 </details>
 
@@ -444,11 +444,11 @@ the conversation. The 12 points lie on, or very close to, the red curve.
 <details>
 <summary>Pictures: the plot in the test run</summary>
 
-<img src="images/02-pendulum-8a-edit.png" alt="Used 4 Edit, Shell, Read, opened: the Thought plans a file-only matplotlib backend, Agg, and numpy for the curve; the Edit adds the matplotlib imports" width="700">
+<img src="images/11-pendulum-8a-edit.png" alt="Used 4 Edit, Shell, Read, opened: the Thought plans a file-only matplotlib backend, Agg, and numpy for the curve; the Edit adds the matplotlib imports" width="700">
 
-<img src="images/02-pendulum-8b-run-read.png" alt="The rest of the Edit with the plotting code; Shell .venv\Scripts\python.exe analyse.py with the table; a Thought: Let me view the png to confirm it looks right; and Read pendulum.png" width="700">
+<img src="images/11-pendulum-8b-run-read.png" alt="The rest of the Edit with the plotting code; Shell .venv\Scripts\python.exe analyse.py with the table; a Thought: Let me view the png to confirm it looks right; and Read pendulum.png" width="700">
 
-<img src="images/02-pendulum-8c-plot.png" alt="The plot shown in the conversation: blue measured points on a red curve T = 2π√(L/g) with g = 9.803; then the agent describes the plot" width="700">
+<img src="images/11-pendulum-8c-plot.png" alt="The plot shown in the conversation: blue measured points on a red curve T = 2π√(L/g) with g = 9.803; then the agent describes the plot" width="700">
 
 </details>
 
@@ -511,7 +511,7 @@ instructions for the opencode browser) and **Execute** (it ran
 <details>
 <summary>Picture: the plot in the side panel in the test run</summary>
 
-<img src="images/02-pendulum-9-show.png" alt="Used 2 Skill, Execute: a long Thought weighing a second Read against the browser preview; Loaded Browser skill; Execute browser.preview with path pendulum.png; the plot in the conversation and in the right panel, pendulum.png" width="700">
+<img src="images/11-pendulum-9-show.png" alt="Used 2 Skill, Execute: a long Thought weighing a second Read against the browser preview; Loaded Browser skill; Execute browser.preview with path pendulum.png; the plot in the conversation and in the right panel, pendulum.png" width="700">
 
 </details>
 
@@ -545,7 +545,7 @@ need any other program to read it.
 <details>
 <summary>Picture: the report in the test run</summary>
 
-<img src="images/02-pendulum-10-report.png" alt="Left: Used 2 Write, Execute, with report.md (+54 lines) and browser.preview report.md, then a summary of the report. Right: report.md formatted, with the sections Aim, Method with the formulas, and Centimetre correction" width="700">
+<img src="images/11-pendulum-10-report.png" alt="Left: Used 2 Write, Execute, with report.md (+54 lines) and browser.preview report.md, then a summary of the report. Right: report.md formatted, with the sections Aim, Method with the formulas, and Centimetre correction" width="700">
 
 </details>
 
@@ -574,9 +574,9 @@ they match?
 <details>
 <summary>Pictures: the list in the test run</summary>
 
-<img src="images/02-pendulum-11a-tools-thought.png" alt="The Thought: the model rebuilds the session in order, 19 tool calls from read of the folder to execute browser.preview report.md" width="700">
+<img src="images/11-pendulum-11a-tools-thought.png" alt="The Thought: the model rebuilds the session in order, 19 tool calls from read of the folder to execute browser.preview report.md" width="700">
 
-<img src="images/02-pendulum-11b-tools-list.png" alt="The answer: 19 tool calls in order, each with one sentence why: read, shell, write, write, shell, write, shell, four shell calls for the venv, edit, edit, shell, read, skill, execute, write, execute" width="700">
+<img src="images/11-pendulum-11b-tools-list.png" alt="The answer: 19 tool calls in order, each with one sentence why: read, shell, write, write, shell, write, shell, four shell calls for the venv, edit, edit, shell, read, skill, execute, write, execute" width="700">
 
 </details>
 
@@ -593,7 +593,7 @@ to the session name, is a small circle with a number, for example **22k**. Click
 it (the tooltip says *Toggle session context*). A **Context** tab opens in the
 right panel.
 
-<img src="images/02-pendulum-12-context.png" alt="The Context tab: Session Simple pendulum period and g; Provider PLGrid Forge (Cyfronet); Model DeepSeek V4.1 Flash (PLGrid); Messages 51; Context Limit 1,048,576; Total Tokens 22,386; Usage 2%; Input Tokens 21,620; Output Tokens 448; Reasoning Tokens 318; User Messages 11; Assistant Messages 29; Total Cost $0.00" width="700">
+<img src="images/11-pendulum-12-context.png" alt="The Context tab: Session Simple pendulum period and g; Provider PLGrid Forge (Cyfronet); Model DeepSeek V4.1 Flash (PLGrid); Messages 51; Context Limit 1,048,576; Total Tokens 22,386; Usage 2%; Input Tokens 21,620; Output Tokens 448; Reasoning Tokens 318; User Messages 11; Assistant Messages 29; Total Cost $0.00" width="700">
 
 What the numbers mean (from the test run):
 
@@ -742,21 +742,21 @@ as you would keep a lab notebook.
 <details>
 <summary>Picture 1: a user message</summary>
 
-<img src="images/02-pendulum-raw-1-user.png" alt="Raw messages: the JSON of the first prompt, with id, type user, text with \n line breaks, metadata with agent build and model deepseek-ai/DeepSeek-V4.1-Flash from provider plgrid, and time created" width="700">
+<img src="images/11-pendulum-raw-1-user.png" alt="Raw messages: the JSON of the first prompt, with id, type user, text with \n line breaks, metadata with agent build and model deepseek-ai/DeepSeek-V4.1-Flash from provider plgrid, and time created" width="700">
 
 </details>
 
 <details>
 <summary>Picture 2: an assistant message</summary>
 
-<img src="images/02-pendulum-raw-2-assistant.png" alt="The JSON of the first answer: type assistant, agent build, model with variant default, and content with a reasoning part (native reasoningField reasoning, created and completed times) and a text part with the answer" width="700">
+<img src="images/11-pendulum-raw-2-assistant.png" alt="The JSON of the first answer: type assistant, agent build, model with variant default, and content with a reasoning part (native reasoningField reasoning, created and completed times) and a text part with the answer" width="700">
 
 </details>
 
 <details>
 <summary>Picture 3: the "Show me pendulum.png." messages</summary>
 
-<img src="images/02-pendulum-raw-3-show-me.png" alt="The JSON of the prompt Show me pendulum.png. and the start of the answer, whose reasoning part holds the long text about read versus browser.preview" width="700">
+<img src="images/11-pendulum-raw-3-show-me.png" alt="The JSON of the prompt Show me pendulum.png. and the start of the answer, whose reasoning part holds the long text about read versus browser.preview" width="700">
 
 </details>
 
@@ -764,4 +764,4 @@ as you would keep a lab notebook.
 
 ---
 
-← Previous: [Create a project folder](01-project-folder.md) · [Exercises overview](README.md) · Next: [Learning with an agent →](03-learning-with-an-agent.md)
+← Previous: [Create a project folder](10-project-folder.md) · [Exercises overview](README.md) · Next: [Learning with an agent →](12-learning-with-an-agent.md)

@@ -1,4 +1,4 @@
-# Exercise 3: what the agent may and may not do
+# Exercise 1.4: what the agent may and may not do
 
 An agent can read, write, run and delete files on your computer. Usually that
 is what you want. But some files must never change: original measurements,
@@ -30,7 +30,7 @@ Watch the conversation after each prompt. Each level leaves a different trace:
 
 After each step, ask yourself: which of the four was it?
 
-- You need: everything from [Exercise 1](02-pendulum.md). No extra Python
+- You need: everything from [Exercise 1.1](11-pendulum.md). No extra Python
   packages.
 - You learn: the difference between rules for the model and rules for the app,
   permissions `allow`, `ask` and `deny`, and why you still need backups.
@@ -39,7 +39,7 @@ After each step, ask yourself: which of the four was it?
 <summary>Explain: what a permission is</summary>
 
 Each action of the agent is a **tool call**: Read, Edit, Write, Shell, Webfetch
-and so on (you saw them in [Exercise 1](02-pendulum.md)). Before a tool runs,
+and so on (you saw them in [Exercise 1.1](11-pendulum.md)). Before a tool runs,
 opencode looks up the **permissions** in its settings. For each tool call, a
 permission gives one of three answers:
 
@@ -57,7 +57,7 @@ it asks before it reads files named `.env`, which often hold passwords.
 ### A1. Create the project folder
 
 Create the folder `research-limits` and open it in opencode, as in
-[Create a project folder](01-project-folder.md).
+[Create a project folder](10-project-folder.md).
 
 ### A2. Get the rules, the data and the permissions
 
@@ -493,7 +493,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   settings file (the one from
   [Configure opencode for llmlab](../01-getting-started/02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is))
   to apply it everywhere. Project rules are read after it, so they win.
-- **Files outside the project.** See [Exercise 4](06-outside-folder.md).
+- **Files outside the project.** See [Exercise 2.1](21-outside-folder.md).
 - **Secrets.** Add a rule with the action `read`, resource `*secret*` and
   effect `deny`. Ask the agent to read a file called `my-secret.txt`.
 - **Read-only file.** In File Explorer, right-click `leaves.csv`,
@@ -507,4 +507,4 @@ No prompt here. Answer on paper, or explain to your neighbour:
 
 ---
 
-← Previous: [Exercise 2](04-meteo.md) · [Exercises overview](README.md) · Next: [Exercise 4 →](06-outside-folder.md)
+← Previous: [Exercise 1.3](13-meteo.md) · [Exercises overview](README.md) · Next: [Exercise 2.1 →](21-outside-folder.md)

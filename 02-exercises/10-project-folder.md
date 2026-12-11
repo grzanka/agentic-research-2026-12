@@ -8,7 +8,7 @@ The rule: **one project = one folder**. Each exercise gets its own new, empty
 folder. That keeps the files of different exercises apart.
 
 You create the folder from inside opencode. Here the folder for
-[Exercise 1](02-pendulum.md) is called `research-pendulum`. Later exercises tell you
+[Exercise 1.1](11-pendulum.md) is called `research-pendulum`. Later exercises tell you
 the name of their folder; repeat these steps with that name.
 
 <details>
@@ -22,7 +22,7 @@ The project folder is where the agent works, but it is **not a wall**. With the
 default settings, the agent can also read and change files elsewhere on your
 computer, without asking you. It does so only when a tool call names such a
 file, and every tool call shows in the conversation, so nothing happens
-unseen. [Exercise 4](06-outside-folder.md) shows how to make opencode ask you
+unseen. [Exercise 2.1](21-outside-folder.md) shows how to make opencode ask you
 first.
 
 </details>
@@ -39,14 +39,14 @@ Under the text box you see the current project; after installing it is
 **Default Project**. Click it, or press **Ctrl+Shift+O** (macOS:
 **Cmd+Shift+O**).
 
-![Windows: the project name "Default Project" under the text box, with the tooltip "Choose project Ctrl Shift O"](images/01-project-1-choose-project.png)
+![Windows: the project name "Default Project" under the text box, with the tooltip "Choose project Ctrl Shift O"](images/10-project-1-choose-project.png)
 
 ## Step 2. Add a project
 
 A list of projects opens. Click **Add project** (or press **Ctrl+O**, macOS:
 **Cmd+O**).
 
-![Windows: the project list: Default Project, Other projects, and Add project](images/01-project-2-add-project.png)
+![Windows: the project list: Default Project, Other projects, and Add project](images/10-project-2-add-project.png)
 
 ## Step 3. Create the folder and select it
 
@@ -62,18 +62,18 @@ The window looks like File Explorer.
 1. Click **This PC** on the left, then **Documents**. Click **New folder** at
    the top.
 
-   <img src="images/01-project-3-new-folder.png" alt="Windows: Open project window with the New folder button at the top highlighted" width="700">
+   <img src="images/10-project-3-new-folder.png" alt="Windows: Open project window with the New folder button at the top highlighted" width="700">
 
 2. A new folder appears, with its name ready to type over. Type
    `research-pendulum` and press **Enter**. (In the picture the folder is called
    `exercise02`; use `research-pendulum`.)
 
-   <img src="images/01-project-4-name-folder.png" alt="Windows: a new folder in the list, its name being typed" width="700">
+   <img src="images/10-project-4-name-folder.png" alt="Windows: a new folder in the list, its name being typed" width="700">
 
 3. Double-click the new folder to go into it. It is empty, so the window says
    *No items match your search*. That is fine. Click **Select Folder**.
 
-   <img src="images/01-project-5-select-folder.png" alt="Windows: Open project window inside the empty new folder, with the Select Folder button" width="700">
+   <img src="images/10-project-5-select-folder.png" alt="Windows: Open project window inside the empty new folder, with the Select Folder button" width="700">
 
 ### macOS
 
@@ -106,7 +106,7 @@ Expected result: opencode shows the new project under the text box, with its
 full path on the right, ending in `research-pendulum`, and the model
 **PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid)** in the text box.
 
-<img src="images/01-project-6-project-open.png" alt="Windows: opencode with the new project under the text box, its path on the right, and DeepSeek V4.1 Flash (PLGrid) selected" width="700">
+<img src="images/10-project-6-project-open.png" alt="Windows: opencode with the new project under the text box, its path on the right, and DeepSeek V4.1 Flash (PLGrid) selected" width="700">
 
 If you see a different model, click its name and choose **DeepSeek V4.1 Flash
 (PLGrid)**.
@@ -160,4 +160,4 @@ project name under the text box and choose `research-pendulum` from the list.
 
 ---
 
-← Previous: [4. Check that Python is installed](../01-getting-started/04-check-python.md) · [Overview](README.md) · Next: [Exercise 1 →](02-pendulum.md)
+← Previous: [4. Check that Python is installed](../01-getting-started/04-check-python.md) · [Exercises overview](README.md) · Next: [Exercise 1.1 →](11-pendulum.md)

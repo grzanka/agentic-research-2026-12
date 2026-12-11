@@ -1,4 +1,4 @@
-# Exercise 7: where does the word "regression" come from?
+# Exercise 2.3: where does the word "regression" come from?
 
 Every PhD student does literature research: finding where an idea started,
 reading the original paper, and sometimes getting the numbers out of an old
@@ -13,10 +13,11 @@ related. You read what the agent finds online, compare it with what it "knows"
 from memory, then go to Galton's own paper of 1886, a scanned PDF in **your**
 folder of papers, and get his original numbers out of it.
 
-- You need: [Exercise 4](06-outside-folder.md) (a data folder outside the
-  project) and [Exercise 5](07-parallel.md) (subagents). This exercise uses
+- You need: [Exercise 2.1](21-outside-folder.md) (a data folder outside the
+  project) and [Exercise 2.2](22-parallel.md) (subagents). This exercise uses
   both.
-- Time: about 90 minutes. Parts E and F can be done in a second sitting.
+- Time: about 90 minutes. In session 2, do parts A to C (about 40 minutes);
+  parts D to F after the training.
 - You learn: memory versus sources, searching Wikipedia and arXiv with
   subagents, checking that references exist, paywalls and legal copies,
   reading a scanned PDF from your own folder, transcribing a table and
@@ -45,7 +46,7 @@ source of unknown origin. It cannot tell you on which page it read something.
 ### A1. Create the project folder
 
 Create the folder `research-literature` and open it in opencode, as in
-[Create a project folder](01-project-folder.md). Put it in the same place as
+[Create a project folder](10-project-folder.md). Put it in the same place as
 your other exercise folders, for example **Documents**.
 
 ### A2. Fill your own library
@@ -93,7 +94,7 @@ files. In short:
 | File | What it says |
 |---|---|
 | `AGENTS.md` | Keep apart what you read in a source and what you know from memory. Give the page of every claim. Never invent a reference. Keep a list of sources in `sources/SOURCES.md`. Do not get around a paywall. Read `../research-library`, never change it. |
-| `opencode.json` | Ask me before going into any folder outside the project, except `research-library`. The agent may read `research-library` without asking, but never change it. As in [Exercise 4](06-outside-folder.md). |
+| `opencode.json` | Ask me before going into any folder outside the project, except `research-library`. The agent may read `research-library` without asking, but never change it. As in [Exercise 2.1](21-outside-folder.md). |
 
 ### A4. Restart, and prepare the tools
 
@@ -146,7 +147,7 @@ may be right. You do not know yet which parts.
 ### C1. Wikipedia and arXiv in parallel
 
 Two independent searches: a job for two subagents, as in
-[Exercise 5](07-parallel.md). Long addresses stay on their own lines:
+[Exercise 2.2](22-parallel.md). Long addresses stay on their own lines:
 
 ```text
 Search two kinds of sources at the same time. Start two general
@@ -415,7 +416,7 @@ image, and the answer **no**. In the text, decimal points are lost (`725`
 instead of `72.5`), and empty cells disappear, so you cannot tell which column
 a number belongs to. Open `results/table-i.png` (**Open file**):
 
-<img src="images/09-literature-1-table-i.png" alt="Table I of Galton 1886: numbers of adult children by height of children and of mid-parents, with totals and medians" width="700">
+<img src="images/23-literature-1-table-i.png" alt="Table I of Galton 1886: numbers of adult children by height of children and of mid-parents, with totals and medians" width="700">
 
 ```text
 Transcribe Table I from the image into data/galton-table1.csv.
@@ -438,8 +439,8 @@ a number that is mentioned in the text.
 ### E4. Digitize a plot
 
 Galton also drew the medians as a plot. Getting numbers out of a plot is
-called **digitizing**. It works like the measuring in
-[Exercise 6](08-photo.md): pixels, a reference, a check image.
+called **digitizing**. It works like measuring a photo
+([Exercise 3.1](31-photo.md), in session 3): pixels, a reference, a check image.
 
 ```text
 Render PDF page 4 of ../research-library/galton-1886-regression.pdf
@@ -449,7 +450,7 @@ Describe the left figure: the scales, the lines, the markers.
 
 Expected result: a description close to this. Compare with the image:
 
-<img src="images/09-literature-2-plate-ix.png" alt="Plate IX of Galton 1886: Rate of Regression in Hereditary Stature, with lines for mid-parents and children" width="700">
+<img src="images/23-literature-2-plate-ix.png" alt="Plate IX of Galton 1886: Rate of Regression in Hereditary Stature, with lines for mid-parents and children" width="700">
 
 - left scale: height in inches, 64 to 72; right scale: deviation from the
   average (68¼ inches, the line M), −4 to +4;
@@ -474,7 +475,7 @@ Expected result: a script, perhaps after a few tries, and a marked image.
 Open `results/plate-ix-marked.png`: every red mark must sit on a circle, not on
 a letter or a line crossing. In our test run:
 
-<img src="images/09-literature-3-plate-ix-marked.png" alt="Plate IX with the nine digitized points marked by red circles, and the values from Table I in blue" width="500">
+<img src="images/23-literature-3-plate-ix-marked.png" alt="Plate IX with the nine digitized points marked by red circles, and the values from Table I in blue" width="500">
 
 If a mark is in the wrong place, say which one, for example: "The third point
 is on the letter C, not on the circle. Search only near each dashed line."
@@ -671,7 +672,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
 <details>
 <summary>Going further</summary>
 
-- **A checker for citations.** As in [Exercise 5](07-parallel.md), ask an
+- **A checker for citations.** As in [Exercise 2.2](22-parallel.md), ask an
   Explore subagent to check every page number in
   `results/regression-origin.md` against the PDFs. It can only read, so it
   cannot "fix" the report to fit.
@@ -693,4 +694,4 @@ No prompt here. Answer on paper, or explain to your neighbour:
 
 ---
 
-← Previous: [Exercise 6](08-photo.md) · [Exercises overview](README.md) · Next: [Exercise 8 →](10-wiki.md)
+← Previous: [Exercise 2.2](22-parallel.md) · [Exercises overview](README.md) · Next: [Exercise 2.4 →](24-wiki.md)

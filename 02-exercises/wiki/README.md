@@ -1,7 +1,7 @@
-# Files for exercises 8 to 11
+# Files for Exercises 2.4, 3.2, 4.1 and 4.2
 
-Files that [Exercise 8](../10-wiki.md) downloads into the project folder
-`research-wiki`. Exercises 9 to 11 continue in the same folder. You do not need to
+Files that [Exercise 2.4](../24-wiki.md) downloads into the project folder
+`research-wiki`. Exercises 3.2, 4.1 and 4.2 continue in the same folder. You do not need to
 open them here; the agent downloads them for you.
 
 | File | What it is |

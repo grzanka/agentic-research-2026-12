@@ -4,7 +4,7 @@
 
 opencode always works in one folder, called the **project**. It reads and
 changes the files in that folder. With the default settings it can also reach
-files outside it; [Exercise 4](../02-exercises/06-outside-folder.md) shows how
+files outside it; [Exercise 2.1](../02-exercises/21-outside-folder.md) shows how
 to limit that. You see the current project under the text box; right after
 installing it is **Default Project**. On the right of the same line opencode
 shows its folder, a folder *Default Project* that it creates in your
@@ -25,7 +25,7 @@ For real work, use a separate folder for each task: one project = one folder.
 Click the project name under the text box (or press **Ctrl+Shift+O**; macOS:
 **Cmd+Shift+O**), then **Add project**, and choose or create your folder. The
 exercises show this step by step, with pictures:
-[Create a project folder](../02-exercises/01-project-folder.md).
+[Create a project folder](../02-exercises/10-project-folder.md).
 
 ## Ask the first question
 

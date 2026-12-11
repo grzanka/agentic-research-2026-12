@@ -1,4 +1,4 @@
-# Exercise 5: several agents at once
+# Exercise 2.2: several agents at once
 
 So far, one agent did one thing after another. But many questions about data
 do not depend on each other: frost, heat and wind can be studied at the same
@@ -10,8 +10,8 @@ answered by its own subagent, and then let the main agent combine the
 answers. On the way you will see what subagents are good for, what they cost,
 and what nobody checks unless you do.
 
-- You need: everything from [Exercise 1](02-pendulum.md). You do not need to
-  have finished [Exercise 2](04-meteo.md): you download its result, the data
+- You need: everything from [Exercise 1.1](11-pendulum.md). You do not need to
+  have finished [Exercise 1.3](13-meteo.md): you download its result, the data
   as one table.
 - You learn: subagents and child sessions, preparing shared things before
   parallel work, one output folder per task, what parallel work costs, and
@@ -44,7 +44,7 @@ commands; **Explore** can only read and search. You can also define your own
 ### A1. Create the project folder
 
 Create the folder `research-parallel` and open it in opencode, as in
-[Create a project folder](01-project-folder.md).
+[Create a project folder](10-project-folder.md).
 
 ### A2. Get the rules and the data
 
@@ -61,9 +61,9 @@ Save it as data/meteo.parquet. Then show me AGENTS.md. Do nothing else.
 Expected result: some **Webfetch**, **Write** or **Shell** calls, then the
 rules of the project. `data/meteo.parquet` is about 11 MB: the whole weather
 archive of 2006-2026, combined into one table, as in part B of
-[Exercise 2](04-meteo.md).
+[Exercise 1.3](13-meteo.md).
 
-If you did Exercise 2, you can copy your own `data/meteo.parquet` from the
+If you did Exercise 1.3, you can copy your own `data/meteo.parquet` from the
 `research-meteo` folder instead.
 
 ### A3. Prepare what all agents share
@@ -139,7 +139,7 @@ reports. All the work (scripts, errors, retries) stayed in the child sessions.
 
 In the main session, click the small circle with the token count next to the
 session name, as in
-[Exercise 1, step 12](02-pendulum.md#step-12-how-big-was-this-session). Then
+[Exercise 1.1, step 12](11-pendulum.md#step-12-how-big-was-this-session). Then
 do the same in one child session.
 
 Expected result: the main session is small; each child session has its own,
@@ -152,7 +152,7 @@ agent doing all three tasks would. Compare with your guess from B1.
 - **A clean main session.** Each subagent starts empty and returns only a
   short report. The main session does not fill up with every script and error
   message, so it stays fast and focused. Remember from
-  [Learning with an agent](03-learning-with-an-agent.md): a long session is
+  [Learning with an agent](12-learning-with-an-agent.md): a long session is
   slow, expensive and confused.
 - **Time.** Independent tasks finish sooner when they run at the same time.
 - **Focus.** Each subagent has one small task, with nothing else in its
@@ -307,7 +307,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   ```
 
   Start a new session and ask: "Use the checker subagent to check all files in
-  results/." The permissions are the ones from [Exercise 3](05-limits.md):
+  results/." The permissions are the ones from [Exercise 1.4](14-limits.md):
   this helper can never change your files.
 - **Parallel sessions yourself.** Instead of subagents, open two sessions in
   the same project and give each its own task. You are then the main agent:
@@ -319,4 +319,4 @@ No prompt here. Answer on paper, or explain to your neighbour:
 
 ---
 
-← Previous: [Exercise 4](06-outside-folder.md) · [Exercises overview](README.md) · Next: [Exercise 6 →](08-photo.md)
+← Previous: [Exercise 2.1](21-outside-folder.md) · [Exercises overview](README.md) · Next: [Exercise 2.3 →](23-literature.md)

@@ -1,6 +1,6 @@
-# Files for exercise 10
+# Files for exercise 4.2
 
-Files that [Exercise 10](../12-second-opinion.md) downloads into the project
+Files that [Exercise 4.2](../42-second-opinion.md) downloads into the project
 folder `research-wiki`. You do not need to open them here; the agent downloads them
 for you.
 

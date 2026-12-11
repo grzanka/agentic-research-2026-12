@@ -1,6 +1,6 @@
-# Files for exercise 12
+# Files for exercise 4.3
 
-Files that [Exercise 12](../14-interview.md) downloads into the project folder.
+Files that [Exercise 4.3](../43-interview.md) downloads into the project folder.
 You do not need to open them here; the agent downloads them for you.
 
 | File | What it is |

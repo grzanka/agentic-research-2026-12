@@ -1,4 +1,4 @@
-# Exercise 2: Twenty years of weather in Katowice
+# Exercise 1.3: Twenty years of weather in Katowice
 
 The weather station of GIG (Główny Instytut Górnictwa) in Katowice has measured
 temperature, humidity, wind, rain and more every 30 minutes since 2006. The
@@ -12,10 +12,10 @@ exercise.
 
 This time the agent works in **learning mode**: it explains what it does, and
 you predict, check and change things yourself. Read
-[Learning with an agent](03-learning-with-an-agent.md) first.
+[Learning with an agent](12-learning-with-an-agent.md) first.
 
 - Three parts. Each part is a new session.
-- You need: everything from [Exercise 1](02-pendulum.md), and about 300 MB of
+- You need: everything from [Exercise 1.1](11-pendulum.md), and about 300 MB of
   free disk space.
 - You learn: rules in `AGENTS.md`, a plan in a file, sessions and handover
   notes, `@` for files, checking data, CSV versus Parquet, and changing code
@@ -41,7 +41,7 @@ ZIP file (16 MB) in this course's
 ### A1. Create the project folder
 
 Create the folder `research-meteo` and open it in opencode, as in
-[Create a project folder](01-project-folder.md).
+[Create a project folder](10-project-folder.md).
 
 ### A2. Get the rules file
 
@@ -360,7 +360,7 @@ and that the analysis should use only data/meteo.parquet.
 ```
 
 Before you leave, click the small circle with the token count next to the
-session name, as in [Exercise 1, step 12](02-pendulum.md#step-12-how-big-was-this-session).
+session name, as in [Exercise 1.1, step 12](11-pendulum.md#step-12-how-big-was-this-session).
 In our test run, this session ended at about 180,000 tokens: each of the last
 prompts sent that much to the model again. Over the whole session, the model
 read about 5 million tokens. That is why part C starts a new session.
@@ -558,4 +558,4 @@ No prompt here. Answer on paper, or explain to your neighbour:
 
 ---
 
-← Previous: [Learning with an agent](03-learning-with-an-agent.md) · [Exercises overview](README.md) · Next: [Exercise 3 →](05-limits.md)
+← Previous: [Learning with an agent](12-learning-with-an-agent.md) · [Exercises overview](README.md) · Next: [Exercise 1.4 →](14-limits.md)

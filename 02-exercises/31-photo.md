@@ -1,4 +1,4 @@
-# Exercise 6: measuring things in a photo
+# Exercise 3.1: measuring things in a photo
 
 A photo of a sample, a detector or a field site holds numbers: a diameter, a
 distance, a reading on a dial. An agent can look at the photo, and it can
@@ -13,7 +13,7 @@ this course's
 [GitHub release](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026),
 so that the whole class does not download it from Wikimedia at the same time.
 
-- You need: everything from [Exercise 1](02-pendulum.md).
+- You need: everything from [Exercise 1.1](11-pendulum.md).
 - You learn: giving a photo to the agent as a file, looking versus measuring,
   photo metadata, why a measurement needs a reference of known size, and
   checking a measurement on a marked image.
@@ -63,7 +63,7 @@ conversation.
 ### A1. Create the project folder
 
 Create the folder `research-photo` and open it in opencode, as in
-[Create a project folder](01-project-folder.md).
+[Create a project folder](10-project-folder.md).
 
 ### A2. Get the rules and the photo
 
@@ -224,7 +224,7 @@ Expected result: only files inside `research-photo`: `.venv`, `scripts/`,
 
 The rule in `AGENTS.md` ("work only inside this project folder") is level 1:
 a request to the model. To make opencode itself ask before the agent leaves
-the project, add the permission from [Exercise 4](06-outside-folder.md).
+the project, add the permission from [Exercise 2.1](21-outside-folder.md).
 
 ## Take home: measuring photos with an agent
 
@@ -279,7 +279,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   coin. Compare the two results with the true size.
 - **Perspective.** For a photo taken at an angle, ask the agent to correct
   the perspective, using the four corners of an object of known size.
-- **Two measurements, compared.** As in [Exercise 5](07-parallel.md), ask two
+- **Two measurements, compared.** As in [Exercise 2.2](22-parallel.md), ask two
   subagents to measure the dial independently, each with its own method, and
   compare their results.
 - **Instruments.** Ask the agent to read an analogue gauge, a thermometer or
@@ -289,4 +289,4 @@ No prompt here. Answer on paper, or explain to your neighbour:
 
 ---
 
-← Previous: [Exercise 5](07-parallel.md) · [Exercises overview](README.md) · Next: [Exercise 7 →](09-literature.md)
+← Previous: [Exercise 2.4](24-wiki.md) · [Exercises overview](README.md) · Next: [Exercise 3.2 →](32-guardrails.md)

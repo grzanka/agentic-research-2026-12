@@ -1,7 +1,7 @@
-# Exercise 8: a wiki that the agent keeps
+# Exercise 2.4: a wiki that the agent keeps
 
 A session forgets everything when it ends
-([Learning with an agent](03-learning-with-an-agent.md)). Your files stay. So
+([Learning with an agent](12-learning-with-an-agent.md)). Your files stay. So
 let the agent write what it learns into files, and keep them up to date: a
 small **wiki**, a set of linked Markdown pages about your topic. Each new
 paper you read makes it richer, and each new session starts from it instead of
@@ -10,12 +10,13 @@ from zero.
 The pattern comes from Andrej Karpathy, who published it in April 2026 as an
 "idea file" to give to an agent:
 [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f).
-You use it on the topic of [Exercise 7](09-literature.md): where the word
+You use it on the topic of [Exercise 2.3](23-literature.md): where the word
 *regression* comes from.
 
-- You need: everything from [Exercise 1](02-pendulum.md). Exercise 7 helps,
+- You need: everything from [Exercise 1.1](11-pendulum.md). Exercise 2.3 helps,
   but is not required.
-- Time: about 40 minutes. Exercises 9 to 11 continue in the same folder.
+- Time: about 40 minutes. In session 2, do parts A and B; part C after the
+  training if time runs out. Exercises 3.2, 4.1 and 4.2 continue in the same folder.
 - You learn: raw sources versus a compiled wiki, the operations ingest, query
   and lint, and how a new session uses what an old one wrote.
 
@@ -46,7 +47,7 @@ reading is done once and kept.
 ### A1. Create the project folder
 
 Create the folder `research-wiki` and open it in opencode, as in
-[Create a project folder](01-project-folder.md).
+[Create a project folder](10-project-folder.md).
 
 ### A2. Get the schema and the sources
 
@@ -165,7 +166,7 @@ Fix the first two items. Leave the rest.
 
 **What to notice:** the agent finds where the sources disagree, but it cannot
 settle it. For that you need the primary source, or a rule for which source
-wins: that is [Exercise 9](11-registry.md).
+wins: that is [Exercise 4.1](41-registry.md).
 
 ## Take home
 
@@ -207,4 +208,4 @@ wins: that is [Exercise 9](11-registry.md).
 
 ---
 
-← Previous: [Exercise 7](09-literature.md) · [Exercises overview](README.md) · Next: [Exercise 9 →](11-registry.md)
+← Previous: [Exercise 2.3](23-literature.md) · [Exercises overview](README.md) · Next: [Exercise 3.1 →](31-photo.md)

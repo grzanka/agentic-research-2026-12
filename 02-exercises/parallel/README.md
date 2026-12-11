@@ -1,6 +1,6 @@
-# Files for exercise 5
+# Files for exercise 2.2
 
-Files that [Exercise 5](../07-parallel.md) downloads into the project folder.
+Files that [Exercise 2.2](../22-parallel.md) downloads into the project folder.
 You do not need to open them here; the agent downloads them for you.
 
 | File | What it is |
@@ -11,6 +11,6 @@ The data file `meteo.parquet` is not in this repository. It is attached to the
 release
 [GIG Katowice weather data 2006-2026](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026):
 the whole archive combined into one table, as in part B of
-[Exercise 2](../04-meteo.md). Licence CC BY 4.0.
+[Exercise 1.3](../13-meteo.md). Licence CC BY 4.0.
 
 [← Back to the exercises](../README.md) · [Main README](../../README.md)

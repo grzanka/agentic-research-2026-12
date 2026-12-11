@@ -1,6 +1,6 @@
-# Files for exercise 2
+# Files for exercise 1.3
 
-Files that [Exercise 2](../04-meteo.md) downloads into the project folder. You
+Files that [Exercise 1.3](../13-meteo.md) downloads into the project folder. You
 do not need to open them here; the agent downloads them for you.
 
 | File | What it is |

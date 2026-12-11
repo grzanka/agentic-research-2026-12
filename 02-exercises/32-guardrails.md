@@ -1,7 +1,7 @@
-# Exercise 11: rules that run
+# Exercise 3.2: rules that run
 
-Since [Exercise 2](04-meteo.md) you have written rules into `AGENTS.md`. In
-[Exercise 3](05-limits.md) you saw their limit: a rule there is a **request**
+Since [Exercise 1.3](13-meteo.md) you have written rules into `AGENTS.md`. In
+[Exercise 1.4](14-limits.md) you saw their limit: a rule there is a **request**
 to the model. It usually follows it, but nothing makes it. Permissions in
 `opencode.json` are enforced by the app, but they can only allow or forbid a
 tool. Most rules of a project are about **content**: "every page cites a
@@ -11,9 +11,12 @@ a small program that runs, and fails when a rule is broken.
 This page has a **demo** (the lecturer, with Claude Code, on a real research
 project) and an **exercise** (you, with opencode, in `research-wiki`).
 
-- You need: [Exercise 8](10-wiki.md) and [Exercise 9](11-registry.md) done,
-  in the folder `research-wiki`.
-- Time: 15 minutes demo, 25 minutes exercise.
+- When: the lecturer shows the demo (part A) in session 3. Do the exercise
+  (part B) after the training, once you have done
+  [Exercise 4.1](41-registry.md).
+- You need, for the exercise: [Exercise 2.4](24-wiki.md) and
+  [Exercise 4.1](41-registry.md) done, in the folder `research-wiki`.
+- Time: 10 to 15 minutes demo, 25 minutes exercise.
 - You learn: three levels of rules (request, permission, check), turning a
   rule into a script, and what makes a check run without the model.
 
@@ -35,8 +38,9 @@ a hook of the agent app), the model cannot skip it.
 
 ## Part A: demo, checks in a research project
 
-The lecturer opens the research repository of
-[Exercise 9](11-registry.md) in Claude Code. What to look at:
+The lecturer opens a real research repository in Claude Code: a measurement
+campaign with proton beams, whose list of facts is the topic of
+[Exercise 4.1](41-registry.md). What to look at:
 
 1. **One rules file for every agent.** `AGENTS.md` holds the rules;
    `CLAUDE.md` imports it with one line (`@AGENTS.md`) and adds only what is
@@ -49,7 +53,7 @@ The lecturer opens the research repository of
 3. **Tests that guard generated files.** A test rebuilds the generated pages
    from the registry and fails if they differ from what is in the repository.
    A hand edit of a generated page cannot survive: the rule of
-   [Exercise 9, B5](11-registry.md#b5-test-the-rule), enforced.
+   [Exercise 4.1, B5](41-registry.md#b5-test-the-rule), enforced.
 4. **The registry refuses nonsense.** A test fails on an unknown field, or on
    a number in a typed column that does not appear in the text of the value.
 5. **Skills: procedures loaded when needed.** A skill is a Markdown file of
@@ -59,7 +63,7 @@ The lecturer opens the research repository of
    rules of every session stay short.
 6. **Worktrees for parallel agents.** Each agent works in its own copy of the
    repository, on its own branch (a git *worktree*). The rule of
-   [Exercise 5](07-parallel.md), "one task, one output folder", made
+   [Exercise 2.2](22-parallel.md), "one task, one output folder", made
    structural.
 7. **Before every pull request, the full test suite.** `CLAUDE.md` says so,
    and the agent runs it, about 70 seconds on 8 processes. Watch what happens
@@ -82,7 +86,7 @@ Run it, and show me its output. Do not fix anything yet.
 ```
 
 Expected result: a script, a run, and a list of problems. Most wikis have a
-few after Exercises 8 to 10: a page missing from the index, a link to a page
+few after Exercises 2.4, 4.1 and 4.2: a page missing from the index, a link to a page
 that was never written. If it prints "wiki OK" at once, break a rule on
 purpose (B4) to see that the check works.
 
@@ -115,10 +119,10 @@ https://galton.org/essays/1870-1879/galton-1877-roy-soc-typical-laws-heredity.pd
 Then ingest raw/galton-1877.pdf.
 ```
 
-Expected result: the ingest, as in Exercise 8, and at the end a run of
+Expected result: the ingest, as in Exercise 2.4, and at the end a run of
 `check_wiki.py`, perhaps a fix, and "wiki OK". The new source defines the word
 **reversion** (journal page 291): a good moment to update F2 of
-[Exercise 9](11-registry.md) from *inference* to *document*.
+[Exercise 4.1](41-registry.md) from *inference* to *document*.
 
 If the agent finishes without running the check, the rule was a request, and
 the model skipped it. Say: "Run the check, as AGENTS.md says."
@@ -179,4 +183,4 @@ colleague, or you.
 
 ---
 
-← Previous: [Exercise 10](12-second-opinion.md) · [Exercises overview](README.md) · Next: [Exercise 12 →](14-interview.md)
+← Previous: [Exercise 3.1](31-photo.md) · [Exercises overview](README.md) · Next: [Exercise 4.1 →](41-registry.md)

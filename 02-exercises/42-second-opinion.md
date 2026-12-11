@@ -1,13 +1,13 @@
-# Exercise 10: a second opinion
+# Exercise 4.2: a second opinion
 
-In [Exercise 5](07-parallel.md), nobody compared the results of the
-subagents, and a broken wind vane went unnoticed. In [Exercise 8](10-wiki.md),
+In [Exercise 2.2](22-parallel.md), nobody compared the results of the
+subagents, and a broken wind vane went unnoticed. In [Exercise 2.4](24-wiki.md),
 the agent wrote a wiki with page numbers. Are they right? Checking every page
 yourself takes long. Let another agent do the first pass: a **checker** that
 may only read, and a **second model** that answers the same questions
 independently.
 
-- You need: [Exercise 8](10-wiki.md) done, in the folder `research-wiki`.
+- You need: [Exercise 2.4](24-wiki.md) done, in the folder `research-wiki`.
 - Time: about 30 minutes.
 - You learn: a read-only checker subagent, checking citations page by page,
   why a check by the same model is weaker, and comparing two models.
@@ -40,7 +40,7 @@ Then show me its content. Do nothing else.
 ```
 
 Expected result: a file that defines a subagent **checker**. Its permissions
-forbid any edit, as in [Exercise 3](05-limits.md). Its task: for every cited
+forbid any edit, as in [Exercise 1.4](14-limits.md). Its task: for every cited
 statement, open that page of the source, and say *confirmed*, *not found* or
 *contradicted*, with a short quote as evidence.
 
@@ -151,7 +151,7 @@ model gives the PDF page, the other the journal page.
   restart opencode.
 - **The checker edits a page.** It should not be able to. Check the
   permissions block in `checker.md`. A Shell command can still write a file,
-  as in [Exercise 3, part D](05-limits.md#part-d-the-gap-in-the-lock): look
+  as in [Exercise 1.4, part D](14-limits.md#part-d-the-gap-in-the-lock): look
   at its tool calls.
 - **The checker confirms everything, fast.** Ask the main agent: "Did the
   checker extract the text of each cited page? Show me its tool calls." A
@@ -161,15 +161,15 @@ model gives the PDF page, the other the journal page.
 <summary>Going further</summary>
 
 - **Check the facts.** Ask the checker to check every row of `facts.csv`
-  from [Exercise 9](11-registry.md) against its source.
+  from [Exercise 4.1](41-registry.md) against its source.
 - **A checker on the other model.** Add the line `model:
   plgrid/google/gemma-4-31B` to the header of `checker.md`, so that the
   checker always runs on a different model from the writer.
 - **Two transcriptions.** Let both models transcribe Table I of Galton's
-  paper, as in [Exercise 7](09-literature.md), and compare cell by cell.
+  paper, as in [Exercise 2.3](23-literature.md), and compare cell by cell.
 
 </details>
 
 ---
 
-← Previous: [Exercise 9](11-registry.md) · [Exercises overview](README.md) · Next: [Exercise 11 →](13-guardrails.md)
+← Previous: [Exercise 4.1](41-registry.md) · [Exercises overview](README.md) · Next: [Exercise 4.3 →](43-interview.md)

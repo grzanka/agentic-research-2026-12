@@ -95,6 +95,11 @@ cd research-demo
 - On the `_b` page Windows is the main path, with Windows screenshots; macOS
   and Linux get folded sections under each step. This is the only place where
   the systems are not treated as equals.
+- Exercise pages in `02-exercises/` follow the sessions of the plan of the day:
+  the first digit is the session (1 to 3, or 4 for after the training), the
+  second the order within it: `11-pendulum.md`, `23-literature.md`. The
+  exercise label matches the file: *Exercise 2.3*. Keep the session tables in
+  `02-exercises/README.md` and the main `README.md` in step.
 - Images in `01-getting-started/images/` start with the number of the page that uses them,
   then the step: `02-endpoint-2-mkdir.png`.
 - Embed wide screenshots (browser pages, app windows) with

@@ -1,4 +1,4 @@
-# Exercise 12: the agent interviews you
+# Exercise 4.3: the agent interviews you
 
 Much of what a project needs is in nobody's files: why a measurement was
 repeated, which column is in which unit, which samples are suspect. It is in
@@ -9,8 +9,8 @@ write the answers down.
 This is the last exercise. It is about **your own** research, and you take
 home a ready start for using an agent in it.
 
-- You need: [Exercise 1](02-pendulum.md). The ideas of Exercises 4, 8, 9 and
-  11 help you go on afterwards.
+- You need: [Exercise 1.1](11-pendulum.md). The ideas of Exercises 2.1, 2.4, 4.1
+  and 3.2 help you go on afterwards.
 - Time: about 40 minutes.
 - You learn: interview mode, answers kept in your own words and labelled as
   recollection, open questions as a table, and draft rules for your project.
@@ -18,7 +18,7 @@ home a ready start for using an agent in it.
 <details>
 <summary>Explain: the research project of the demos does this too</summary>
 
-In the research repository shown in [Exercise 9](11-registry.md), the agents
+In the research repository shown in [Exercise 4.1](41-registry.md), the agents
 keep a table of open questions: the question, why it matters, who can answer
 it, and which facts the answer would change. A script prints one sheet per
 person, in the order of a session. Then the agent and the person sit down for
@@ -41,7 +41,7 @@ Two lessons from it:
 ### A1. Create the project folder
 
 Create the folder `research-myproject` and open it in opencode, as in
-[Create a project folder](01-project-folder.md). Do **not** put your data in
+[Create a project folder](10-project-folder.md). Do **not** put your data in
 it yet.
 
 ### A2. Get the interview rules
@@ -69,14 +69,14 @@ Interview me about my research project and my data. Start.
 
 Expected result: one sentence about what is sent to the model, then the first
 question, often with choices to click (the question tool of
-[Exercise 2](04-meteo.md)). Answer as you would answer a new colleague. "I do
+[Exercise 1.3](13-meteo.md)). Answer as you would answer a new colleague. "I do
 not know" and "I would have to check" are good answers: they become open
 questions.
 
 <!-- TODO: screenshot of the first interview question. -->
 
 **Privacy:** everything you type goes to the model at llmlab, as in
-[Exercise 4](06-outside-folder.md). Describe your data; do not paste personal
+[Exercise 2.1](21-outside-folder.md). Describe your data; do not paste personal
 data of study participants, passwords, or anything you may not share.
 
 ### B2. Keep going
@@ -116,7 +116,7 @@ them: you, your supervisor, or the data?
 
 ### C2. A second opinion on the summary
 
-As in [Exercise 10](12-second-opinion.md), let a fresh agent check that the
+As in [Exercise 4.2](42-second-opinion.md), let a fresh agent check that the
 summary says only what you said. Start a **new session**:
 
 ```text
@@ -139,19 +139,19 @@ agent. This is the start of the `AGENTS.md` of your real project.
 The course in one list. In the folder of your real project:
 
 1. **Rules:** rename `AGENTS.draft.md` to `AGENTS.md`
-   ([Learning with an agent](03-learning-with-an-agent.md)). Keep the
-   learning mode of [Exercise 2](04-meteo.md) as long as you want to learn.
+   ([Learning with an agent](12-learning-with-an-agent.md)). Keep the
+   learning mode of [Exercise 1.3](13-meteo.md) as long as you want to learn.
 2. **Data:** keep the raw data read-only, in a folder outside the project, and
-   allow only that folder ([Exercise 4](06-outside-folder.md)). Put a
-   `.venv` in the project ([Exercise 1](02-pendulum.md)).
+   allow only that folder ([Exercise 2.1](21-outside-folder.md)). Put a
+   `.venv` in the project ([Exercise 1.1](11-pendulum.md)).
 3. **Literature:** a `raw/` folder and a wiki that the agent keeps
-   ([Exercise 7](09-literature.md), [Exercise 8](10-wiki.md)).
+   ([Exercise 2.3](23-literature.md), [Exercise 2.4](24-wiki.md)).
 4. **Facts:** the numbers your thesis depends on, in a table with *basis* and
-   *checked* ([Exercise 9](11-registry.md)); open questions in
+   *checked* ([Exercise 4.1](41-registry.md)); open questions in
    `questions.csv`.
 5. **Checks:** turn the rules that matter into scripts that fail
-   ([Exercise 11](13-guardrails.md)), and let a second agent or model check
-   what matters most ([Exercise 10](12-second-opinion.md)).
+   ([Exercise 3.2](32-guardrails.md)), and let a second agent or model check
+   what matters most ([Exercise 4.2](42-second-opinion.md)).
 6. **You:** read what the agent wrote, predict before it runs, and check the
    results as you would check a new colleague's work.
 
@@ -165,7 +165,7 @@ The course in one list. In the folder of your real project:
   own words, as AGENTS.md says." Compare one answer with what you typed.
 - **You have no project of your own yet.** Interview mode works on any
   project: let the agent interview your neighbour about theirs, or answer
-  about the weather data of [Exercise 2](04-meteo.md) as if it were yours.
+  about the weather data of [Exercise 1.3](13-meteo.md) as if it were yours.
 
 <details>
 <summary>Going further</summary>
@@ -177,11 +177,11 @@ The course in one list. In the folder of your real project:
   "Read the notes and questions.csv, and ask me only the open questions."
 - **Facts from the interview.** Turn the answers that your analysis depends
   on into rows of `facts.csv`, with basis *recollection* and checked
-  *untested*, as in [Exercise 9](11-registry.md). Then check them against the
+  *untested*, as in [Exercise 4.1](41-registry.md). Then check them against the
   data.
 
 </details>
 
 ---
 
-← Previous: [Exercise 11](13-guardrails.md) · [Exercises overview](README.md) · [Main README](../README.md)
+← Previous: [Exercise 4.2](42-second-opinion.md) · [Exercises overview](README.md) · [Main README](../README.md)

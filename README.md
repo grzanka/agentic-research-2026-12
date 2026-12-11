@@ -65,21 +65,25 @@ The folders are numbered in the order you use them.
    5. [opencode and Claude Code](01-getting-started/05-opencode-vs-claude-code.md)
    6. [For experts: other ways to set up](01-getting-started/06-for-experts.md)
    7. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/07-plgrid-plugin.md)
-2. [`02-exercises/`](02-exercises/README.md) — hands-on tasks with copy-paste prompts:
-   1. [Before each exercise: create a project folder](02-exercises/01-project-folder.md)
-   2. [Exercise 1: your first agent session — measuring *g* with a pendulum](02-exercises/02-pendulum.md)
-   3. [Learning with an agent: sessions, AGENTS.md and learning mode](02-exercises/03-learning-with-an-agent.md)
-   4. [Exercise 2: twenty years of weather in Katowice](02-exercises/04-meteo.md)
-   5. [Exercise 3: what the agent may and may not do](02-exercises/05-limits.md)
-   6. [Exercise 4: files outside the project folder](02-exercises/06-outside-folder.md)
-   7. [Exercise 5: several agents at once](02-exercises/07-parallel.md)
-   8. [Exercise 6: measuring things in a photo](02-exercises/08-photo.md)
-   9. [Exercise 7: where does the word "regression" come from?](02-exercises/09-literature.md)
-   10. [Exercise 8: a wiki that the agent keeps](02-exercises/10-wiki.md)
-   11. [Exercise 9: facts with a source](02-exercises/11-registry.md)
-   12. [Exercise 10: a second opinion](02-exercises/12-second-opinion.md)
-   13. [Exercise 11: rules that run](02-exercises/13-guardrails.md)
-   14. [Exercise 12: the agent interviews you](02-exercises/14-interview.md)
+2. [`02-exercises/`](02-exercises/README.md) — hands-on tasks with copy-paste prompts, by session
+   ([how to create a project folder](02-exercises/10-project-folder.md) before each one):
+   - Session 1, from chatbot to agent:
+     [1.1 Pendulum](02-exercises/11-pendulum.md) ·
+     [1.2 Learning with an agent](02-exercises/12-learning-with-an-agent.md) ·
+     [1.3 Weather in Katowice](02-exercises/13-meteo.md) ·
+     [1.4 What the agent may do](02-exercises/14-limits.md)
+   - Session 2, literature research:
+     [2.1 Files outside the project](02-exercises/21-outside-folder.md) ·
+     [2.2 Several agents at once](02-exercises/22-parallel.md) ·
+     [2.3 Where "regression" comes from](02-exercises/23-literature.md) ·
+     [2.4 A wiki the agent keeps](02-exercises/24-wiki.md)
+   - Session 3, extending agents:
+     [3.1 Measuring a photo](02-exercises/31-photo.md) ·
+     [3.2 Rules that run](02-exercises/32-guardrails.md)
+   - After the training:
+     [4.1 Facts with a source](02-exercises/41-registry.md) ·
+     [4.2 A second opinion](02-exercises/42-second-opinion.md) ·
+     [4.3 The agent interviews you](02-exercises/43-interview.md)
 
 The settings file that page 2 downloads is in
 [`01-getting-started/config/`](01-getting-started/config/README.md). The

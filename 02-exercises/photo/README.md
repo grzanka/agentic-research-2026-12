@@ -1,6 +1,6 @@
-# Files for exercise 6
+# Files for exercise 3.1
 
-Files that [Exercise 6](../08-photo.md) downloads into the project folder. You
+Files that [Exercise 3.1](../31-photo.md) downloads into the project folder. You
 do not need to open them here; the agent downloads them for you.
 
 | File | What it is |

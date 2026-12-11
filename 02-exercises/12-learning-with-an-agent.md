@@ -1,6 +1,6 @@
 # Learning with an agent: sessions, AGENTS.md and learning mode
 
-In [Exercise 1](02-pendulum.md) you watched what an agent can do. From now on
+In [Exercise 1.1](11-pendulum.md) you watched what an agent can do. From now on
 we change roles: **the agent explains, you learn.** This page explains why, and
 the three things you need for it: sessions, the file `AGENTS.md`, and learning
 mode.
@@ -38,7 +38,7 @@ name, and opencode keeps a list of them for each project. A session holds:
 
 **What a session remembers:** everything said and done in it. With every new
 prompt, the **whole session so far** is sent to the model again. You saw this
-in [Exercise 1, step 12](02-pendulum.md#step-12-how-big-was-this-session): the
+in [Exercise 1.1, step 12](11-pendulum.md#step-12-how-big-was-this-session): the
 input was hundreds of times larger than the output.
 
 **What a session does not remember:** anything from other sessions. A new
@@ -68,7 +68,7 @@ note for a colleague who takes over your lab shift.
 
 - **Cost.** Every prompt sends the whole session again. A session ten times
   longer makes every prompt about ten times more expensive in credits. In a
-  test run of part B of Exercise 2, the last prompts sent about 180,000 tokens
+  test run of part B of Exercise 1.3, the last prompts sent about 180,000 tokens
   each, and the session as a whole about 5 million.
 - **Quality.** A long session is full of old details, wrong attempts and
   corrections. The model has to find what matters now among all of that, and
@@ -140,8 +140,8 @@ Add one of these to your prompts, or send them on their own:
 
 The last one makes the agent stop and show you its questions, each with
 options to click, instead of guessing. You try it in
-[Exercise 2, step C5](04-meteo.md#c5-short-report-let-the-agent-ask-you).
+[Exercise 1.3, step C5](13-meteo.md#c5-short-report-let-the-agent-ask-you).
 
 ---
 
-← Previous: [Exercise 1](02-pendulum.md) · [Overview](README.md) · Next: [Exercise 2 →](04-meteo.md)
+← Previous: [Exercise 1.1](11-pendulum.md) · [Exercises overview](README.md) · Next: [Exercise 1.3 →](13-meteo.md)

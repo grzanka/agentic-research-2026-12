@@ -1,6 +1,6 @@
-# Files for exercise 4
+# Files for exercise 2.1
 
-Files that [Exercise 4](../06-outside-folder.md) downloads into the project
+Files that [Exercise 2.1](../21-outside-folder.md) downloads into the project
 folder. You do not need to open them here; the agent downloads them for you.
 
 | File | What it is |
