@@ -8,6 +8,7 @@ of the page it belongs to, then the step.
 | [02-install-1-home.png](02-install-1-home.png) | [2. Install the opencode app](../02-install-opencode.md): opencode home page with the Desktop, Terminal, Mobile and SDK cards |
 | [02-install-2-download.png](02-install-2-download.png) | [2. Install the opencode app](../02-install-opencode.md): download list of the Desktop card |
 | [02-install-3-first-start.png](02-install-3-first-start.png) | [2. Install the opencode app](../02-install-opencode.md): window after the first start |
+| [03-endpoint-1-configured.png](03-endpoint-1-configured.png) | [3. Configure opencode for llmlab, part 1](../03-configure-llmlab-endpoint.md), one command: the app after the setup script, with the PLGrid model selected |
 | [03-endpoint-2-mkdir.png](03-endpoint-2-mkdir.png) | [3. Configure opencode for llmlab, part 1](../03-configure-llmlab-endpoint.md), step 2: create the folder |
 | [03-endpoint-3-download.png](03-endpoint-3-download.png) | Part 1, step 3: download the settings file |
 | [03-endpoint-4-check-file.png](03-endpoint-4-check-file.png) | Part 1, step 4: content of the settings file |

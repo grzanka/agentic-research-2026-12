@@ -57,11 +57,18 @@ creates at its first start.
 ### Expected result
 
 Windows and Linux: a few steps marked `==>`, green `OK:` lines, and at the end
-`==> Done` with the next steps. Then go to
-[page 4, step 3](04-configure-llmlab-api-key.md#step-3-check-that-it-works) to
-check that it works.
+`==> Done` with the next steps.
 
 <!-- TODO screenshot: the Windows script run in PowerShell, ending with ==> Done (and the same on Linux) -->
+
+Start opencode. Under the text box you see **PLGrid Forge (Cyfronet) /
+DeepSeek V4.1 Flash (PLGrid)**, already selected:
+
+<img src="images/03-endpoint-1-configured.png" alt="opencode window on Linux after the setup script: the text box with Build and PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid) selected, Default Project below" width="700">
+
+Then go to
+[page 4, step 3](04-configure-llmlab-api-key.md#step-3-check-that-it-works) to
+check that it works.
 
 If you see a red `PROBLEM:` line, an error about scripts being disabled, or a
 warning from your antivirus (common on laptops managed by your institution),
