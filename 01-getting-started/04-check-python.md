@@ -88,7 +88,7 @@ Expected result: no output. After a few seconds the prompt comes back. You can
 leave the test folder where it is.
 
 If all steps worked, you are ready: go to
-[Create a project folder](../02-exercises/10-project-folder.md).
+[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
 
 ### Install Python on Windows
 
@@ -244,7 +244,7 @@ python3 -m venv /tmp/venv-check
 Expected result: no output. After a few seconds the prompt comes back.
 
 If all steps worked, you are ready: go to
-[Create a project folder](../02-exercises/10-project-folder.md).
+[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
 
 ### Install Python on macOS
 
@@ -321,7 +321,7 @@ Expected result: no output. After a few seconds the prompt comes back. If you
 see *ensurepip is not available*, install venv (below).
 
 If all steps worked, you are ready: go to
-[Create a project folder](../02-exercises/10-project-folder.md).
+[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
 
 ### Install pip and venv on Linux
 
@@ -385,4 +385,4 @@ name your environment in the prompt, for example *Use my conda environment
 
 ---
 
-← Previous: [3. First steps in opencode](03-first-steps.md) · [Overview](README.md) · Next: [Exercises →](../02-exercises/README.md)
+← Previous: [3. First steps in opencode](03-first-steps.md) · [Overview](README.md) · Next: [Session 1 →](../02-session-1-chatbot-to-agent/README.md)
