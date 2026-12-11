@@ -174,7 +174,10 @@ sudo dnf install ./opencode-desktop-linux-x86_64.rpm
 ```
 
 Expected result: the command ends without an error. Start the app from the
-application menu: search for `OpenCode`.
+application menu: search for `OpenCode`. With apt, the last line may be a note
+that starts with `N: Download is performed unsandboxed as root`. It is harmless:
+apt's download helper cannot read your home folder, so apt reads the file as
+root instead. The app is installed.
 
 **AppImage.** First mark the file as executable (on ARM64 the file ends in
 `-arm64.AppImage`):
@@ -202,6 +205,9 @@ If it fails:
   start the AppImage with `--appimage-extract-and-run` after its name.
 - **`Permission denied`** when you start the AppImage: the `chmod +x` step is
   missing. Run it, then start the file again.
+- **`cd: ~/Downloads: No such file or directory`:** your system is in another
+  language, and the folder has a translated name (in Polish `~/Pobrane`). Use
+  that name in the `cd` command.
 - **apt or dnf cannot find the file:** you are not in the folder with the
   file, or the file name differs. Run `ls` to see the
   files in the current folder, and type the start of the name followed by

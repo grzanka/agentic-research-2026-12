@@ -1,21 +1,29 @@
 # Setup scripts
 
-Scripts that do the setup of pages 3 and 4 in one step. Page 3 links to it
-([On Windows: one command](../03-configure-llmlab-endpoint.md#on-windows-one-command-instead-of-pages-3-and-4)),
-with the manual steps as fallback. **Not yet tested on a real Windows
-computer.**
+Scripts that do the setup of pages 3 and 4 in one step, on Windows and on
+Linux. Page 3 links to them
+([On Windows and Linux: one command](../03-configure-llmlab-endpoint.md#on-windows-and-linux-one-command-instead-of-pages-3-and-4)),
+with the manual steps as fallback. Both do the same steps and print the same
+messages.
 
 | File | What it does |
 |---|---|
 | [`setup-windows.ps1`](setup-windows.ps1) | Windows (PowerShell 5.1 or 7): writes the llmlab settings file, asks for your API key without showing it, tests the key, and stores it in opencode with the command-line program that comes with the app |
+| [`setup-linux.sh`](setup-linux.sh) | Linux (bash, curl): the same steps, for the .deb, .rpm and AppImage versions of the app. **Not yet tested on a real Linux computer.** |
 
-Before participants use it, test it on a clean Windows 11 laptop and on a
-university-managed one. Things to check:
+The Windows script was run once on a Windows 11 laptop (11 December 2026) and
+stored the key. Before participants use it, also test it on a
+university-managed laptop: check that Defender and Group Policy let it run.
 
-- that the app installs the command-line program in
-  `%LOCALAPPDATA%\Programs\ai.opencode.desktop\resources\opencode-cli.exe`;
+Before participants use the Linux script, test it on Ubuntu (.deb), Fedora
+(.rpm) and with the AppImage. Things to check:
+
+- that the app's command-line program is in
+  `~/.config/ai.opencode.desktop/cli/<version>/opencode-cli` after the first
+  start, and for .deb and .rpm also in `/opt/<name>/resources/opencode-cli`;
+- that the script notices the open app (it looks for its processes with
+  `pgrep`);
 - that `auth import` accepts the key the script sends, and that the app then
-  shows the llmlab models;
-- that Defender and Group Policy on a managed laptop let it run.
+  shows the llmlab models.
 
 [← Back to Getting started](../README.md) · [Main README](../../README.md)

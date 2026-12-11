@@ -35,8 +35,8 @@ researchers at Polish scientific institutions can get one free of charge.
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
 with pages 2–4 in [`01-getting-started/`](01-getting-started/README.md), and
 check Python with [this page](02-exercises/00-prerequisites.md). It takes about
-20 minutes. On Windows, after installing the app,
-[one command](01-getting-started/03-configure-llmlab-endpoint.md#on-windows-one-command-instead-of-pages-3-and-4)
+20 minutes. On Windows and Linux, after installing the app,
+[one command](01-getting-started/03-configure-llmlab-endpoint.md#on-windows-and-linux-one-command-instead-of-pages-3-and-4)
 does pages 3 and 4 for you.
 
 ## Plan of the day
@@ -81,7 +81,7 @@ The folders are numbered in the order you use them.
 
 The settings file that page 3 downloads is in
 [`01-getting-started/config/`](01-getting-started/config/README.md). The
-one-step setup script for Windows is in
+one-step setup scripts for Windows and Linux are in
 [`01-getting-started/scripts/`](01-getting-started/scripts/README.md).
 
 ## How this repository was made

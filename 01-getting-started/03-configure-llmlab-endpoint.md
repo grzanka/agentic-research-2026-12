@@ -4,9 +4,9 @@ opencode must know where llmlab is and which models it has. The app has no
 screen for this. Instead, you download a small ready-made settings file,
 `opencode.json`, into opencode's settings folder. You do not need Git.
 
-## On Windows: one command instead of pages 3 and 4
+## On Windows and Linux: one command instead of pages 3 and 4
 
-On Windows, one command does this page and step 2 of
+On Windows and Linux, one command does this page and step 2 of
 [page 4](04-configure-llmlab-api-key.md) for you. It writes the settings
 file, asks for your API key, tests it with llmlab and stores it in opencode.
 
@@ -15,11 +15,13 @@ You need:
 - the opencode app installed and started once ([page 2](02-install-opencode.md));
 - your API key from the trainers ([page 4, step 1](04-configure-llmlab-api-key.md#step-1-get-your-api-key)).
 
+### Windows
+
 Quit opencode first: right-click its icon in the taskbar and choose **Close
 window**. Then press the **Windows** key, type `PowerShell` and press
 **Enter**. Do not choose *Run as administrator*.
 
-Paste this command and press **Enter**:
+Paste this command and press **Enter** (PowerShell):
 
 ```powershell
 irm https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-windows.ps1 | iex
@@ -28,10 +30,38 @@ irm https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-g
 When it asks for your key, paste it (**Ctrl+V** or right-click) and press
 **Enter**. Nothing appears while you paste; that is normal.
 
-Expected result: a few steps marked `==>`, green `OK:` lines, and at the end
+### macOS
+
+There is no script for macOS yet. Follow the steps
+[by hand](#by-hand-on-any-system) below, then page 4.
+
+### Linux
+
+Quit opencode first: close its window. Then open a terminal (on Ubuntu press
+**Ctrl+Alt+T**). Do not use `sudo`.
+
+Paste this command and press **Enter** (bash):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-linux.sh | bash
+```
+
+When it asks for your key, paste it (**Ctrl+Shift+V**, or right-click and
+**Paste**) and press **Enter**. Nothing appears while you paste; that is
+normal.
+
+Using the AppImage? Start it once and close it before you run the command:
+the script finds opencode's command-line program in the folder the app
+creates at its first start.
+
+### Expected result
+
+Windows and Linux: a few steps marked `==>`, green `OK:` lines, and at the end
 `==> Done` with the next steps. Then go to
 [page 4, step 3](04-configure-llmlab-api-key.md#step-3-check-that-it-works) to
 check that it works.
+
+<!-- TODO screenshot: the Windows script run in PowerShell, ending with ==> Done (and the same on Linux) -->
 
 If you see a red `PROBLEM:` line, an error about scripts being disabled, or a
 warning from your antivirus (common on laptops managed by your institution),
@@ -40,23 +70,25 @@ do the steps below by hand instead. They give the same result.
 <details>
 <summary>Explain: what the command does, and how to read it first</summary>
 
-`irm` (Invoke-RestMethod) downloads the script
-[`setup-windows.ps1`](scripts/setup-windows.ps1) from this repository, and
-`iex` (Invoke-Expression) runs it. The script:
+The command downloads a script from this repository and runs it:
+[`setup-windows.ps1`](scripts/setup-windows.ps1) on Windows (`irm` downloads
+it, `iex` runs it), [`setup-linux.sh`](scripts/setup-linux.sh) on Linux
+(`curl` downloads it, `bash` runs it). Both scripts do the same:
 
-1. checks that it runs as your normal user, not as administrator;
-2. finds the opencode app; if it is missing, it offers to install it with
-   winget and asks first;
-3. writes `opencode.json` into your settings folder; an existing, different
+1. check that they run as your normal user, not as administrator or root;
+2. find the opencode app; on Windows, if it is missing, the script offers to
+   install it with winget and asks first;
+3. write `opencode.json` into your settings folder; an existing, different
    file is kept as a dated backup;
-4. asks for your key without showing it, and tests it with llmlab (three tries);
-5. stores the key in opencode with the command-line program that comes with the
+4. ask for your key without showing it, and test it with llmlab (three tries);
+5. store the key in opencode with the command-line program that comes with the
    app, the same place where pasting the key in the app (page 4, step 2) puts
    it. The key never appears on screen, in a log or in an environment variable.
 
 Running a script straight from the internet means trusting its author. The
-habit is the same as with an agent's commands: read before you run. To do
-that, download the script:
+habit is the same as with an agent's commands: read before you run.
+
+**Windows** (PowerShell). Download the script:
 
 ```powershell
 curl.exe -fLo setup-windows.ps1 https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-windows.ps1
@@ -72,6 +104,24 @@ Run it:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\setup-windows.ps1
+```
+
+**Linux** (bash). Download the script:
+
+```bash
+curl -fLO https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-linux.sh
+```
+
+Read it (press **q** to leave):
+
+```bash
+less setup-linux.sh
+```
+
+Run it:
+
+```bash
+bash setup-linux.sh
 ```
 
 </details>
