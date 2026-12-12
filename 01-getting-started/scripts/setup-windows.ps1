@@ -1,7 +1,7 @@
 # setup-windows.ps1 -- DRAFT, not published, not tested on Windows yet.
 #
 # One-command setup of the opencode desktop app for llmlab (PLGrid Forge,
-# Cyfronet) on Windows. It replaces pages 3 and 4 (step 2) of the training.
+# Cyfronet) on Windows. It is step 2 of page 2a of the training (parts 2 and 3 of page 2b by hand).
 #
 # Run (PowerShell, as your normal user, NOT as administrator):
 #   irm https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-windows.ps1 | iex
@@ -49,7 +49,7 @@ function Invoke-LlmlabSetup {
     $CredentialLabel = 'llmlab (setup script)'
     $WingetId        = 'Anomaly.OpenCode.Desktop'
     $AppId           = 'ai.opencode.desktop'
-    $HelpPage4       = 'page 4, step 2 ("Give the key to opencode")'
+    $HelpPage4       = 'page 2b, step 3.2 ("Give the key to opencode")'
 
     # ---- Output helpers -----------------------------------------------------
     function Say([string]$Text)  { Write-Host $Text }
@@ -197,12 +197,12 @@ function Invoke-LlmlabSetup {
     # ---- 0. Preflight -----------------------------------------------------
     Step 'Checking this computer'
     if ($env:OS -ne 'Windows_NT') {
-        Fail 'This script is for Windows. On macOS and Linux follow pages 3 and 4.'
+        Fail 'This script is for Windows. On macOS and Linux follow page 2a.'
         return
     }
     if ($ExecutionContext.SessionState.LanguageMode -ne 'FullLanguage') {
         Fail "PowerShell runs in $($ExecutionContext.SessionState.LanguageMode) mode on this computer (usually set by your IT department)."
-        Say  '    The script cannot work in this mode. Follow pages 3 and 4 by hand instead.'
+        Say  '    The script cannot work in this mode. Follow page 2b, parts 2 and 3, by hand instead.'
         return
     }
     $identity = [System.Security.Principal.WindowsIdentity]::GetCurrent()
@@ -233,7 +233,7 @@ function Invoke-LlmlabSetup {
         }
         if (-not $cli) {
             Warn 'Continuing without the app: the settings file is written, but the key cannot be stored.'
-            Say  '    Install the app from https://opencode.ai/ (page 2), then run this command again.'
+            Say  '    Install the app from https://opencode.ai/ (page 2a, step 1), then run this command again.'
         }
     }
     if ($cli) { Ok "found: $($cli.Source)" }
@@ -381,7 +381,7 @@ function Invoke-LlmlabSetup {
         Say  "    Start opencode and paste your key with /connect, as on $HelpPage4."
     }
     if ([Environment]::GetEnvironmentVariable('PLGRID_API_KEY', 'User')) {
-        Say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 7).'
+        Say '    Note: the environment variable PLGRID_API_KEY is also set for your user (page 6).'
         Say '    A key stored in opencode takes precedence over it.'
     }
     Write-Host ''

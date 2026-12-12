@@ -1,7 +1,8 @@
 # Config
 
 A ready-made opencode configuration that connects opencode to PLGrid Forge
-(llmlab). How to install it: [3. Configure opencode for llmlab, part 1](../03-configure-llmlab-endpoint.md).
+(llmlab). How to install it: [2a. The quick way](../02-setup-opencode-llmlab_a.md) (the setup script downloads it) or
+[2b. Step by step, part 2](../02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is).
 
 | File | What it does |
 |---|---|

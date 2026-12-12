@@ -29,15 +29,17 @@ Everything runs on two free tools:
 You do **not** need a PLGrid account: the trainers send each participant a
 personal llmlab API key before the training (for example by email). If you
 have a [PLGrid](https://plgrid.pl/) account, you can also
-[create your own key](01-getting-started/04-configure-llmlab-api-key.md#step-1-get-your-api-key);
+[create your own key](01-getting-started/02-setup-opencode-llmlab_b.md#31-get-your-api-key);
 researchers at Polish scientific institutions can get one free of charge.
 
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
-with pages 2–4 in [`01-getting-started/`](01-getting-started/README.md), and
-check Python with [this page](02-exercises/00-prerequisites.md). It takes about
-20 minutes. On Windows and Linux, after installing the app,
-[one command](01-getting-started/03-configure-llmlab-endpoint.md#on-windows-and-linux-one-command-instead-of-pages-3-and-4)
-does pages 3 and 4 for you.
+with page 2 in [`01-getting-started/`](01-getting-started/README.md), and
+check Python with [this page](01-getting-started/04-check-python.md). It takes about
+20 minutes. Page 2 comes in two versions with the same result:
+[2a, the quick way](01-getting-started/02-setup-opencode-llmlab_a.md), with
+one command on Windows and Linux, and
+[2b, step by step](01-getting-started/02-setup-opencode-llmlab_b.md), with
+every click explained.
 
 ## Plan of the day
 
@@ -55,31 +57,34 @@ The folders are numbered in the order you use them.
 
 1. [`01-getting-started/`](01-getting-started/README.md) — what an agent is, and setting up opencode with llmlab:
    1. [Chatbot or agent](01-getting-started/01-chatbot-or-agent.md)
-   2. [Install the opencode app](01-getting-started/02-install-opencode.md)
-   3. [Configure opencode for llmlab, part 1: the address](01-getting-started/03-configure-llmlab-endpoint.md)
-   4. [Configure opencode for llmlab, part 2: the API key](01-getting-started/04-configure-llmlab-api-key.md)
-   5. [First steps in opencode](01-getting-started/05-first-steps.md)
-   6. [opencode and Claude Code](01-getting-started/06-opencode-vs-claude-code.md)
-   7. [For experts: other ways to set up](01-getting-started/07-for-experts.md)
-   8. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/08-plgrid-plugin.md)
-2. [`02-exercises/`](02-exercises/README.md) — hands-on tasks with copy-paste prompts:
-   0. [Before the exercises: check that Python is installed](02-exercises/00-prerequisites.md)
-   1. [Before each exercise: create a project folder](02-exercises/01-project-folder.md)
-   2. [Exercise 1: your first agent session — measuring *g* with a pendulum](02-exercises/02-pendulum.md)
-   3. [Learning with an agent: sessions, AGENTS.md and learning mode](02-exercises/03-learning-with-an-agent.md)
-   4. [Exercise 2: twenty years of weather in Katowice](02-exercises/04-meteo.md)
-   5. [Exercise 3: what the agent may and may not do](02-exercises/05-limits.md)
-   6. [Exercise 4: files outside the project folder](02-exercises/06-outside-folder.md)
-   7. [Exercise 5: several agents at once](02-exercises/07-parallel.md)
-   8. [Exercise 6: measuring things in a photo](02-exercises/08-photo.md)
-   9. [Exercise 7: where does the word "regression" come from?](02-exercises/09-literature.md)
-   10. [Exercise 8: a wiki that the agent keeps](02-exercises/10-wiki.md)
-   11. [Exercise 9: facts with a source](02-exercises/11-registry.md)
-   12. [Exercise 10: a second opinion](02-exercises/12-second-opinion.md)
-   13. [Exercise 11: rules that run](02-exercises/13-guardrails.md)
-   14. [Exercise 12: the agent interviews you](02-exercises/14-interview.md)
+   2. Set up opencode and llmlab, one of:
+      [2a. The quick way](01-getting-started/02-setup-opencode-llmlab_a.md) or
+      [2b. Step by step](01-getting-started/02-setup-opencode-llmlab_b.md)
+   3. [First steps in opencode](01-getting-started/03-first-steps.md)
+   4. [Check that Python is installed](01-getting-started/04-check-python.md)
+   5. [opencode and Claude Code](01-getting-started/05-opencode-vs-claude-code.md)
+   6. [For experts: other ways to set up](01-getting-started/06-for-experts.md)
+   7. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/07-plgrid-plugin.md)
+2. [`02-session-1-chatbot-to-agent/`](02-session-1-chatbot-to-agent/README.md) — session 1, from chatbot to agent
+   ([create a project folder](02-session-1-chatbot-to-agent/10-project-folder.md) before each exercise):
+   [1.1 Pendulum](02-session-1-chatbot-to-agent/11-pendulum.md) ·
+   [1.2 Learning with an agent](02-session-1-chatbot-to-agent/12-learning-with-an-agent.md) ·
+   [1.3 Weather in Katowice](02-session-1-chatbot-to-agent/13-meteo.md) ·
+   [1.4 What the agent may do](02-session-1-chatbot-to-agent/14-limits.md)
+3. [`03-session-2-literature/`](03-session-2-literature/README.md) — session 2, literature research:
+   [2.1 Files outside the project](03-session-2-literature/21-outside-folder.md) ·
+   [2.2 Several agents at once](03-session-2-literature/22-parallel.md) ·
+   [2.3 Where "regression" comes from](03-session-2-literature/23-literature.md) ·
+   [2.4 A wiki the agent keeps](03-session-2-literature/24-wiki.md)
+4. [`04-session-3-extending-agents/`](04-session-3-extending-agents/README.md) — session 3, extending agents:
+   [3.1 Measuring a photo](04-session-3-extending-agents/31-photo.md) ·
+   [3.2 Rules that run](04-session-3-extending-agents/32-guardrails.md)
+5. [`05-after-the-training/`](05-after-the-training/README.md) — after the training:
+   [4.1 Facts with a source](05-after-the-training/41-registry.md) ·
+   [4.2 A second opinion](05-after-the-training/42-second-opinion.md) ·
+   [4.3 The agent interviews you](05-after-the-training/43-interview.md)
 
-The settings file that page 3 downloads is in
+The settings file that page 2 downloads is in
 [`01-getting-started/config/`](01-getting-started/config/README.md). The
 one-step setup scripts for Windows and Linux are in
 [`01-getting-started/scripts/`](01-getting-started/scripts/README.md).

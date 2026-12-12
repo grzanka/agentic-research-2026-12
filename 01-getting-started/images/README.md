@@ -1,35 +1,41 @@
 # Images
 
-Screenshots used by the pages in `01-getting-started`. Each file name starts with the number
-of the page it belongs to, then the step.
+Screenshots used by the pages in `01-getting-started`. Each file name starts
+with the number of the page it belongs to, then the part of the setup
+(`install`, `endpoint`, `key`, or `quick` for page 2a; `python` for page 4),
+then the step.
 
 | Image | Used in |
 |---|---|
-| [02-install-1-home.png](02-install-1-home.png) | [2. Install the opencode app](../02-install-opencode.md): opencode home page with the Desktop, Terminal, Mobile and SDK cards |
-| [02-install-2-download.png](02-install-2-download.png) | [2. Install the opencode app](../02-install-opencode.md): download list of the Desktop card |
-| [02-install-3-first-start.png](02-install-3-first-start.png) | [2. Install the opencode app](../02-install-opencode.md): window after the first start |
-| [03-endpoint-2-mkdir.png](03-endpoint-2-mkdir.png) | [3. Configure opencode for llmlab, part 1](../03-configure-llmlab-endpoint.md), step 2: create the folder |
-| [03-endpoint-3-download.png](03-endpoint-3-download.png) | Part 1, step 3: download the settings file |
-| [03-endpoint-4-check-file.png](03-endpoint-4-check-file.png) | Part 1, step 4: content of the settings file |
-| [03-endpoint-5a-model-button.png](03-endpoint-5a-model-button.png) | Part 1, step 5: the model name under the text box |
-| [03-endpoint-5b-search-plgr.png](03-endpoint-5b-search-plgr.png) | Part 1, step 5: model list searched for `plgr` |
-| [03-endpoint-5c-search-deep.png](03-endpoint-5c-search-deep.png) | Part 1, step 5: two DeepSeek models, free and PLGrid |
-| [03-endpoint-5d-not-authenticated.png](03-endpoint-5d-not-authenticated.png) | Part 1, step 5: *Not authenticated* before the key is set |
-| [04-key-1-portal-service.png](04-key-1-portal-service.png) | [4. Configure opencode for llmlab, part 2](../04-configure-llmlab-api-key.md), step 1a: llmlab service active in the PLGrid portal |
-| [04-key-2-llmlab-home.png](04-key-2-llmlab-home.png) | Part 2, step 1b: llmlab home page |
-| [04-key-3-grants.png](04-key-3-grants.png) | Part 2, step 1c: list of grants |
-| [04-key-4-grant-actions.png](04-key-4-grant-actions.png) | Part 2, step 1c: grant actions, Generate |
-| [04-key-5-generate-form.png](04-key-5-generate-form.png) | Part 2, step 1d: form for a new key |
-| [04-key-6-key-shown.png](04-key-6-key-shown.png) | Part 2, step 1e: the new key, shown once (most of it hidden in the picture) |
-| [04-key-7-key-list.png](04-key-7-key-list.png) | Part 2, step 1f: list of active keys |
-| [04-key-8-new-session.png](04-key-8-new-session.png) | Part 2, step 2a: the New session button |
-| [04-key-9-connect-command.png](04-key-9-connect-command.png) | Part 2, step 2b: the `/connect` command |
-| [04-key-10-integrations.png](04-key-10-integrations.png) | Part 2, step 2b: the Integrations window |
-| [04-key-11-search-cyfronet.png](04-key-11-search-cyfronet.png) | Part 2, step 2c: Integrations searched for `cyfron` |
-| [04-key-12-key-field.png](04-key-12-key-field.png) | Part 2, step 2d: empty API key field |
-| [04-key-13-key-pasted.png](04-key-13-key-pasted.png) | Part 2, step 2d: key pasted (most of it hidden in the picture) |
-| [04-key-14-connected.png](04-key-14-connected.png) | Part 2, step 2e: connected, choose the model |
-| [04-key-15-first-message.png](04-key-15-first-message.png) | Part 2, step 3: first message to llmlab |
-| [04-key-16-first-answer.png](04-key-16-first-answer.png) | Part 2, step 3: first answer from llmlab |
+| [02-install-1-home.png](02-install-1-home.png) | [2b, step 1.1](../02-setup-opencode-llmlab_b.md#11-download-the-app): opencode home page with the Desktop, Terminal, Mobile and SDK cards |
+| [02-install-2-download.png](02-install-2-download.png) | 2b, step 1.1: download list of the Desktop card |
+| [02-install-3-first-start.png](02-install-3-first-start.png) | [2b, step 1.3](../02-setup-opencode-llmlab_b.md#13-check-the-first-start): window after the first start |
+| [02-quick-3-configured.png](02-quick-3-configured.png) | [2a](../02-setup-opencode-llmlab_a.md), step 3: the app after the setup, with the PLGrid model selected (Linux) |
+| [02-endpoint-2-mkdir.png](02-endpoint-2-mkdir.png) | [2b, step 2.2](../02-setup-opencode-llmlab_b.md#22-create-the-settings-folder): create the folder |
+| [02-endpoint-3-download.png](02-endpoint-3-download.png) | 2b, step 2.3: download the settings file |
+| [02-endpoint-4-check-file.png](02-endpoint-4-check-file.png) | 2b, step 2.4: content of the settings file |
+| [02-endpoint-5a-model-button.png](02-endpoint-5a-model-button.png) | 2b, step 2.5: the model name under the text box |
+| [02-endpoint-5b-search-plgr.png](02-endpoint-5b-search-plgr.png) | 2b, step 2.5: model list searched for `plgr` |
+| [02-endpoint-5c-search-deep.png](02-endpoint-5c-search-deep.png) | 2b, step 2.5: two DeepSeek models, free and PLGrid |
+| [02-endpoint-5d-not-authenticated.png](02-endpoint-5d-not-authenticated.png) | 2b, step 2.5: *Not authenticated* before the key is set |
+| [02-key-1-portal-service.png](02-key-1-portal-service.png) | [2b, step 3.1a](../02-setup-opencode-llmlab_b.md#31-get-your-api-key): llmlab service active in the PLGrid portal |
+| [02-key-2-llmlab-home.png](02-key-2-llmlab-home.png) | 2b, step 3.1b: llmlab home page |
+| [02-key-3-grants.png](02-key-3-grants.png) | 2b, step 3.1c: list of grants |
+| [02-key-4-grant-actions.png](02-key-4-grant-actions.png) | 2b, step 3.1c: grant actions, Generate |
+| [02-key-5-generate-form.png](02-key-5-generate-form.png) | 2b, step 3.1d: form for a new key |
+| [02-key-6-key-shown.png](02-key-6-key-shown.png) | 2b, step 3.1e: the new key, shown once (most of it hidden in the picture) |
+| [02-key-7-key-list.png](02-key-7-key-list.png) | 2b, step 3.1f: list of active keys |
+| [02-key-8-new-session.png](02-key-8-new-session.png) | [2b, step 3.2a](../02-setup-opencode-llmlab_b.md#32-give-the-key-to-opencode): the New session button |
+| [02-key-9-connect-command.png](02-key-9-connect-command.png) | 2b, step 3.2b: the `/connect` command |
+| [02-key-10-integrations.png](02-key-10-integrations.png) | 2b, step 3.2b: the Integrations window |
+| [02-key-11-search-cyfronet.png](02-key-11-search-cyfronet.png) | 2b, step 3.2c: Integrations searched for `cyfron` |
+| [02-key-12-key-field.png](02-key-12-key-field.png) | 2b, step 3.2d: empty API key field |
+| [02-key-13-key-pasted.png](02-key-13-key-pasted.png) | 2b, step 3.2d: key pasted (most of it hidden in the picture) |
+| [02-key-14-connected.png](02-key-14-connected.png) | 2b, step 3.2e: connected, choose the model |
+| [02-key-15-first-message.png](02-key-15-first-message.png) | [2b, step 3.3](../02-setup-opencode-llmlab_b.md#33-check-that-it-works): first message to llmlab |
+| [02-key-16-first-answer.png](02-key-16-first-answer.png) | 2b, step 3.3: first answer from llmlab |
+| [04-python-1-version.png](04-python-1-version.png) | [4. Check that Python is installed](../04-check-python.md), Windows, step 2: `python --version` prints the version |
+| [04-python-2-pip.png](04-python-2-pip.png) | 4, Windows, step 3: `python -m pip --version` prints the pip version |
+| [04-python-3-python-org.png](04-python-3-python-org.png) | 4, Windows, Install Python: the python.org home page |
 
 [← Back to Getting started](../README.md) · [Main README](../../README.md)

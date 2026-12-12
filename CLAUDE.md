@@ -82,14 +82,28 @@ cd research-demo
 ## 4. Order of pages
 
 - Top-level folders have a two-digit prefix in the order participants use them:
-  `01-getting-started/`, `02-exercises/`. Files that pages show or download
+  `01-getting-started/`, then one folder per session of the plan of the day
+  (`02-session-1-chatbot-to-agent/`, `03-session-2-literature/`, `04-session-3-extending-agents/`) and
+  `05-after-the-training/`. Files that pages show or download
   (screenshots, settings files) go in an unnumbered subfolder of the folder that
   uses them: `01-getting-started/images/`, `01-getting-started/config/`.
-- Pages in `01-getting-started/` and `02-exercises/` have a two-digit prefix in reading order:
-  `01-chatbot-or-agent.md`, `02-install-opencode.md`, … One page covers one
+- Pages in every top-level folder have a two-digit prefix in reading order:
+  `01-chatbot-or-agent.md`, `03-first-steps.md`, … One page covers one
   stage of the setup or one exercise.
+- The setup is the one exception: it is a pair of parallel pages with the same
+  number and the same result. `02-setup-opencode-llmlab_a.md` is short and
+  script-based; `02-setup-opencode-llmlab_b.md` is long, step by step. Keep the
+  two in step: a change to what the setup does goes into both.
+- On the `_b` page Windows is the main path, with Windows screenshots; macOS
+  and Linux get folded sections under each step. This is the only place where
+  the systems are not treated as equals.
+- Exercise pages are numbered by session: the first digit is the session (1
+  to 3, or 4 for after the training), the second the order within it: `11-pendulum.md`, `23-literature.md`. The
+  exercise label matches the file: *Exercise 2.3*. Keep the table in each session folder's
+  `README.md` and the main `README.md` in step. A data folder used by several
+  sessions (such as `wiki/`) lives in the first session that uses it.
 - Images in `01-getting-started/images/` start with the number of the page that uses them,
-  then the step: `03-endpoint-2-mkdir.png`.
+  then the step: `02-endpoint-2-mkdir.png`.
 - Embed wide screenshots (browser pages, app windows) with
   `<img src="..." alt="..." width="700">`, so they line up with the tables
   instead of filling the whole page width.
