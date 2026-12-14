@@ -5,8 +5,8 @@ We build a wiki about one research topic: where the statistical word
 The idea follows Andrej Karpathy's "LLM Wiki" (2026).
 
 - Before each tool call, say in one sentence what you will do and why.
-- Run Python only with .venv\Scripts\python.exe (on Linux and macOS:
-  .venv/bin/python). Install packages only into .venv.
+- Run Python only with the Python inside .venv, called directly by its
+  path for this system. Install packages only into .venv.
 - Do not read a whole PDF into the conversation. Extract the pages you need.
 - Never put your own memory into the wiki. Every statement comes from a
   source in raw/, with the page or section.

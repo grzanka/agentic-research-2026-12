@@ -27,8 +27,8 @@ can we find and reproduce the original data?
 
 ## Code and data
 
-- Run Python only with .venv\Scripts\python.exe (on Linux and macOS:
-  .venv/bin/python). Install packages only into .venv.
+- Run Python only with the Python inside .venv, called directly by its
+  path for this system. Install packages only into .venv.
 - Write notes into notes/, scripts into scripts/, data that you transcribe or
   digitize into data/, and reports and plots into results/.
 - Never open an image or plot window; save images as PNG files.
