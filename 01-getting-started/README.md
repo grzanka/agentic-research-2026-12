@@ -11,7 +11,7 @@ result: pick one.
 | 1 | [Chatbot or agent](01-chatbot-or-agent.md) | Read: how an AI agent differs from a chatbot, and why one prompt costs many model calls |
 | 2a | [Set up opencode and llmlab: the quick way](02-setup-opencode-llmlab_a.md) | Install the app, connect it to llmlab with one command (Windows, Linux) or a few steps (macOS), check that it answers |
 | 2b | [Set up opencode and llmlab: step by step](02-setup-opencode-llmlab_b.md) | The same by hand, every click explained, Windows screenshots; macOS and Linux in folded sections |
-| 3 | [First steps in opencode](03-first-steps.md) | Open a project folder, ask a question; models and good habits |
+| 3 | [First steps in opencode](03-first-steps.md) | One project = one folder: create the project folder each exercise starts in; ask a question; models and good habits |
 | 4 | [Check that Python is installed](04-check-python.md) | Check Python and pip, install Python if it is missing; needed for the exercises |
 | 5 | [Optional: opencode and Claude Code](05-opencode-vs-claude-code.md) | Read after the exercises: how opencode compares with Claude Code |
 | 6 | [For experts: other ways to set up](06-for-experts.md) | Optional: where settings and key are stored, key as an environment variable, testing the key with `curl`, the terminal version |

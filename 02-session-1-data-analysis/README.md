@@ -17,7 +17,6 @@ installed ([4](../01-getting-started/04-check-python.md)).
 
 | # | Exercise | What you learn |
 |---|---|---|
-| — | [Create a project folder](10-project-folder.md) | How each exercise starts: one project = one folder, created from inside opencode |
 | 1.1 | [Your first agent session — measuring *g* with a pendulum](11-pendulum.md) | How an agent differs from a chat: tool calls, the agentic loop, creating and editing files |
 | 1.2 | [Learning with an agent: sessions, AGENTS.md and learning mode](12-learning-with-an-agent.md) | Why the agent should explain; what a session is and when to start a new one; what AGENTS.md is |
 | 1.3 | [Twenty years of weather in Katowice](13-meteo.md) | Learning mode, a plan in a file, @ for files, checking messy data, CSV versus Parquet |

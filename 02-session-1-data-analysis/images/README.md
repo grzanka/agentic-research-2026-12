@@ -5,12 +5,6 @@ of the page that shows it.
 
 | File | Shown on | What it shows |
 |---|---|---|
-| `10-project-1-choose-project.png` | [Create a project folder](../10-project-folder.md), step 1 | The project name under the text box |
-| `10-project-2-add-project.png` | [Create a project folder](../10-project-folder.md), step 2 | The project list with Add project |
-| `10-project-3-new-folder.png` | [Create a project folder](../10-project-folder.md), step 3 | The Open project window, New folder button |
-| `10-project-4-name-folder.png` | [Create a project folder](../10-project-folder.md), step 4 | Typing the name of the new folder |
-| `10-project-5-select-folder.png` | [Create a project folder](../10-project-folder.md), step 5 | Inside the empty folder, Select Folder |
-| `10-project-6-project-open.png` | [Create a project folder](../10-project-folder.md), step 5 | opencode with the new project open |
 | `11-pendulum-0-collapsed.png` | [Exercise 1.1](../11-pendulum.md), What to watch for | The conversation with all details closed |
 | `11-pendulum-1-chat-answer.png` | [Exercise 1.1](../11-pendulum.md), step 1 | A plain answer, only a Thought |
 | `11-pendulum-2-read-shell.png` | [Exercise 1.1](../11-pendulum.md), step 2 | Read and Shell, opened |

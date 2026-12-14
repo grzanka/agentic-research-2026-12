@@ -2,7 +2,8 @@
 
 Screenshots used by the pages in `01-getting-started`. Each file name starts
 with the number of the page it belongs to, then the part of the setup
-(`install`, `endpoint`, `key`, or `quick` for part 2a; `python` for part 4),
+(`install`, `endpoint`, `key`, or `quick` for part 2a; `project` for part 3;
+`python` for part 4),
 then the step.
 
 | Image | Used in |
@@ -34,6 +35,12 @@ then the step.
 | [02-key-14-connected.png](02-key-14-connected.png) | 2b, step 3.2e: connected, choose the model |
 | [02-key-15-first-message.png](02-key-15-first-message.png) | [2b, step 3.3](../02-setup-opencode-llmlab_b.md#33-check-that-it-works): first message to llmlab |
 | [02-key-16-first-answer.png](02-key-16-first-answer.png) | 2b, step 3.3: first answer from llmlab |
+| [03-project-1-choose-project.png](03-project-1-choose-project.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 1: the project name under the text box |
+| [03-project-2-add-project.png](03-project-2-add-project.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 2: the project list with Add project |
+| [03-project-3-new-folder.png](03-project-3-new-folder.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 3 (Windows): the Open project window, New folder button |
+| [03-project-4-name-folder.png](03-project-4-name-folder.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 3 (Windows): typing the name of the new folder |
+| [03-project-5-select-folder.png](03-project-5-select-folder.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 3 (Windows): inside the empty folder, Select Folder |
+| [03-project-6-project-open.png](03-project-6-project-open.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 4: opencode with the new project open |
 | [04-python-1-version.png](04-python-1-version.png) | [4. Check that Python is installed](../04-check-python.md), Windows, step 2: `python --version` prints the version |
 | [04-python-2-pip.png](04-python-2-pip.png) | 4, Windows, step 3: `python -m pip --version` prints the pip version |
 | [04-python-3-python-org.png](04-python-3-python-org.png) | 4, Windows, Install Python: the python.org home page |

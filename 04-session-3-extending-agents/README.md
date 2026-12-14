@@ -2,7 +2,7 @@
 
 Multimodality, skills and paid tools compared with the free opencode + llmlab
 setup, followed by questions and answers. Each exercise runs in its own new
-project folder ([how to create one](../02-session-1-data-analysis/10-project-folder.md)).
+project folder ([how to create one](../01-getting-started/03-first-steps.md#create-a-project-folder)).
 
 | # | Exercise | What you learn |
 |---|---|---|

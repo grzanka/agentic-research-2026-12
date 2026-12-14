@@ -66,7 +66,7 @@ The folders are numbered in the order you use them.
    6. [For experts: other ways to set up](01-getting-started/06-for-experts.md)
    7. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/07-plgrid-plugin.md)
 2. [`02-session-1-data-analysis/`](02-session-1-data-analysis/README.md) — session 1, analysing data under control
-   ([create a project folder](02-session-1-data-analysis/10-project-folder.md) before each exercise):
+   ([create a project folder](01-getting-started/03-first-steps.md#create-a-project-folder) before each exercise, as in part 3):
    [1.1 Pendulum](02-session-1-data-analysis/11-pendulum.md) ·
    [1.2 Learning with an agent](02-session-1-data-analysis/12-learning-with-an-agent.md) ·
    [1.3 Weather in Katowice](02-session-1-data-analysis/13-meteo.md) ·

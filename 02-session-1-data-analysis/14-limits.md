@@ -57,7 +57,7 @@ it asks before it reads files named `.env`, which often hold passwords.
 ### A1. Create the project folder
 
 Create the folder `research-limits` and open it in opencode, as in
-[Create a project folder](10-project-folder.md).
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
 
 ### A2. Get the rules, the data and the permissions
 

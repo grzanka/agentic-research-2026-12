@@ -2,7 +2,7 @@
 
 Wikipedia and arXiv, parallel agents, and a knowledge base that outlasts the
 session. Each exercise runs in its own new project folder
-([how to create one](../02-session-1-data-analysis/10-project-folder.md)).
+([how to create one](../01-getting-started/03-first-steps.md#create-a-project-folder)).
 
 | # | Exercise | What you learn |
 |---|---|---|

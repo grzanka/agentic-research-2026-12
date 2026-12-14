@@ -17,7 +17,7 @@ watch.
 - You need: the opencode app connected to llmlab (part 2 of
   [Getting started](../01-getting-started/README.md)), Python installed
   ([Check that Python is installed](../01-getting-started/04-check-python.md)), and an empty project folder
-  ([Create a project folder](10-project-folder.md)).
+  ([Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder)).
 
 <details>
 <summary>Explain: agent, tool, tool call, agentic loop</summary>
@@ -72,7 +72,7 @@ then approve it.
 ## Before you start: open the project
 
 Create the folder `research-pendulum` and open it as the project in opencode, as in
-[Before each exercise: create a project folder](10-project-folder.md).
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
 
 Expected result: under the text box you see the project `research-pendulum`, and the
 model **PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid)**.
@@ -764,4 +764,4 @@ as you would keep a lab notebook.
 
 ---
 
-← Previous: [Create a project folder](10-project-folder.md) · [Overview](README.md) · Next: [Learning with an agent →](12-learning-with-an-agent.md)
+← Previous: [4. Check that Python is installed](../01-getting-started/04-check-python.md) · [Overview](README.md) · Next: [Learning with an agent →](12-learning-with-an-agent.md)

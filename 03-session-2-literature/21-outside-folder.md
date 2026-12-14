@@ -43,7 +43,7 @@ and a vague prompt ("find my data") can take it far.
 ### A1. Create the project folder
 
 Create the folder `research-outside` and open it in opencode, as in
-[Create a project folder](../02-session-1-data-analysis/10-project-folder.md). Put it in the same place as
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder). Put it in the same place as
 your other exercise folders, for example **Documents**.
 
 Use a **new, empty** folder, not `research-limits` from Exercise 3. There, the
