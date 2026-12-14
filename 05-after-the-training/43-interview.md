@@ -9,9 +9,8 @@ write the answers down.
 This is the last exercise. It is about **your own** research, and you take
 home a ready start for using an agent in it.
 
-- You need: [Exercise 1.1](../02-session-1-chatbot-to-agent/11-pendulum.md). The ideas of Exercises 2.1, 2.4, 4.1
+- You need: [Exercise 1.1](../02-session-1-data-analysis/11-pendulum.md). The ideas of Exercises 2.1, 2.4, 4.1
   and 3.2 help you go on afterwards.
-- Time: about 40 minutes.
 - You learn: interview mode, answers kept in your own words and labelled as
   recollection, open questions as a table, and draft rules for your project.
 
@@ -40,9 +39,15 @@ Two lessons from it:
 
 ### A1. Create the project folder
 
-Create the folder `research-myproject` and open it in opencode, as in
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md). Do **not** put your data in
-it yet.
+Create a new project folder and open it in opencode, as in
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-myproject
+```
+
+Do **not** put your data in it yet.
 
 ### A2. Get the interview rules
 
@@ -69,7 +74,7 @@ Interview me about my research project and my data. Start.
 
 Expected result: one sentence about what is sent to the model, then the first
 question, often with choices to click (the question tool of
-[Exercise 1.3](../02-session-1-chatbot-to-agent/13-meteo.md)). Answer as you would answer a new colleague. "I do
+[Exercise 1.3](../02-session-1-data-analysis/13-meteo.md)). Answer as you would answer a new colleague. "I do
 not know" and "I would have to check" are good answers: they become open
 questions.
 
@@ -81,7 +86,7 @@ data of study participants, passwords, or anything you may not share.
 
 ### B2. Keep going
 
-Answer for 15–20 minutes. After every five questions the agent sums up what it
+Keep answering. After every five questions the agent sums up what it
 knows. Correct it there: a wrong summary now becomes a wrong rule later.
 
 Open `notes/` in the right panel (**Open file**) now and then. Are your answers
@@ -139,11 +144,11 @@ agent. This is the start of the `AGENTS.md` of your real project.
 The course in one list. In the folder of your real project:
 
 1. **Rules:** rename `AGENTS.draft.md` to `AGENTS.md`
-   ([Learning with an agent](../02-session-1-chatbot-to-agent/12-learning-with-an-agent.md)). Keep the
-   learning mode of [Exercise 1.3](../02-session-1-chatbot-to-agent/13-meteo.md) as long as you want to learn.
+   ([Learning with an agent](../02-session-1-data-analysis/12-learning-with-an-agent.md)). Keep the
+   learning mode of [Exercise 1.3](../02-session-1-data-analysis/13-meteo.md) as long as you want to learn.
 2. **Data:** keep the raw data read-only, in a folder outside the project, and
    allow only that folder ([Exercise 2.1](../03-session-2-literature/21-outside-folder.md)). Put a
-   `.venv` in the project ([Exercise 1.1](../02-session-1-chatbot-to-agent/11-pendulum.md)).
+   `.venv` in the project ([Exercise 1.1](../02-session-1-data-analysis/11-pendulum.md)).
 3. **Literature:** a `raw/` folder and a wiki that the agent keeps
    ([Exercise 2.3](../03-session-2-literature/23-literature.md), [Exercise 2.4](../03-session-2-literature/24-wiki.md)).
 4. **Facts:** the numbers your thesis depends on, in a table with *basis* and
@@ -165,7 +170,7 @@ The course in one list. In the folder of your real project:
   own words, as AGENTS.md says." Compare one answer with what you typed.
 - **You have no project of your own yet.** Interview mode works on any
   project: let the agent interview your neighbour about theirs, or answer
-  about the weather data of [Exercise 1.3](../02-session-1-chatbot-to-agent/13-meteo.md) as if it were yours.
+  about the weather data of [Exercise 1.3](../02-session-1-data-analysis/13-meteo.md) as if it were yours.
 
 <details>
 <summary>Going further</summary>

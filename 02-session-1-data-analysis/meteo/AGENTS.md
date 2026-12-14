@@ -18,8 +18,8 @@ with an agent. Help them understand, not only finish.
 
 ## Project rules
 
-- Run Python only with .venv\Scripts\python.exe (on Linux and macOS:
-  .venv/bin/python). Install packages into .venv. Do not activate it.
+- Run Python only with the Python inside .venv, called directly by its
+  path for this system. Install packages into .venv. Do not activate it.
 - Never change files in data/raw. Write derived data to data/, results to
   results/.
 - Never open a plot window; save plots as PNG files in results/.

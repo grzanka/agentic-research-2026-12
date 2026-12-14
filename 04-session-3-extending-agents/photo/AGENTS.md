@@ -5,8 +5,8 @@ We measure things in photos. The photos are in photos/.
 - Before each tool call, say in one sentence what you will do and why.
 - Work only inside this project folder. Never search, read or write files
   outside it. If a file is missing, ask me where it is.
-- Run Python only with .venv\Scripts\python.exe (on Linux and macOS:
-  .venv/bin/python). Install packages only into .venv.
+- Run Python only with the Python inside .venv, called directly by its
+  path for this system. Install packages only into .venv.
 - Write scripts into scripts/, and results (numbers, marked images) into
   results/.
 - Never change files in photos/.

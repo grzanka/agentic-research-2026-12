@@ -13,7 +13,7 @@ this course's
 [GitHub release](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026),
 so that the whole class does not download it from Wikimedia at the same time.
 
-- You need: everything from [Exercise 1.1](../02-session-1-chatbot-to-agent/11-pendulum.md).
+- You need: everything from [Exercise 1.1](../02-session-1-data-analysis/11-pendulum.md).
 - You learn: giving a photo to the agent as a file, looking versus measuring,
   photo metadata, why a measurement needs a reference of known size, and
   checking a measurement on a marked image.
@@ -62,8 +62,13 @@ conversation.
 
 ### A1. Create the project folder
 
-Create the folder `research-photo` and open it in opencode, as in
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
+Create a new project folder and open it in opencode, as in
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-photo
+```
 
 ### A2. Get the rules and the photo
 

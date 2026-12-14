@@ -39,4 +39,4 @@ yourself.
 
 ---
 
-← Previous: [4. Check that Python is installed](04-check-python.md) · [Overview](README.md) · Next: [6. For experts: other ways to set up →](06-for-experts.md)
+← Previous: [4b. Check Python by hand](04-check-python_b.md) · [Overview](README.md) · Next: [6. For experts: other ways to set up →](06-for-experts.md)

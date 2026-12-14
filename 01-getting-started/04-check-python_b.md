@@ -1,11 +1,15 @@
-# 4. Check that Python is installed
+# 4b. Check Python by hand
 
-In the exercises the agent writes small **Python** programs and runs them on your
+This page does by hand what [4a](04-check-python_a.md) lets opencode do: check
+that you have **Python 3.10 or newer** with **pip** and **venv**, and install
+what is missing. Both give the same answer: do one of them. Come here also when
+the check in 4a found a problem.
+
+In the exercises the agent writes small Python programs and runs them on your
 computer. It creates a virtual environment for each project and installs the
-packages it needs by itself. You only need **Python 3.10 or newer** with
-**pip** and **venv**. You do not need to know Python.
+packages it needs by itself. You do not need to know Python.
 
-Do this once, before the first exercise. Go to the section for your system:
+Go to the section for your system:
 
 | System | Terminal | Python command |
 |---|---|---|
@@ -87,8 +91,8 @@ python -m venv $env:TEMP\venv-check
 Expected result: no output. After a few seconds the prompt comes back. You can
 leave the test folder where it is.
 
-If all steps worked, you are ready: go to
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
+If all steps worked, you are ready for the exercises:
+[session 1](../02-session-1-data-analysis/README.md).
 
 ### Install Python on Windows
 
@@ -243,8 +247,8 @@ python3 -m venv /tmp/venv-check
 
 Expected result: no output. After a few seconds the prompt comes back.
 
-If all steps worked, you are ready: go to
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
+If all steps worked, you are ready for the exercises:
+[session 1](../02-session-1-data-analysis/README.md).
 
 ### Install Python on macOS
 
@@ -320,8 +324,8 @@ python3 -m venv /tmp/venv-check
 Expected result: no output. After a few seconds the prompt comes back. If you
 see *ensurepip is not available*, install venv (below).
 
-If all steps worked, you are ready: go to
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
+If all steps worked, you are ready for the exercises:
+[session 1](../02-session-1-data-analysis/README.md).
 
 ### Install pip and venv on Linux
 
@@ -385,4 +389,4 @@ name your environment in the prompt, for example *Use my conda environment
 
 ---
 
-← Previous: [3. First steps in opencode](03-first-steps.md) · [Overview](README.md) · Next: [Session 1 →](../02-session-1-chatbot-to-agent/README.md)
+← Previous: [3. First steps in opencode](03-first-steps.md) · [Overview](README.md) · Next: [Session 1 →](../02-session-1-data-analysis/README.md)

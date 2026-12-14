@@ -1,7 +1,7 @@
 # After the training
 
 Exercises to do on your own, after the training day. Each runs in its own new
-project folder ([how to create one](../02-session-1-chatbot-to-agent/10-project-folder.md)); 4.1 and 4.2
+project folder ([how to create one](../01-getting-started/03-first-steps.md#create-a-project-folder)); 4.1 and 4.2
 continue in the `research-wiki` folder of [Exercise 2.4](../03-session-2-literature/24-wiki.md).
 
 | # | Exercise | What you learn |

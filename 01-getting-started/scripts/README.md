@@ -1,9 +1,9 @@
 # Setup scripts
 
 Scripts that connect opencode to llmlab in one step, on Windows and on
-Linux. Page 2a runs them
+Linux. Part 2a runs them
 ([step 2](../02-setup-opencode-llmlab_a.md#step-2-connect-it-to-llmlab)),
-and page 2b, parts 2 and 3, gives the manual steps as fallback. Both do the same steps and print the same
+and part 2b, stages 2 and 3, gives the manual steps as fallback. Both do the same steps and print the same
 messages.
 
 | File | What it does |

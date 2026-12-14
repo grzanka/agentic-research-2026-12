@@ -1,7 +1,7 @@
 # Exercise 2.4: a wiki that the agent keeps
 
 A session forgets everything when it ends
-([Learning with an agent](../02-session-1-chatbot-to-agent/12-learning-with-an-agent.md)). Your files stay. So
+([Learning with an agent](../02-session-1-data-analysis/12-learning-with-an-agent.md)). Your files stay. So
 let the agent write what it learns into files, and keep them up to date: a
 small **wiki**, a set of linked Markdown pages about your topic. Each new
 paper you read makes it richer, and each new session starts from it instead of
@@ -13,9 +13,9 @@ The pattern comes from Andrej Karpathy, who published it in April 2026 as an
 You use it on the topic of [Exercise 2.3](23-literature.md): where the word
 *regression* comes from.
 
-- You need: everything from [Exercise 1.1](../02-session-1-chatbot-to-agent/11-pendulum.md). Exercise 2.3 helps,
+- You need: everything from [Exercise 1.1](../02-session-1-data-analysis/11-pendulum.md). Exercise 2.3 helps,
   but is not required.
-- Time: about 40 minutes. In session 2, do parts A and B; part C after the
+- Parts: in session 2, do parts A and B; part C after the
   training if time runs out. Exercises 3.2, 4.1 and 4.2 continue in the same folder.
 - You learn: raw sources versus a compiled wiki, the operations ingest, query
   and lint, and how a new session uses what an old one wrote.
@@ -46,8 +46,13 @@ reading is done once and kept.
 
 ### A1. Create the project folder
 
-Create the folder `research-wiki` and open it in opencode, as in
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
+Create a new project folder and open it in opencode, as in
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-wiki
+```
 
 ### A2. Get the schema and the sources
 

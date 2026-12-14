@@ -33,9 +33,9 @@ have a [PLGrid](https://plgrid.pl/) account, you can also
 researchers at Polish scientific institutions can get one free of charge.
 
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
-with page 2 in [`01-getting-started/`](01-getting-started/README.md), and
-check Python with [this page](01-getting-started/04-check-python.md). It takes about
-20 minutes. Page 2 comes in two versions with the same result:
+with part 2 in [`01-getting-started/`](01-getting-started/README.md), and
+check Python with [this page](01-getting-started/04-check-python_a.md). Part 2
+comes in two versions with the same result:
 [2a, the quick way](01-getting-started/02-setup-opencode-llmlab_a.md), with
 one command on Windows and Linux, and
 [2b, step by step](01-getting-started/02-setup-opencode-llmlab_b.md), with
@@ -61,16 +61,18 @@ The folders are numbered in the order you use them.
       [2a. The quick way](01-getting-started/02-setup-opencode-llmlab_a.md) or
       [2b. Step by step](01-getting-started/02-setup-opencode-llmlab_b.md)
    3. [First steps in opencode](01-getting-started/03-first-steps.md)
-   4. [Check that Python is installed](01-getting-started/04-check-python.md)
+   4. Check Python, one of:
+      [4a. Let opencode do it](01-getting-started/04-check-python_a.md) or
+      [4b. By hand](01-getting-started/04-check-python_b.md)
    5. [opencode and Claude Code](01-getting-started/05-opencode-vs-claude-code.md)
    6. [For experts: other ways to set up](01-getting-started/06-for-experts.md)
    7. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/07-plgrid-plugin.md)
-2. [`02-session-1-chatbot-to-agent/`](02-session-1-chatbot-to-agent/README.md) — session 1, from chatbot to agent
-   ([create a project folder](02-session-1-chatbot-to-agent/10-project-folder.md) before each exercise):
-   [1.1 Pendulum](02-session-1-chatbot-to-agent/11-pendulum.md) ·
-   [1.2 Learning with an agent](02-session-1-chatbot-to-agent/12-learning-with-an-agent.md) ·
-   [1.3 Weather in Katowice](02-session-1-chatbot-to-agent/13-meteo.md) ·
-   [1.4 What the agent may do](02-session-1-chatbot-to-agent/14-limits.md)
+2. [`02-session-1-data-analysis/`](02-session-1-data-analysis/README.md) — session 1, analysing data under control
+   ([create a project folder](01-getting-started/03-first-steps.md#create-a-project-folder) before each exercise, as in part 3):
+   [1.1 Pendulum](02-session-1-data-analysis/11-pendulum.md) ·
+   [1.2 Learning with an agent](02-session-1-data-analysis/12-learning-with-an-agent.md) ·
+   [1.3 Weather in Katowice](02-session-1-data-analysis/13-meteo.md) ·
+   [1.4 What the agent may do](02-session-1-data-analysis/14-limits.md)
 3. [`03-session-2-literature/`](03-session-2-literature/README.md) — session 2, literature research:
    [2.1 Files outside the project](03-session-2-literature/21-outside-folder.md) ·
    [2.2 Several agents at once](03-session-2-literature/22-parallel.md) ·
@@ -84,7 +86,7 @@ The folders are numbered in the order you use them.
    [4.2 A second opinion](05-after-the-training/42-second-opinion.md) ·
    [4.3 The agent interviews you](05-after-the-training/43-interview.md)
 
-The settings file that page 2 downloads is in
+The settings file that part 2 downloads is in
 [`01-getting-started/config/`](01-getting-started/config/README.md). The
 one-step setup scripts for Windows and Linux are in
 [`01-getting-started/scripts/`](01-getting-started/scripts/README.md).

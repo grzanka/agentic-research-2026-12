@@ -16,8 +16,7 @@ folder of papers, and get his original numbers out of it.
 - You need: [Exercise 2.1](21-outside-folder.md) (a data folder outside the
   project) and [Exercise 2.2](22-parallel.md) (subagents). This exercise uses
   both.
-- Time: about 90 minutes. In session 2, do parts A to C (about 40 minutes);
-  parts D to F after the training.
+- Parts: in session 2, do parts A to C; parts D to F after the training.
 - You learn: memory versus sources, searching Wikipedia and arXiv with
   subagents, checking that references exist, paywalls and legal copies,
   reading a scanned PDF from your own folder, transcribing a table and
@@ -45,9 +44,16 @@ source of unknown origin. It cannot tell you on which page it read something.
 
 ### A1. Create the project folder
 
-Create the folder `research-literature` and open it in opencode, as in
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md). Put it in the same place as
-your other exercise folders, for example **Documents**.
+Create a new project folder and open it in opencode, as in
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-literature
+```
+
+Put it in the same place as your other exercise folders, for example
+**Documents**.
 
 ### A2. Fill your own library
 

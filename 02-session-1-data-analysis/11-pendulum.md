@@ -14,10 +14,10 @@ them.
 You do **not** need to write or read any Python. You only type prompts and
 watch.
 
-- You need: the opencode app connected to llmlab (page 2 of
+- You need: the opencode app connected to llmlab (part 2 of
   [Getting started](../01-getting-started/README.md)), Python installed
-  ([Check that Python is installed](../01-getting-started/04-check-python.md)), and an empty project folder
-  ([Create a project folder](10-project-folder.md)).
+  ([Check Python](../01-getting-started/04-check-python_a.md)), and an empty project folder
+  ([Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder)).
 
 <details>
 <summary>Explain: agent, tool, tool call, agentic loop</summary>
@@ -69,10 +69,15 @@ write a longer or shorter script. The numbers should be the same.
 If opencode asks for **permission** before a tool call, read what it wants to do,
 then approve it.
 
-## Before you start: open the project
+## Step 0: Open the project
 
-Create the folder `research-pendulum` and open it as the project in opencode, as in
-[Before each exercise: create a project folder](10-project-folder.md).
+Create a new project folder and open it in opencode, as in
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-pendulum
+```
 
 Expected result: under the text box you see the project `research-pendulum`, and the
 model **PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid)**.
@@ -137,7 +142,7 @@ right.
 
 On Windows the agent may report *"Python was not found; run without arguments to
 install from the Microsoft Store"*. Close the opencode window and follow
-[Check that Python is installed](../01-getting-started/04-check-python.md).
+[Check Python by hand](../01-getting-started/04-check-python_b.md).
 Then start the opencode app again. If the project under the text box is not
 `research-pendulum`, click it and choose `research-pendulum` from the list. Repeat this
 step.
@@ -316,7 +321,16 @@ The agent found **which** value is wrong. It cannot know **why**: a lost `0,`
 and a length in centimetres both give 0.70 m. That needs knowledge from outside
 the data. Suppose you checked the student's lab notebook: they measured that
 pendulum as 70 **cm** and typed the number without converting it. You give the
-agent this fact, and you decide how to fix it:
+agent this fact, and you decide how to fix it.
+
+> [!IMPORTANT]
+> **Never change the original experimental data.** `pendulum.csv` stays exactly
+> as it was measured, typos included. Every correction goes into the analysis
+> script, where it is written down, prints a warning and runs the same way
+> every time. Say so in the prompt: an agent told only to "fix the data" may
+> well edit the file itself.
+
+The prompt:
 
 ```text
 I checked the lab notebook.
@@ -355,17 +369,42 @@ The final sentence of the test run says the result *"is consistent with the
 accepted 9.81 m/s² within about one standard error"*. Check it: 9.81 − 9.803 =
 0.007, and one standard error is 0.031. So it is true, with room to spare.
 
-<details>
-<summary>Explain: why fix the script and not the data?</summary>
+### Good practice so far
 
-`pendulum.csv` is the raw data. If you correct it by hand, nobody can later see
-that a correction was made. The correction in the script is written down, prints
-a warning, and runs the same way every time. This is good practice in any data
-analysis, with or without an agent.
+The data flows one way. The raw file is only read; the script holds every
+correction; results are made new each time:
 
-</details>
+```mermaid
+flowchart LR
+    raw["pendulum.csv<br/>raw data, read-only"] --> script["analyse.py<br/>corrections + warnings"]
+    notebook["lab notebook<br/>(outside knowledge)"] -.-> script
+    script --> results["table, mean g ± error<br/>(made again on every run)"]
+```
 
-## Step 7: A separate Python for this project (`Shell` + installing a package)
+If you correct the CSV by hand, nobody can later see that a correction was
+made, or undo it. A correction in the script is visible, repeatable and can be
+reverted.
+
+Steps 3 to 6 used these habits. They hold in any data analysis, and matter more
+with an agent, which works fast and sounds sure:
+
+| | Good practice | Where you saw it |
+|---|---|---|
+| 🔒 | Keep raw data read-only; correct it in code | Step 6: the fix is in `analyse.py`, `pendulum.csv` is unchanged |
+| 📝 | Every correction prints a warning and says why | Step 6: *Warning: length 70 looks like centimetres* |
+| 🧭 | Compare results with what you know | Step 4: a mean *g* of 90.6 m/s² cannot be right |
+| 📒 | Decide with evidence from outside the data | Step 6: the lab notebook, not the agent, says 70 cm |
+| ± | Report the uncertainty, not only the mean | Step 6: 9.80 ± 0.03 m/s² |
+| 🚫 | Tell the agent what it must not touch | Steps 3 and 6: *Do not change any values*, *not in pendulum.csv* |
+| 🔍 | Ask for an explanation before any change | Step 5: *Do not change any files yet, just explain* |
+| 🧮 | Check numbers the agent did not compute | Step 4: its estimate 9.78 was wrong, the real value is 9.80 |
+| 👀 | Read what the agent changed, then rerun | Step 6: the list of changes, and the second run |
+
+In longer projects the raw data gets its own folder: [Exercise 1.3](13-meteo.md) sets up
+`data/raw`, and [Exercise 1.4](14-limits.md) makes opencode refuse to change
+it.
+
+## Step 7: Install the plotting library (`Shell` + a virtual environment)
 
 For the plot the agent needs **matplotlib**, a Python package that is not part
 of Python itself. You want it installed **inside this project folder**, not into
@@ -376,15 +415,23 @@ environment** (venv for short).
 Create a Python virtual environment named .venv in this folder.
 Install matplotlib into it.
 From now on, in this session, run all Python code
-with .venv\Scripts\python.exe, never with the system Python,
+with the Python inside .venv, never with the system Python,
 and install every package you need into .venv.
-Do not activate the environment; call .venv\Scripts\python.exe directly.
+Do not activate the environment; call its Python directly.
 ```
 
-Expected result: several **Shell** calls: `python -m venv .venv` to create the
-environment, then `.venv\Scripts\python.exe -m pip install matplotlib`. The
-installation takes up to a minute. opencode may ask you to allow the commands;
-allow them. A new folder `.venv` appears in your project folder.
+The prompt does not name your system: the agent knows it, and picks the right
+path to the Python inside `.venv`:
+
+| Windows | macOS | Linux |
+|---|---|---|
+| `.venv\Scripts\python.exe` | `.venv/bin/python` | `.venv/bin/python` |
+
+Expected result: several **Shell** calls: `python -m venv .venv` (or
+`python3 -m venv .venv`) to create the environment, then that path with
+`-m pip install matplotlib`. The installation takes up to a minute. opencode
+may ask you to allow the commands; allow them. A new folder `.venv` appears in
+your project folder. The pictures below are from Windows.
 
 <details>
 <summary>Pictures: the venv in the test run</summary>
@@ -414,14 +461,11 @@ packages with it, such as **numpy**; they are all inside `.venv`.
   terminal window. The agent opens a fresh one for each command, so the
   activation would be lost. On Windows, activation in PowerShell is also often
   blocked by the *running scripts is disabled on this system* rule. Calling
-  `.venv\Scripts\python.exe` directly always works.
+  the Python inside `.venv` directly always works.
 - **"From now on, in this session".** The agent remembers this only in the
   current conversation. In a new session, say it again, or write it into
   `AGENTS.md` (see [`/init`](../01-getting-started/03-first-steps.md)), which
   opencode reads at the start of every session.
-
-On Linux and macOS the path is `.venv/bin/python` instead of
-`.venv\Scripts\python.exe`; change the prompt accordingly.
 
 </details>
 
@@ -437,7 +481,8 @@ Run the script with the Python from .venv.
 ```
 
 Expected result: an **Edit** of `analyse.py`, then **Shell**
-`.venv\Scripts\python.exe analyse.py`. A new file `pendulum.png` appears in the
+`.venv\Scripts\python.exe analyse.py` (macOS, Linux:
+`.venv/bin/python analyse.py`). A new file `pendulum.png` appears in the
 folder. The agent may then **Read** `pendulum.png`: the plot appears right in
 the conversation. The 12 points lie on, or very close to, the red curve.
 
@@ -454,10 +499,10 @@ the conversation. The 12 points lie on, or very close to, the red curve.
 
 **What to notice:**
 
-- Check the **Shell** line. It should say `.venv\Scripts\python.exe
-  analyse.py`. If it says plain `python analyse.py`, the agent forgot the venv
-  and the script fails with *No module named 'matplotlib'*. Remind it: "Use
-  .venv\Scripts\python.exe."
+- Check the **Shell** line. It should run the Python inside `.venv`, as in the
+  table in step 7. If it says plain `python analyse.py` (or `python3`), the
+  agent forgot the venv and the script fails with
+  *No module named 'matplotlib'*. Remind it: "Use the Python from .venv."
 - To keep the plot window closed, the agent switched matplotlib to its
   file-only mode (`matplotlib.use("Agg")`).
 - After saving the plot, the agent **read the picture** to check its own work,
@@ -664,10 +709,10 @@ typed as 0,61, would pass silently. You are still the scientist.
   If not, send the same prompt again, or add "Run the script and show me the
   output" at the end.
 - **Activate.ps1 cannot be loaded because running scripts is disabled.** The
-  agent tried to activate the venv. Reply "Do not activate; call
-  .venv\Scripts\python.exe directly."
+  agent tried to activate the venv. Reply "Do not activate; call the Python
+  inside .venv directly."
 - **No module named 'matplotlib'.** The agent ran the system Python. Reply "Use
-  .venv\Scripts\python.exe."
+  the Python from .venv."
 - **The numbers differ a little from those above.** Small differences (for example
   9.79 instead of 9.80) are fine. A different order of magnitude is not: ask the
   agent to explain.
@@ -706,7 +751,7 @@ test run.
   terminal version of opencode also has a read-only `plan` agent.)
 - `metadata.model` names the provider `"plgrid"` and the model
   `"deepseek-ai/DeepSeek-V4.1-Flash"`. Both come from the settings file of
-  [page 2](../01-getting-started/02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is): `plgrid` is
+  [part 2](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is): `plgrid` is
   the name of the provider in
   [opencode.json](../01-getting-started/config/opencode.json), the model name is
   what llmlab calls it.
@@ -764,4 +809,4 @@ as you would keep a lab notebook.
 
 ---
 
-← Previous: [Create a project folder](10-project-folder.md) · [Overview](README.md) · Next: [Learning with an agent →](12-learning-with-an-agent.md)
+← Previous: [4. Check Python](../01-getting-started/04-check-python_a.md) · [Overview](README.md) · Next: [Learning with an agent →](12-learning-with-an-agent.md)
