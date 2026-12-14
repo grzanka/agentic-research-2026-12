@@ -46,8 +46,13 @@ reading is done once and kept.
 
 ### A1. Create the project folder
 
-Create the folder `research-wiki` and open it in opencode, as in
+Create a new project folder and open it in opencode, as in
 [Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-wiki
+```
 
 ### A2. Get the schema and the sources
 

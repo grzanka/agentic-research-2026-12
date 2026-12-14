@@ -43,8 +43,13 @@ commands; **Explore** can only read and search. You can also define your own
 
 ### A1. Create the project folder
 
-Create the folder `research-parallel` and open it in opencode, as in
+Create a new project folder and open it in opencode, as in
 [Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-parallel
+```
 
 ### A2. Get the rules and the data
 

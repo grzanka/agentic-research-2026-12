@@ -62,8 +62,13 @@ conversation.
 
 ### A1. Create the project folder
 
-Create the folder `research-photo` and open it in opencode, as in
+Create a new project folder and open it in opencode, as in
 [Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-photo
+```
 
 ### A2. Get the rules and the photo
 

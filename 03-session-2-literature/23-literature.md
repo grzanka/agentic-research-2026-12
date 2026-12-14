@@ -44,9 +44,16 @@ source of unknown origin. It cannot tell you on which page it read something.
 
 ### A1. Create the project folder
 
-Create the folder `research-literature` and open it in opencode, as in
-[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder). Put it in the same place as
-your other exercise folders, for example **Documents**.
+Create a new project folder and open it in opencode, as in
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-literature
+```
+
+Put it in the same place as your other exercise folders, for example
+**Documents**.
 
 ### A2. Fill your own library
 

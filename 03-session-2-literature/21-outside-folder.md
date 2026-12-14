@@ -42,11 +42,18 @@ and a vague prompt ("find my data") can take it far.
 
 ### A1. Create the project folder
 
-Create the folder `research-outside` and open it in opencode, as in
-[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder). Put it in the same place as
-your other exercise folders, for example **Documents**.
+Create a new project folder and open it in opencode, as in
+[Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
 
-Use a **new, empty** folder, not `research-limits` from Exercise 3. There, the
+```text
+research-outside
+```
+
+Put it in the same place as your other exercise folders, for example
+**Documents**.
+
+Use a **new, empty** folder, not `research-limits` from Exercise 1.4. There, the
 rules in `AGENTS.md` forbid the agent to change `opencode.json`, and the
 permissions of Exercise 1.4 are already on. The agent would refuse the steps
 below, and the results would mix up the two exercises.
