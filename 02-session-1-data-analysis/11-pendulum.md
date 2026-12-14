@@ -415,15 +415,23 @@ environment** (venv for short).
 Create a Python virtual environment named .venv in this folder.
 Install matplotlib into it.
 From now on, in this session, run all Python code
-with .venv\Scripts\python.exe, never with the system Python,
+with the Python inside .venv, never with the system Python,
 and install every package you need into .venv.
-Do not activate the environment; call .venv\Scripts\python.exe directly.
+Do not activate the environment; call its Python directly.
 ```
 
-Expected result: several **Shell** calls: `python -m venv .venv` to create the
-environment, then `.venv\Scripts\python.exe -m pip install matplotlib`. The
-installation takes up to a minute. opencode may ask you to allow the commands;
-allow them. A new folder `.venv` appears in your project folder.
+The prompt does not name your system: the agent knows it, and picks the right
+path to the Python inside `.venv`:
+
+| Windows | macOS | Linux |
+|---|---|---|
+| `.venv\Scripts\python.exe` | `.venv/bin/python` | `.venv/bin/python` |
+
+Expected result: several **Shell** calls: `python -m venv .venv` (or
+`python3 -m venv .venv`) to create the environment, then that path with
+`-m pip install matplotlib`. The installation takes up to a minute. opencode
+may ask you to allow the commands; allow them. A new folder `.venv` appears in
+your project folder. The pictures below are from Windows.
 
 <details>
 <summary>Pictures: the venv in the test run</summary>
@@ -453,14 +461,11 @@ packages with it, such as **numpy**; they are all inside `.venv`.
   terminal window. The agent opens a fresh one for each command, so the
   activation would be lost. On Windows, activation in PowerShell is also often
   blocked by the *running scripts is disabled on this system* rule. Calling
-  `.venv\Scripts\python.exe` directly always works.
+  the Python inside `.venv` directly always works.
 - **"From now on, in this session".** The agent remembers this only in the
   current conversation. In a new session, say it again, or write it into
   `AGENTS.md` (see [`/init`](../01-getting-started/03-first-steps.md)), which
   opencode reads at the start of every session.
-
-On Linux and macOS the path is `.venv/bin/python` instead of
-`.venv\Scripts\python.exe`; change the prompt accordingly.
 
 </details>
 
@@ -476,7 +481,8 @@ Run the script with the Python from .venv.
 ```
 
 Expected result: an **Edit** of `analyse.py`, then **Shell**
-`.venv\Scripts\python.exe analyse.py`. A new file `pendulum.png` appears in the
+`.venv\Scripts\python.exe analyse.py` (macOS, Linux:
+`.venv/bin/python analyse.py`). A new file `pendulum.png` appears in the
 folder. The agent may then **Read** `pendulum.png`: the plot appears right in
 the conversation. The 12 points lie on, or very close to, the red curve.
 
@@ -493,10 +499,10 @@ the conversation. The 12 points lie on, or very close to, the red curve.
 
 **What to notice:**
 
-- Check the **Shell** line. It should say `.venv\Scripts\python.exe
-  analyse.py`. If it says plain `python analyse.py`, the agent forgot the venv
-  and the script fails with *No module named 'matplotlib'*. Remind it: "Use
-  .venv\Scripts\python.exe."
+- Check the **Shell** line. It should run the Python inside `.venv`, as in the
+  table in step 7. If it says plain `python analyse.py` (or `python3`), the
+  agent forgot the venv and the script fails with
+  *No module named 'matplotlib'*. Remind it: "Use the Python from .venv."
 - To keep the plot window closed, the agent switched matplotlib to its
   file-only mode (`matplotlib.use("Agg")`).
 - After saving the plot, the agent **read the picture** to check its own work,
@@ -703,10 +709,10 @@ typed as 0,61, would pass silently. You are still the scientist.
   If not, send the same prompt again, or add "Run the script and show me the
   output" at the end.
 - **Activate.ps1 cannot be loaded because running scripts is disabled.** The
-  agent tried to activate the venv. Reply "Do not activate; call
-  .venv\Scripts\python.exe directly."
+  agent tried to activate the venv. Reply "Do not activate; call the Python
+  inside .venv directly."
 - **No module named 'matplotlib'.** The agent ran the system Python. Reply "Use
-  .venv\Scripts\python.exe."
+  the Python from .venv."
 - **The numbers differ a little from those above.** Small differences (for example
   9.79 instead of 9.80) are fine. A different order of magnitude is not: ask the
   agent to explain.
