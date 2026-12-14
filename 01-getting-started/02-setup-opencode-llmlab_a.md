@@ -130,8 +130,8 @@ Windows and Linux: a few steps marked `==>`, green `OK:` lines, and at the end
 <!-- TODO screenshot: the Windows script run in PowerShell, ending with ==> Done (and the same on Linux) -->
 
 A red `PROBLEM:` line, *running scripts is disabled*, or a warning from your
-antivirus (common on laptops managed by your institution)? Do parts 2 and 3 of
-[2b](02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is) by
+antivirus (common on laptops managed by your institution)? Do stages 2 and 3 of
+[2b](02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is) by
 hand instead. They give the same result.
 
 <details>

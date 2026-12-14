@@ -2,7 +2,7 @@
 
 Background and setup. Read the pages in order, then go to the
 exercises, starting with
-[session 1](../02-session-1-data-analysis/README.md). Pages 2 and 4 are the setup you do once, on
+[session 1](../02-session-1-data-analysis/README.md). Parts 2 and 4 are the setup you do once, on
 your own computer, before the training. It comes in two versions with the same
 result: pick one.
 
@@ -15,10 +15,10 @@ result: pick one.
 | 4 | [Check that Python is installed](04-check-python.md) | Check Python and pip, install Python if it is missing; needed for the exercises |
 | 5 | [Optional: opencode and Claude Code](05-opencode-vs-claude-code.md) | Read after the exercises: how opencode compares with Claude Code |
 | 6 | [For experts: other ways to set up](06-for-experts.md) | Optional: where settings and key are stored, key as an environment variable, testing the key with `curl`, the terminal version |
-| 7 | [Optional: set up llmlab with the PLGrid plugin](07-plgrid-plugin.md) | If you have Git: instead of page 2's settings file, a Cyfronet plugin that fetches the llmlab model list by itself |
+| 7 | [Optional: set up llmlab with the PLGrid plugin](07-plgrid-plugin.md) | If you have Git: instead of part 2's settings file, a Cyfronet plugin that fetches the llmlab model list by itself |
 
 Screenshots used on these pages are in [`images/`](images/README.md). The
-settings file that page 2 downloads is in [`config/`](config/README.md). The
-one-step setup scripts for Windows and Linux (used on page 2a) are in [`scripts/`](scripts/README.md).
+settings file that part 2 downloads is in [`config/`](config/README.md). The
+one-step setup scripts for Windows and Linux (used in part 2a) are in [`scripts/`](scripts/README.md).
 
 [← Back to the main README](../README.md)

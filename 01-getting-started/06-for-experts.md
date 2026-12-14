@@ -1,7 +1,7 @@
 # 6. For experts: other ways to set up
 
 Background and alternatives to the main path, for participants who use a
-terminal every day. If you followed page 2, you do not need anything here.
+terminal every day. If you followed part 2, you do not need anything here.
 
 The facts on this page are for opencode 2 (the version on <https://opencode.ai/>
 in December 2026).
@@ -15,7 +15,7 @@ stands for your user name.
 
 | | Settings: llmlab address and models | Your API key (and your saved sessions) |
 |---|---|---|
-| Created in | [Page 2b, part 2](02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is) | [Page 2b, step 3.2](02-setup-opencode-llmlab_b.md#32-give-the-key-to-opencode), or the script of [page 2a](02-setup-opencode-llmlab_a.md) |
+| Created in | [Part 2b, stage 2](02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is) | [Part 2b, step 3.2](02-setup-opencode-llmlab_b.md#32-give-the-key-to-opencode), or the script of [part 2a](02-setup-opencode-llmlab_a.md) |
 | Windows | `C:\Users\yourname\.config\opencode\opencode.json` | `C:\Users\yourname\.local\share\opencode\opencode.db` |
 | macOS | `~/.config/opencode/opencode.json` | `~/.local/share/opencode/opencode.db` |
 | Linux | `~/.config/opencode/opencode.json` | `~/.local/share/opencode/opencode.db` |
@@ -84,16 +84,16 @@ The desktop app also keeps its window layout in its own folder:
 `~/.config/ai.opencode.desktop` on Linux.
 
 Then archive the key in llmlab
-([page 2b, step 3.1f](02-setup-opencode-llmlab_b.md#31f-your-keys-in-the-list)).
+([part 2b, step 3.1f](02-setup-opencode-llmlab_b.md#31f-your-keys-in-the-list)).
 
 </details>
 
 ## Give opencode the key as an environment variable
 
 Instead of pasting the key in the app
-([page 2b, step 3.2](02-setup-opencode-llmlab_b.md#32-give-the-key-to-opencode)),
+([part 2b, step 3.2](02-setup-opencode-llmlab_b.md#32-give-the-key-to-opencode)),
 you can store it in the environment variable `PLGRID_API_KEY`. The settings file
-from [page 2](02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is) tells opencode to look there
+from [part 2](02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is) tells opencode to look there
 (`"env": ["PLGRID_API_KEY"]`). This is handy for scripts, the terminal version
 of opencode, and cluster or remote machines where you do not run the app.
 

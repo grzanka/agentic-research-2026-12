@@ -3,25 +3,25 @@
 Cyfronet publishes an opencode **plugin** for llmlab:
 [cyfronet/opencode-plugin-plgrid](https://github.com/cyfronet/opencode-plugin-plgrid).
 It replaces the settings file from
-[page 2](02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is). That file lists a fixed set of
+[part 2](02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is). That file lists a fixed set of
 models; the plugin asks llmlab for the current list each time opencode starts,
 so new models show up without downloading a new file.
 
-| | Settings file (page 2) | PLGrid plugin (this page) |
+| | Settings file (part 2) | PLGrid plugin (this page) |
 |---|---|---|
 | Model list | Fixed: the models in the file | Fetched from llmlab at every start |
 | New models | Download a new file | Appear after the next restart |
 | Needs | Nothing extra | **git** on your computer, opencode 2 |
-| API key | Pasted in the app, or stored by the setup script ([page 2](02-setup-opencode-llmlab_a.md)) | The same |
+| API key | Pasted in the app, or stored by the setup script ([part 2](02-setup-opencode-llmlab_a.md)) | The same |
 
 Use this page if you have git installed, or can install it. Otherwise stay with
-page 2: for the training both give the same result.
+part 2: for the training both give the same result.
 
 - **opencode 2 only.** The desktop app from <https://opencode.ai/> is
   opencode 2. The plugin does not work with opencode 1.x.
 - **No Node.js needed.** The plugin's own description asks for Node.js 18 or
   newer, but opencode runs plugins in its own built-in JavaScript runtime.
-- **Did page 2 already?** Your key from page 2 stays valid; the plugin uses
+- **Did part 2 already?** Your key from part 2 stays valid; the plugin uses
   it.
 
 There are two ways to set it up. Both end with the same result:
@@ -53,13 +53,13 @@ You need:
 - **git** (check it with `git --version`, as in
   [step 1](#step-1-check-that-git-is-installed));
 - **the terminal version of opencode**, the `opencode` command
-  ([page 6](06-for-experts.md#the-terminal-version-of-opencode)). Check it with
+  ([part 6](06-for-experts.md#the-terminal-version-of-opencode)). Check it with
   `opencode --version`.
 
 Quit the opencode app first (on macOS: **Cmd+Q**), and open a terminal
 (Windows: PowerShell; macOS: Terminal; Linux: your usual terminal).
 
-**Followed page 2?** Then your settings file has a `provider` section that
+**Followed part 2?** Then your settings file has a `provider` section that
 would hide the plugin's model list
 ([why](#step-2-write-the-settings-file)). Move that file aside first; it stays
 as a backup.
@@ -76,7 +76,7 @@ macOS (zsh) and Linux (bash):
 mv ~/.config/opencode/opencode.json ~/.config/opencode/opencode.json.bak
 ```
 
-Did not follow page 2? Skip this; *Cannot find path* or *No such file or
+Did not follow part 2? Skip this; *Cannot find path* or *No such file or
 directory* here means the same.
 
 Now the two commands. They are the same on all three systems.
@@ -95,7 +95,7 @@ you paste) and press **Enter**:
 opencode auth login plgrid
 ```
 
-Followed page 2? Your key is already stored, so you can skip this command.
+Followed part 2? Your key is already stored, so you can skip this command.
 
 Then restart opencode's background service, so the plugin fetches the model
 list ([step 4](#step-4-restart-opencodes-background-service) says why):
@@ -154,7 +154,7 @@ git only when it starts.
 ## Step 2. Write the settings file
 
 Your settings file `~/.config/opencode/opencode.json` (where `~` is your home
-folder; see [page 2b, part 2](02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is)) should contain only
+folder; see [part 2b, stage 2](02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is)) should contain only
 this:
 
 ```json
@@ -163,16 +163,16 @@ this:
 
 - `plugins`: the plugins opencode loads. opencode downloads this one with git
   the first time.
-- `model`: the model opencode picks by default, as on page 2.
-- There is **no** `provider` section. If you followed page 2, the commands
+- `model`: the model opencode picks by default, as in part 2.
+- There is **no** `provider` section. If you followed part 2, the commands
   below replace that file.
 
 <!-- TODO: verify with a real key that the gateway's opencode-config lists the model ID deepseek-ai/DeepSeek-V4.1-Flash (same as /models); if not, change "model" above and in the commands below. -->
 
 <details>
-<summary>Explain: why not keep the provider section from page 2?</summary>
+<summary>Explain: why not keep the provider section from part 2?</summary>
 
-Both the plugin and page 2's file define the same provider, `plgrid`. That is
+Both the plugin and part 2's file define the same provider, `plgrid`. That is
 not an error, but opencode applies the plugin first and the settings file
 after it, so the file wins:
 
@@ -184,7 +184,7 @@ after it, so the file wins:
 
 So you keep the work of updating the file and lose what the plugin gives you.
 
-Page 2's file also set `small_model`, the model that writes session titles.
+Part 2's file also set `small_model`, the model that writes session titles.
 opencode 2 picks the title model from the same provider as your chat model, so
 the titles stay on llmlab without it.
 
@@ -195,7 +195,7 @@ system.
 
 ### Windows (PowerShell)
 
-Keep a copy of your current file, so you can go back to page 2's file later. If you
+Keep a copy of your current file, so you can go back to part 2's file later. If you
 never had one, this says *Cannot find path*; that is fine, go on:
 
 ```powershell
@@ -293,21 +293,21 @@ Expected result: the one line from the start of this step.
   current name.
 - **The terminal version:** `opencode plugin add`, as in
   [the short way](#the-short-way-two-commands). It does **not** remove
-  page 2's `provider` section: move the file aside first, or delete that
+  part 2's `provider` section: move the file aside first, or delete that
   section by hand. `opencode plugin list` shows the installed plugins.
 
 </details>
 
 ## Step 3. Give opencode your API key
 
-**If you did [page 2](02-setup-opencode-llmlab_a.md):** nothing to do. The
+**If you did [part 2](02-setup-opencode-llmlab_a.md):** nothing to do. The
 key you pasted there is stored for *PLGrid Forge (Cyfronet)*, and the plugin
 reads it from there.
 
 **If not:** get a key as in
-[page 2b, step 3.1](02-setup-opencode-llmlab_b.md#31-get-your-api-key). Then
+[part 2b, step 3.1](02-setup-opencode-llmlab_b.md#31-get-your-api-key). Then
 start opencode and paste the key as in
-[page 2b, step 3.2](02-setup-opencode-llmlab_b.md#32-give-the-key-to-opencode):
+[part 2b, step 3.2](02-setup-opencode-llmlab_b.md#32-give-the-key-to-opencode):
 type `/connect`, search for `cyfron`, click **PLGrid Forge (Cyfronet)**,
 paste the key, click **Continue**.
 
@@ -328,7 +328,7 @@ opencode auth login plgrid
 ```
 
 The environment variable `PLGRID_API_KEY`
-([page 6](06-for-experts.md#give-opencode-the-key-as-an-environment-variable))
+([part 6](06-for-experts.md#give-opencode-the-key-as-an-environment-variable))
 is **not enough on its own** with the file from step 2. The plugin uses it to
 fetch the model list, so the models appear. But the plugin does not tell
 opencode to send that variable with your messages, so a chat ends with
@@ -350,7 +350,7 @@ when that service starts. Restart it in one of these ways:
 |---|---|
 | All systems | Restart your computer. |
 | All systems, without a restart | In the app open **Settings** (**Ctrl+,**; macOS: **Cmd+,**), and under **General** turn off **Keep running in the background**. Quit the app (macOS: **Cmd+Q**) and start it again. You can turn the setting back on afterwards. |
-| Terminal version | Run `opencode service restart`. On macOS you get the terminal version from the app's menu, **Install CLI…** ([page 6](06-for-experts.md#the-terminal-version-of-opencode)). |
+| Terminal version | Run `opencode service restart`. On macOS you get the terminal version from the app's menu, **Install CLI…** ([part 6](06-for-experts.md#the-terminal-version-of-opencode)). |
 
 The first start after step 2 takes a little longer: opencode downloads the
 plugin with git.
@@ -362,14 +362,14 @@ macOS: **Cmd+'**) and type `plgr` in the search box.
 
 Expected result: the group **PLGrid Forge (Cyfronet)** with the models llmlab
 offers to your key today. Their names come from llmlab, so they may differ
-from page 2, and there may be more of them. The terminal version lists them as
+from part 2, and there may be more of them. The terminal version lists them as
 `plgrid/<model-id>`, for example `plgrid/deepseek-ai/DeepSeek-V4.1-Flash`,
 with `opencode models`.
 
 <!-- TODO screenshot: 08-plugin-5a-search-plgr.png, the model list searched for "plgr" with the plugin's models -->
 
 Pick DeepSeek V4.1 Flash, type `hi` and press **Enter**. Expected result: a
-short answer, as on [page 2a, step 3](02-setup-opencode-llmlab_a.md#step-3-check-that-it-works).
+short answer, as on [part 2a, step 3](02-setup-opencode-llmlab_a.md#step-3-check-that-it-works).
 
 To see that the plugin itself is loaded: **Settings** → **Extensions** →
 **Plugins** lists it. A **Failed** label there has a **Show details** link
@@ -393,7 +393,7 @@ with the reason.
   the key again if it may be wrong, expired or archived), then step 4. The
   plugin also gives up after 10 seconds without an answer from llmlab: check
   your network, then do step 4 again.
-- **You see names ending in *(PLGrid)*, exactly as on page 2:** page 2's
+- **You see names ending in *(PLGrid)*, exactly as in part 2:** part 2's
   `provider` section is still in effect. Check that `opencode.json` has no
   `provider` section, and that there is no `opencode.jsonc` next to it with
   one: opencode reads both files.
@@ -402,7 +402,7 @@ with the reason.
 
 </details>
 
-### Go back to the settings file from page 2
+### Go back to the settings file from part 2
 
 If the plugin does not work for you, go back. Your key stays stored and works
 with both.
@@ -420,7 +420,7 @@ cp ~/.config/opencode/opencode.json.bak ~/.config/opencode/opencode.json
 ```
 
 No copy? Download the file again:
-[page 2b, step 2.3](02-setup-opencode-llmlab_b.md#23-download-the-settings-file).
+[part 2b, step 2.3](02-setup-opencode-llmlab_b.md#23-download-the-settings-file).
 Then restart the background service (step 4).
 
 ## Sources

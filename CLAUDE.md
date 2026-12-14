@@ -94,6 +94,10 @@ cd research-demo
   number and the same result. `02-setup-opencode-llmlab_a.md` is short and
   script-based; `02-setup-opencode-llmlab_b.md` is long, step by step. Keep the
   two in step: a change to what the setup does goes into both.
+- In the text, call the numbered pages of `01-getting-started/` **parts**
+  ("part 2 of Getting started", "part 2b, step 3.2"). The three sections of
+  part 2b are **stages** ("part 2b, stage 2"), so they are not mixed up with
+  the parts.
 - On the `_b` page Windows is the main path, with Windows screenshots; macOS
   and Linux get folded sections under each step. This is the only place where
   the systems are not treated as equals.

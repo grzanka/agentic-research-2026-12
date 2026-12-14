@@ -2,7 +2,7 @@
 
 Screenshots used by the pages in `01-getting-started`. Each file name starts
 with the number of the page it belongs to, then the part of the setup
-(`install`, `endpoint`, `key`, or `quick` for page 2a; `python` for page 4),
+(`install`, `endpoint`, `key`, or `quick` for part 2a; `python` for part 4),
 then the step.
 
 | Image | Used in |

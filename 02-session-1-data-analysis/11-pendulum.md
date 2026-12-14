@@ -14,7 +14,7 @@ them.
 You do **not** need to write or read any Python. You only type prompts and
 watch.
 
-- You need: the opencode app connected to llmlab (page 2 of
+- You need: the opencode app connected to llmlab (part 2 of
   [Getting started](../01-getting-started/README.md)), Python installed
   ([Check that Python is installed](../01-getting-started/04-check-python.md)), and an empty project folder
   ([Create a project folder](10-project-folder.md)).
@@ -706,7 +706,7 @@ test run.
   terminal version of opencode also has a read-only `plan` agent.)
 - `metadata.model` names the provider `"plgrid"` and the model
   `"deepseek-ai/DeepSeek-V4.1-Flash"`. Both come from the settings file of
-  [page 2](../01-getting-started/02-setup-opencode-llmlab_b.md#part-2-tell-opencode-where-llmlab-is): `plgrid` is
+  [part 2](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is): `plgrid` is
   the name of the provider in
   [opencode.json](../01-getting-started/config/opencode.json), the model name is
   what llmlab calls it.

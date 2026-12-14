@@ -8,13 +8,13 @@ The main path and the screenshots are for **Windows**. On **macOS** and
 **Linux**, open the folded section for your system under each step: it lists
 what is different.
 
-| Part | What you do |
+| Stage | What you do |
 |---|---|
-| [1](#part-1-install-the-opencode-app) | Install the opencode desktop app |
-| [2](#part-2-tell-opencode-where-llmlab-is) | Download a settings file that tells opencode where llmlab is |
-| [3](#part-3-give-opencode-your-api-key) | Give opencode your API key, check that it answers |
+| [1](#stage-1-install-the-opencode-app) | Install the opencode desktop app |
+| [2](#stage-2-tell-opencode-where-llmlab-is) | Download a settings file that tells opencode where llmlab is |
+| [3](#stage-3-give-opencode-your-api-key) | Give opencode your API key, check that it answers |
 
-## Part 1. Install the opencode app
+## Stage 1. Install the opencode app
 
 We use the opencode **desktop app**, a normal windowed program for Windows,
 macOS and Linux. The download is 250 to 350 MB, so start it early.
@@ -239,10 +239,10 @@ the folder path.*
 
 - Under the text box you see **Build**, the agent mode (leave it as it is), and
   a free model run by opencode (here *Big Pickle*; yours may differ). It is not
-  llmlab yet: parts 2 and 3 change that.
+  llmlab yet: stages 2 and 3 change that.
 - Below it you see the project, **Default Project**, the folder opencode works in.
 
-## Part 2. Tell opencode where llmlab is
+## Stage 2. Tell opencode where llmlab is
 
 opencode must know where llmlab is and which models it has. The app has no
 screen for this. Instead, you download a small ready-made settings file,
@@ -250,11 +250,11 @@ screen for this. Instead, you download a small ready-made settings file,
 
 > [!TIP]
 > Have Git installed? You can use the
-> [PLGrid plugin](07-plgrid-plugin.md) instead of this part. It fetches the
+> [PLGrid plugin](07-plgrid-plugin.md) instead of this stage. It fetches the
 > list of llmlab models by itself, so new models show up without a new file.
 
-At the end of this part, llmlab shows up in opencode, but does not work yet:
-it still needs your API key (part 3).
+At the end of this stage, llmlab shows up in opencode, but does not work yet:
+it still needs your API key (stage 3).
 
 Close opencode before you start: right-click its icon in the taskbar and choose
 **Close window** (on macOS: **Cmd+Q**, closing the window is not enough).
@@ -483,7 +483,7 @@ The file [config/opencode.json](config/opencode.json) tells opencode:
 - to use Gemma for the short session titles, so no text goes to opencode's
   free models;
 - that the API key comes separately: you paste it in the opencode app in
-  part 3. The key itself is never written in this file.
+  stage 3. The key itself is never written in this file.
 
 </details>
 
@@ -524,7 +524,7 @@ If the search finds nothing, opencode did not read the file. Repeat step 2.4,
 then close opencode completely and start it again.
 
 Press **Esc** to close the list. Do not chat yet: first give opencode your key
-in part 3.
+in stage 3.
 
 #### Two models called DeepSeek
 
@@ -542,19 +542,19 @@ you pick. Always check the group name, and pick the one with **(PLGrid)**.
 
 #### If you start chatting too early
 
-If you pick a PLGrid model and send a message before part 3, opencode shows a
+If you pick a PLGrid model and send a message before stage 3, opencode shows a
 red **Not authenticated**:
 
 <img src="images/02-endpoint-5d-not-authenticated.png" alt="opencode conversation: the message &quot;hi&quot; and the red error &quot;Not authenticated&quot;, with PLGrid Forge / DeepSeek V4.1 Flash (PLGrid) selected" width="700">
 
 Nothing is broken and no credits are used: llmlab refused the message because
-opencode has no key yet. Do part 3, then send the message again.
+opencode has no key yet. Do stage 3, then send the message again.
 
 If you chat with the free model that is selected at the start, it answers, but
 your text goes to opencode's free service, not to PLGrid. Do not paste your
 research data there.
 
-## Part 3. Give opencode your API key
+## Stage 3. Give opencode your API key
 
 opencode now knows where llmlab is. It needs your **API key**, so that llmlab
 lets it in.

@@ -33,8 +33,8 @@ have a [PLGrid](https://plgrid.pl/) account, you can also
 researchers at Polish scientific institutions can get one free of charge.
 
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
-with page 2 in [`01-getting-started/`](01-getting-started/README.md), and
-check Python with [this page](01-getting-started/04-check-python.md). Page 2
+with part 2 in [`01-getting-started/`](01-getting-started/README.md), and
+check Python with [this page](01-getting-started/04-check-python.md). Part 2
 comes in two versions with the same result:
 [2a, the quick way](01-getting-started/02-setup-opencode-llmlab_a.md), with
 one command on Windows and Linux, and
@@ -84,7 +84,7 @@ The folders are numbered in the order you use them.
    [4.2 A second opinion](05-after-the-training/42-second-opinion.md) ·
    [4.3 The agent interviews you](05-after-the-training/43-interview.md)
 
-The settings file that page 2 downloads is in
+The settings file that part 2 downloads is in
 [`01-getting-started/config/`](01-getting-started/config/README.md). The
 one-step setup scripts for Windows and Linux are in
 [`01-getting-started/scripts/`](01-getting-started/scripts/README.md).
