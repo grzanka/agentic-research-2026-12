@@ -2,8 +2,7 @@
 
 What an agent is, analysing real data through code, and controlling what the
 agent may read and change. The first digit of each file and exercise number
-is the session. Times are for the session; most pages have more to do
-afterwards.
+is the session.
 
 ## Before you start
 
@@ -25,12 +24,12 @@ Before each exercise, in this session and the next ones, create a new project
 folder: [Create a project folder](10-project-folder.md) (one project = one
 folder, created from inside opencode).
 
-| # | Exercise | Min | What you learn |
-|---|---|---|---|
-| 1.1 | [Your first agent session — measuring *g* with a pendulum](11-pendulum.md) | 30 | How an agent differs from a chat: tool calls, the agentic loop, creating and editing files |
-| 1.2 | [Learning with an agent: sessions, AGENTS.md and learning mode](12-learning-with-an-agent.md) | 10 | Why the agent should explain; what a session is and when to start a new one; what AGENTS.md is |
-| 1.3 | [Twenty years of weather in Katowice](13-meteo.md) | 30 | Learning mode, a plan in a file, @ for files, checking messy data, CSV versus Parquet |
-| 1.4 | [What the agent may and may not do](14-limits.md) | 20 | Rules for the model (`AGENTS.md`) versus permissions for the app (`opencode.json`): allow, ask, deny, and their limits |
+| # | Exercise | What you learn |
+|---|---|---|
+| 1.1 | [Your first agent session — measuring *g* with a pendulum](11-pendulum.md) | How an agent differs from a chat: tool calls, the agentic loop, creating and editing files |
+| 1.2 | [Learning with an agent: sessions, AGENTS.md and learning mode](12-learning-with-an-agent.md) | Why the agent should explain; what a session is and when to start a new one; what AGENTS.md is |
+| 1.3 | [Twenty years of weather in Katowice](13-meteo.md) | Learning mode, a plan in a file, @ for files, checking messy data, CSV versus Parquet |
+| 1.4 | [What the agent may and may not do](14-limits.md) | Rules for the model (`AGENTS.md`) versus permissions for the app (`opencode.json`): allow, ask, deny, and their limits |
 
 Files that the exercises download are in [meteo/](meteo/README.md)
 (Exercise 1.3) and [limits/](limits/README.md) (Exercise 1.4). Screenshots are

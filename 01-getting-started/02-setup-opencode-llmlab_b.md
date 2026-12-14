@@ -8,11 +8,11 @@ The main path and the screenshots are for **Windows**. On **macOS** and
 **Linux**, open the folded section for your system under each step: it lists
 what is different.
 
-| Part | What you do | Time |
-|---|---|---|
-| [1](#part-1-install-the-opencode-app) | Install the opencode desktop app | 10 min, most of it the download |
-| [2](#part-2-tell-opencode-where-llmlab-is) | Download a settings file that tells opencode where llmlab is | 5 min |
-| [3](#part-3-give-opencode-your-api-key) | Give opencode your API key, check that it answers | 5 min |
+| Part | What you do |
+|---|---|
+| [1](#part-1-install-the-opencode-app) | Install the opencode desktop app |
+| [2](#part-2-tell-opencode-where-llmlab-is) | Download a settings file that tells opencode where llmlab is |
+| [3](#part-3-give-opencode-your-api-key) | Give opencode your API key, check that it answers |
 
 ## Part 1. Install the opencode app
 
