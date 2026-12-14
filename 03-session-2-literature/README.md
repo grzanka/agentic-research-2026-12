@@ -17,6 +17,6 @@ Files that the exercises download are in [outside/](outside/README.md)
 (Exercise 2.4, and later 3.2, 4.1 and 4.2). Screenshots are in
 [images/](images/README.md).
 
-← Previous session: [1. From chatbot to agent](../02-session-1-data-analysis/README.md) · Next session: [3. Extending agents →](../04-session-3-extending-agents/README.md)
+← Previous session: [1. Analysing data under control](../02-session-1-data-analysis/README.md) · Next session: [3. Extending agents →](../04-session-3-extending-agents/README.md)
 
 [← Back to the main README](../README.md)

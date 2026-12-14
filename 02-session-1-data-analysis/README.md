@@ -1,4 +1,4 @@
-# Session 1 · 11:00–13:00 · From chatbot to agent: analysing data under control
+# Session 1 · 11:00–13:00 · Analysing data under control
 
 What an agent is, analysing real data through code, and controlling what the
 agent may read and change. The first digit of each file and exercise number
