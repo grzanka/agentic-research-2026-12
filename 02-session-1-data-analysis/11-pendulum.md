@@ -404,7 +404,7 @@ In longer projects the raw data gets its own folder: [Exercise 1.3](13-meteo.md)
 `data/raw`, and [Exercise 1.4](14-limits.md) makes opencode refuse to change
 it.
 
-## Step 7: A separate Python for this project (`Shell` + installing a package)
+## Step 7: Install the plotting library (`Shell` + a virtual environment)
 
 For the plot the agent needs **matplotlib**, a Python package that is not part
 of Python itself. You want it installed **inside this project folder**, not into
