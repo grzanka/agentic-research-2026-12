@@ -8,7 +8,6 @@ may only read, and a **second model** that answers the same questions
 independently.
 
 - You need: [Exercise 2.4](../03-session-2-literature/24-wiki.md) done, in the folder `research-wiki`.
-- Time: about 30 minutes.
 - You learn: a read-only checker subagent, checking citations page by page,
   why a check by the same model is weaker, and comparing two models.
 

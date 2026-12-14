@@ -14,10 +14,6 @@ need:
   [2b. Step by step](../01-getting-started/02-setup-opencode-llmlab_b.md));
 - Python installed ([4. Check that Python is installed](../01-getting-started/04-check-python.md)).
 
-The session starts with a check that everyone's setup works (15 min) and a
-short talk on [chatbot or agent](../01-getting-started/01-chatbot-or-agent.md)
-(10 min).
-
 ## Pages
 
 Before each exercise, in this session and the next ones, create a new project

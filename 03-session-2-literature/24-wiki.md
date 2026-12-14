@@ -15,7 +15,7 @@ You use it on the topic of [Exercise 2.3](23-literature.md): where the word
 
 - You need: everything from [Exercise 1.1](../02-session-1-data-analysis/11-pendulum.md). Exercise 2.3 helps,
   but is not required.
-- Time: about 40 minutes. In session 2, do parts A and B; part C after the
+- Parts: in session 2, do parts A and B; part C after the
   training if time runs out. Exercises 3.2, 4.1 and 4.2 continue in the same folder.
 - You learn: raw sources versus a compiled wiki, the operations ingest, query
   and lint, and how a new session uses what an old one wrote.

@@ -13,7 +13,6 @@ which you do the same, small, for the Galton facts in your `research-wiki`.
 - When: after the training. The demo (part A) is optional in session 3, if
   there is time.
 - You need: [Exercise 2.4](../03-session-2-literature/24-wiki.md) done, in the folder `research-wiki`.
-- Time: 15 minutes demo, 25 minutes exercise.
 - You learn: the order of sources, the labels *basis* and *checked*, why a
   document is not a check, what to do when sources disagree, and generated
   files that nobody edits by hand.

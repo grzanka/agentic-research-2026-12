@@ -11,7 +11,6 @@ home a ready start for using an agent in it.
 
 - You need: [Exercise 1.1](../02-session-1-data-analysis/11-pendulum.md). The ideas of Exercises 2.1, 2.4, 4.1
   and 3.2 help you go on afterwards.
-- Time: about 40 minutes.
 - You learn: interview mode, answers kept in your own words and labelled as
   recollection, open questions as a table, and draft rules for your project.
 
@@ -81,7 +80,7 @@ data of study participants, passwords, or anything you may not share.
 
 ### B2. Keep going
 
-Answer for 15–20 minutes. After every five questions the agent sums up what it
+Keep answering. After every five questions the agent sums up what it
 knows. Correct it there: a wrong summary now becomes a wrong rule later.
 
 Open `notes/` in the right panel (**Open file**) now and then. Are your answers

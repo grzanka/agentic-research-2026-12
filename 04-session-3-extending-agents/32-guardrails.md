@@ -16,7 +16,6 @@ project) and an **exercise** (you, with opencode, in `research-wiki`).
   [Exercise 4.1](../05-after-the-training/41-registry.md).
 - You need, for the exercise: [Exercise 2.4](../03-session-2-literature/24-wiki.md) and
   [Exercise 4.1](../05-after-the-training/41-registry.md) done, in the folder `research-wiki`.
-- Time: 10 to 15 minutes demo, 25 minutes exercise.
 - You learn: three levels of rules (request, permission, check), turning a
   rule into a script, and what makes a check run without the model.
 
