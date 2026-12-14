@@ -69,10 +69,15 @@ write a longer or shorter script. The numbers should be the same.
 If opencode asks for **permission** before a tool call, read what it wants to do,
 then approve it.
 
-## Before you start: open the project
+## Step 0: Open the project
 
-Create the folder `research-pendulum` and open it as the project in opencode, as in
+Create a new project folder and open it in opencode, as in
 [Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder).
+Name the folder:
+
+```text
+research-pendulum
+```
 
 Expected result: under the text box you see the project `research-pendulum`, and the
 model **PLGrid Forge (Cyfronet) / DeepSeek V4.1 Flash (PLGrid)**.
