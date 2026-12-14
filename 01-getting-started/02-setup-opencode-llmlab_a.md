@@ -1,7 +1,7 @@
 # 2a. Set up opencode and llmlab: the quick way
 
 Three steps: install the opencode app, connect it to llmlab with one command,
-and check that it answers. About 15 minutes, most of it the download.
+and check that it answers.
 
 Prefer to see every click explained, with screenshots? Follow
 [2b. Step by step](02-setup-opencode-llmlab_b.md) instead. Both pages give the

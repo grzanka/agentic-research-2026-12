@@ -34,8 +34,8 @@ researchers at Polish scientific institutions can get one free of charge.
 
 **Before the event:** set up OpenCode on your laptop (Windows, macOS or Linux)
 with page 2 in [`01-getting-started/`](01-getting-started/README.md), and
-check Python with [this page](01-getting-started/04-check-python.md). It takes about
-20 minutes. Page 2 comes in two versions with the same result:
+check Python with [this page](01-getting-started/04-check-python.md). Page 2
+comes in two versions with the same result:
 [2a, the quick way](01-getting-started/02-setup-opencode-llmlab_a.md), with
 one command on Windows and Linux, and
 [2b, step by step](01-getting-started/02-setup-opencode-llmlab_b.md), with
