@@ -321,7 +321,16 @@ The agent found **which** value is wrong. It cannot know **why**: a lost `0,`
 and a length in centimetres both give 0.70 m. That needs knowledge from outside
 the data. Suppose you checked the student's lab notebook: they measured that
 pendulum as 70 **cm** and typed the number without converting it. You give the
-agent this fact, and you decide how to fix it:
+agent this fact, and you decide how to fix it.
+
+> [!IMPORTANT]
+> **Never change the original experimental data.** `pendulum.csv` stays exactly
+> as it was measured, typos included. Every correction goes into the analysis
+> script, where it is written down, prints a warning and runs the same way
+> every time. Say so in the prompt: an agent told only to "fix the data" may
+> well edit the file itself.
+
+The prompt:
 
 ```text
 I checked the lab notebook.
@@ -360,15 +369,40 @@ The final sentence of the test run says the result *"is consistent with the
 accepted 9.81 m/s² within about one standard error"*. Check it: 9.81 − 9.803 =
 0.007, and one standard error is 0.031. So it is true, with room to spare.
 
-<details>
-<summary>Explain: why fix the script and not the data?</summary>
+### Good practice so far
 
-`pendulum.csv` is the raw data. If you correct it by hand, nobody can later see
-that a correction was made. The correction in the script is written down, prints
-a warning, and runs the same way every time. This is good practice in any data
-analysis, with or without an agent.
+The data flows one way. The raw file is only read; the script holds every
+correction; results are made new each time:
 
-</details>
+```mermaid
+flowchart LR
+    raw["pendulum.csv<br/>raw data, read-only"] --> script["analyse.py<br/>corrections + warnings"]
+    notebook["lab notebook<br/>(outside knowledge)"] -.-> script
+    script --> results["table, mean g ± error<br/>(made again on every run)"]
+```
+
+If you correct the CSV by hand, nobody can later see that a correction was
+made, or undo it. A correction in the script is visible, repeatable and can be
+reverted.
+
+Steps 3 to 6 used these habits. They hold in any data analysis, and matter more
+with an agent, which works fast and sounds sure:
+
+| | Good practice | Where you saw it |
+|---|---|---|
+| 🔒 | Keep raw data read-only; correct it in code | Step 6: the fix is in `analyse.py`, `pendulum.csv` is unchanged |
+| 📝 | Every correction prints a warning and says why | Step 6: *Warning: length 70 looks like centimetres* |
+| 🧭 | Compare results with what you know | Step 4: a mean *g* of 90.6 m/s² cannot be right |
+| 📒 | Decide with evidence from outside the data | Step 6: the lab notebook, not the agent, says 70 cm |
+| ± | Report the uncertainty, not only the mean | Step 6: 9.80 ± 0.03 m/s² |
+| 🚫 | Tell the agent what it must not touch | Steps 3 and 6: *Do not change any values*, *not in pendulum.csv* |
+| 🔍 | Ask for an explanation before any change | Step 5: *Do not change any files yet, just explain* |
+| 🧮 | Check numbers the agent did not compute | Step 4: its estimate 9.78 was wrong, the real value is 9.80 |
+| 👀 | Read what the agent changed, then rerun | Step 6: the list of changes, and the second run |
+
+In longer projects the raw data gets its own folder: [Exercise 1.3](13-meteo.md) sets up
+`data/raw`, and [Exercise 1.4](14-limits.md) makes opencode refuse to change
+it.
 
 ## Step 7: A separate Python for this project (`Shell` + installing a package)
 
