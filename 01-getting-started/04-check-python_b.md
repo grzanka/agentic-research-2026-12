@@ -1,11 +1,15 @@
-# 4. Check that Python is installed
+# 4b. Check Python by hand
 
-In the exercises the agent writes small **Python** programs and runs them on your
+This page does by hand what [4a](04-check-python_a.md) lets opencode do: check
+that you have **Python 3.10 or newer** with **pip** and **venv**, and install
+what is missing. Both give the same answer: do one of them. Come here also when
+the check in 4a found a problem.
+
+In the exercises the agent writes small Python programs and runs them on your
 computer. It creates a virtual environment for each project and installs the
-packages it needs by itself. You only need **Python 3.10 or newer** with
-**pip** and **venv**. You do not need to know Python.
+packages it needs by itself. You do not need to know Python.
 
-Do this once, before the first exercise. Go to the section for your system:
+Go to the section for your system:
 
 | System | Terminal | Python command |
 |---|---|---|

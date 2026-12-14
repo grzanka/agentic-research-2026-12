@@ -11,7 +11,8 @@ This session assumes you have gone through
 during it: the opencode app is connected to llmlab with your API key
 ([2a](../01-getting-started/02-setup-opencode-llmlab_a.md) or
 [2b](../01-getting-started/02-setup-opencode-llmlab_b.md)), and Python is
-installed ([4](../01-getting-started/04-check-python.md)).
+installed ([4a](../01-getting-started/04-check-python_a.md) or
+[4b](../01-getting-started/04-check-python_b.md)).
 
 ## Pages
 

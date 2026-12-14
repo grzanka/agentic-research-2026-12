@@ -16,7 +16,7 @@ watch.
 
 - You need: the opencode app connected to llmlab (part 2 of
   [Getting started](../01-getting-started/README.md)), Python installed
-  ([Check that Python is installed](../01-getting-started/04-check-python.md)), and an empty project folder
+  ([Check Python](../01-getting-started/04-check-python_a.md)), and an empty project folder
   ([Create a project folder](../01-getting-started/03-first-steps.md#create-a-project-folder)).
 
 <details>
@@ -137,7 +137,7 @@ right.
 
 On Windows the agent may report *"Python was not found; run without arguments to
 install from the Microsoft Store"*. Close the opencode window and follow
-[Check that Python is installed](../01-getting-started/04-check-python.md).
+[Check Python by hand](../01-getting-started/04-check-python_b.md).
 Then start the opencode app again. If the project under the text box is not
 `research-pendulum`, click it and choose `research-pendulum` from the list. Repeat this
 step.
@@ -764,4 +764,4 @@ as you would keep a lab notebook.
 
 ---
 
-← Previous: [4. Check that Python is installed](../01-getting-started/04-check-python.md) · [Overview](README.md) · Next: [Learning with an agent →](12-learning-with-an-agent.md)
+← Previous: [4. Check Python](../01-getting-started/04-check-python_a.md) · [Overview](README.md) · Next: [Learning with an agent →](12-learning-with-an-agent.md)
