@@ -41,8 +41,9 @@ and delete the test folder.
 
 ## Step 3. Read the answer
 
-Expected result: within a minute, a table of results. The agent writes it in
-its own words, so it differs from run to run. What matters:
+Expected result: within a minute, a table of results, then a short
+conclusion such as *Ready: use python3*. The agent writes it in its own
+words, so it differs from run to run. What matters:
 
 | Item | Ready when |
 |---|---|
@@ -55,10 +56,8 @@ normal: `py` exists only on Windows, and Ubuntu and Debian have no `python`
 command, only `python3`. The agent may also list optional fixes for them, such
 as `sudo apt install python-is-python3`; you do not need them.
 
-<img src="images/04-check-1-linux-result.png" alt="Linux: the agent's results after Used 6 Shell: python3 works with Python 3.12.3, python and py not found, pip 24.0 OK, the virtual environment created, run and deleted; notes on optional fixes; bottom line: ready, use python3" width="700">
-
-Note which Python command the agent used (here `python3`). If an exercise
-later fails to find Python, tell the agent that command.
+Note which Python command the agent used. If an exercise later fails to find
+Python, tell the agent that command.
 
 All OK? You are ready for the exercises:
 [session 1](../02-session-1-data-analysis/README.md).
