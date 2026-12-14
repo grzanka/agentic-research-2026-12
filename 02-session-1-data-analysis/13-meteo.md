@@ -76,6 +76,43 @@ If it answers with general rules and does not mention `data/raw` or the source,
 it has not read the file. Check that `AGENTS.md` is in the project folder (in
 the right panel, **Open file**), and start another new session.
 
+<details>
+<summary>Explain: why <code>data/raw</code>, and a folder layout for data projects</summary>
+
+The rules split the project into folders by **who makes the files**:
+
+| Folder | What goes in it | In this exercise |
+|---|---|---|
+| `data/raw/` | The data exactly as you got it. Read it, never change it | The unpacked ZIP |
+| `data/` | Derived data: made from `data/raw` by a script | `meteo.csv`, `meteo.parquet` |
+| `results/` | Plots and reports | Plots, `report.md` |
+
+If something goes wrong, you delete the derived files and run the scripts again
+from the raw data. A fix made by hand in a raw file cannot be repeated and is
+easy to forget. That is why the agent may only fix data with a script.
+
+This is a common convention, not an opencode feature. A widely used template is
+[Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/#directory-structure).
+Its main folders:
+
+| Folder | What goes in it |
+|---|---|
+| `data/raw/` | The original data, never changed |
+| `data/external/` | Data from third-party sources |
+| `data/interim/` | Intermediate data, between raw and processed |
+| `data/processed/` | The final data sets used for the analysis |
+| `notebooks/` | Jupyter notebooks, numbered in order |
+| `references/` | Data dictionaries, manuals, papers |
+| `reports/figures/` | Generated reports and plots |
+
+Its [opinions page](https://cookiecutter-data-science.drivendata.org/opinions/)
+explains the idea: raw data is read-only, and every result can be traced back
+through code to the raw data. In that layout, `data/meteo.parquet` would go in
+`data/processed/` and `results/` would be `reports/`. The names matter less than
+using the same ones in every project and writing them into `AGENTS.md`.
+
+</details>
+
 ### A4. Plan first, in a file
 
 ```text
@@ -553,6 +590,17 @@ No prompt here. Answer on paper, or explain to your neighbour:
   server is not overloaded, and check that it is the same as in the ZIP.
 - **Explore.** Ask `@explore` to look through your project and describe what
   each file does.
+- **A standard layout.** Start your next data project with the
+  [Cookiecutter Data Science](https://cookiecutter-data-science.drivendata.org/#directory-structure)
+  folders. In a new, empty project folder, ask:
+
+  ```text
+  Create the folders of the Cookiecutter Data Science layout:
+  data/raw, data/external, data/interim, data/processed, notebooks,
+  references, reports/figures. Do not install cookiecutter.
+  Then add to AGENTS.md what goes in each folder,
+  and that files in data/raw are never changed.
+  ```
 
 </details>
 
