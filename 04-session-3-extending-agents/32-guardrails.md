@@ -1,7 +1,7 @@
 # Exercise 3.2: rules that run
 
-Since [Exercise 1.3](../02-session-1-chatbot-to-agent/13-meteo.md) you have written rules into `AGENTS.md`. In
-[Exercise 1.4](../02-session-1-chatbot-to-agent/14-limits.md) you saw their limit: a rule there is a **request**
+Since [Exercise 1.3](../02-session-1-data-analysis/13-meteo.md) you have written rules into `AGENTS.md`. In
+[Exercise 1.4](../02-session-1-data-analysis/14-limits.md) you saw their limit: a rule there is a **request**
 to the model. It usually follows it, but nothing makes it. Permissions in
 `opencode.json` are enforced by the app, but they can only allow or forbid a
 tool. Most rules of a project are about **content**: "every page cites a

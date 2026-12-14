@@ -2,7 +2,7 @@
 
 Wikipedia and arXiv, parallel agents, and a knowledge base that outlasts the
 session. Each exercise runs in its own new project folder
-([how to create one](../02-session-1-chatbot-to-agent/10-project-folder.md)).
+([how to create one](../02-session-1-data-analysis/10-project-folder.md)).
 
 | # | Exercise | Min | What you learn |
 |---|---|---|---|
@@ -17,6 +17,6 @@ Files that the exercises download are in [outside/](outside/README.md)
 (Exercise 2.4, and later 3.2, 4.1 and 4.2). Screenshots are in
 [images/](images/README.md).
 
-← Previous session: [1. From chatbot to agent](../02-session-1-chatbot-to-agent/README.md) · Next session: [3. Extending agents →](../04-session-3-extending-agents/README.md)
+← Previous session: [1. From chatbot to agent](../02-session-1-data-analysis/README.md) · Next session: [3. Extending agents →](../04-session-3-extending-agents/README.md)
 
 [← Back to the main README](../README.md)

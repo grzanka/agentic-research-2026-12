@@ -11,6 +11,6 @@ The data file `meteo.parquet` is not in this repository. It is attached to the
 release
 [GIG Katowice weather data 2006-2026](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026):
 the whole archive combined into one table, as in part B of
-[Exercise 1.3](../../02-session-1-chatbot-to-agent/13-meteo.md). Licence CC BY 4.0.
+[Exercise 1.3](../../02-session-1-data-analysis/13-meteo.md). Licence CC BY 4.0.
 
 [← Back to the session](../README.md) · [Main README](../../README.md)

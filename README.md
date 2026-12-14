@@ -65,12 +65,12 @@ The folders are numbered in the order you use them.
    5. [opencode and Claude Code](01-getting-started/05-opencode-vs-claude-code.md)
    6. [For experts: other ways to set up](01-getting-started/06-for-experts.md)
    7. [Optional: set up llmlab with the PLGrid plugin (if you have Git)](01-getting-started/07-plgrid-plugin.md)
-2. [`02-session-1-chatbot-to-agent/`](02-session-1-chatbot-to-agent/README.md) — session 1, from chatbot to agent
-   ([create a project folder](02-session-1-chatbot-to-agent/10-project-folder.md) before each exercise):
-   [1.1 Pendulum](02-session-1-chatbot-to-agent/11-pendulum.md) ·
-   [1.2 Learning with an agent](02-session-1-chatbot-to-agent/12-learning-with-an-agent.md) ·
-   [1.3 Weather in Katowice](02-session-1-chatbot-to-agent/13-meteo.md) ·
-   [1.4 What the agent may do](02-session-1-chatbot-to-agent/14-limits.md)
+2. [`02-session-1-data-analysis/`](02-session-1-data-analysis/README.md) — session 1, from chatbot to agent
+   ([create a project folder](02-session-1-data-analysis/10-project-folder.md) before each exercise):
+   [1.1 Pendulum](02-session-1-data-analysis/11-pendulum.md) ·
+   [1.2 Learning with an agent](02-session-1-data-analysis/12-learning-with-an-agent.md) ·
+   [1.3 Weather in Katowice](02-session-1-data-analysis/13-meteo.md) ·
+   [1.4 What the agent may do](02-session-1-data-analysis/14-limits.md)
 3. [`03-session-2-literature/`](03-session-2-literature/README.md) — session 2, literature research:
    [2.1 Files outside the project](03-session-2-literature/21-outside-folder.md) ·
    [2.2 Several agents at once](03-session-2-literature/22-parallel.md) ·

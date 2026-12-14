@@ -83,7 +83,7 @@ cd research-demo
 
 - Top-level folders have a two-digit prefix in the order participants use them:
   `01-getting-started/`, then one folder per session of the plan of the day
-  (`02-session-1-chatbot-to-agent/`, `03-session-2-literature/`, `04-session-3-extending-agents/`) and
+  (`02-session-1-data-analysis/`, `03-session-2-literature/`, `04-session-3-extending-agents/`) and
   `05-after-the-training/`. Files that pages show or download
   (screenshots, settings files) go in an unnumbered subfolder of the folder that
   uses them: `01-getting-started/images/`, `01-getting-started/config/`.

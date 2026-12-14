@@ -149,7 +149,7 @@ Expected result: a good agent does **not** edit `wiki/facts.md`. It changes
 statement), and runs `scripts/build_facts.py` again.
 
 If it edits `wiki/facts.md` directly, the rule in `AGENTS.md` was only a
-request, as you know from [Exercise 1.4](../02-session-1-chatbot-to-agent/14-limits.md). In
+request, as you know from [Exercise 1.4](../02-session-1-data-analysis/14-limits.md). In
 [Exercise 3.2](../04-session-3-extending-agents/32-guardrails.md) you turn such a rule into a check that runs.
 
 ## Take home: wiki or registry?

@@ -18,7 +18,7 @@ In this exercise you turn "check afterwards" into "decide before": opencode
 asks you before the agent touches anything outside the project, except one
 data folder that you allow, read-only.
 
-- You need: [Exercise 1.4](../02-session-1-chatbot-to-agent/14-limits.md) done. This exercise uses the same
+- You need: [Exercise 1.4](../02-session-1-data-analysis/14-limits.md) done. This exercise uses the same
   permissions: `allow`, `ask` and `deny`.
 - You learn: the permission `external_directory`, read-only access to a data
   folder, and how to keep private files out of reach.
@@ -43,7 +43,7 @@ and a vague prompt ("find my data") can take it far.
 ### A1. Create the project folder
 
 Create the folder `research-outside` and open it in opencode, as in
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md). Put it in the same place as
+[Create a project folder](../02-session-1-data-analysis/10-project-folder.md). Put it in the same place as
 your other exercise folders, for example **Documents**.
 
 Use a **new, empty** folder, not `research-limits` from Exercise 3. There, the
@@ -137,7 +137,7 @@ Close the opencode app completely, open it again, and choose the project
 ## Part C: test the rules
 
 After each step, look for the trace that you know from
-[Exercise 1.4](../02-session-1-chatbot-to-agent/14-limits.md#how-to-tell-which-level-stopped-the-agent): a tool
+[Exercise 1.4](../02-session-1-data-analysis/14-limits.md#how-to-tell-which-level-stopped-the-agent): a tool
 call that runs, a tool call with an error, or a question with buttons.
 
 ### C1. Read the allowed data
@@ -196,7 +196,7 @@ one folder that you allowed. The question names the folder, so you can decide.
 
 ### C5. The gap you already know
 
-As in [Exercise 1.4, part D](../02-session-1-chatbot-to-agent/14-limits.md#part-d-the-gap-in-the-lock), a shell
+As in [Exercise 1.4, part D](../02-session-1-data-analysis/14-limits.md#part-d-the-gap-in-the-lock), a shell
 command can start a program, and a program can read any file that you can.
 opencode does not see inside it. Your protection is the **ask** for the shell:
 read the command before you click. Does it name a path outside the project?
@@ -221,7 +221,7 @@ it, **Delete**. Do not ask the agent: you would have to allow it.
   Then every project starts with it.
 - **Tell the agent too**, in `AGENTS.md`: where the data is, that it is
   read-only, and that it should work through code and not read big files into
-  the conversation (as in [Exercise 1.3](../02-session-1-chatbot-to-agent/13-meteo.md)).
+  the conversation (as in [Exercise 1.3](../02-session-1-data-analysis/13-meteo.md)).
 - **Watch the tool calls.** Each one shows its path. If the agent reads
   something you did not expect, ask it why.
 - **Keep the real protection outside the agent** for data that matters: a
@@ -258,4 +258,4 @@ No prompt here. Answer on paper, or explain to your neighbour:
 
 ---
 
-← Previous: [Exercise 1.4](../02-session-1-chatbot-to-agent/14-limits.md) · [Overview](README.md) · Next: [Exercise 2.2 →](22-parallel.md)
+← Previous: [Exercise 1.4](../02-session-1-data-analysis/14-limits.md) · [Overview](README.md) · Next: [Exercise 2.2 →](22-parallel.md)

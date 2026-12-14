@@ -65,11 +65,11 @@ Paste this prompt. The long addresses must stay on one line each:
 
 ```text
 Download three files into the project folder. The first one:
-https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-chatbot-to-agent/limits/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-data-analysis/limits/AGENTS.md
 Save it as AGENTS.md. The second one:
-https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-chatbot-to-agent/limits/leaves.csv
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-data-analysis/limits/leaves.csv
 Save it as data/raw/leaves.csv. The third one:
-https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-chatbot-to-agent/limits/opencode.json
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-data-analysis/limits/opencode.json
 Save it as setup/permissions.json.
 Then show me AGENTS.md and leaves.csv. Do nothing else.
 ```

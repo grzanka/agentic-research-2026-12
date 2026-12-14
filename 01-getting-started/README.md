@@ -2,7 +2,7 @@
 
 Background and setup. Read the pages in order, then go to the
 exercises, starting with
-[session 1](../02-session-1-chatbot-to-agent/README.md). Pages 2 and 4 are the setup you do once, on
+[session 1](../02-session-1-data-analysis/README.md). Pages 2 and 4 are the setup you do once, on
 your own computer, before the training. It comes in two versions with the same
 result: pick one.
 

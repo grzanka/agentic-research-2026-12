@@ -40,7 +40,7 @@ Then show me its content. Do nothing else.
 ```
 
 Expected result: a file that defines a subagent **checker**. Its permissions
-forbid any edit, as in [Exercise 1.4](../02-session-1-chatbot-to-agent/14-limits.md). Its task: for every cited
+forbid any edit, as in [Exercise 1.4](../02-session-1-data-analysis/14-limits.md). Its task: for every cited
 statement, open that page of the source, and say *confirmed*, *not found* or
 *contradicted*, with a short quote as evidence.
 
@@ -151,7 +151,7 @@ model gives the PDF page, the other the journal page.
   restart opencode.
 - **The checker edits a page.** It should not be able to. Check the
   permissions block in `checker.md`. A Shell command can still write a file,
-  as in [Exercise 1.4, part D](../02-session-1-chatbot-to-agent/14-limits.md#part-d-the-gap-in-the-lock): look
+  as in [Exercise 1.4, part D](../02-session-1-data-analysis/14-limits.md#part-d-the-gap-in-the-lock): look
   at its tool calls.
 - **The checker confirms everything, fast.** Ask the main agent: "Did the
   checker extract the text of each cited page? Show me its tool calls." A

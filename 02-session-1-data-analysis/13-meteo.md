@@ -49,7 +49,7 @@ Paste this prompt. The long address must stay on one line:
 
 ```text
 Download this file into the project folder as AGENTS.md:
-https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-chatbot-to-agent/meteo/AGENTS.md
+https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/02-session-1-data-analysis/meteo/AGENTS.md
 Then show me its content. Do nothing else.
 ```
 

@@ -25,7 +25,7 @@ For real work, use a separate folder for each task: one project = one folder.
 Click the project name under the text box (or press **Ctrl+Shift+O**; macOS:
 **Cmd+Shift+O**), then **Add project**, and choose or create your folder. The
 exercises show this step by step, with pictures:
-[Create a project folder](../02-session-1-chatbot-to-agent/10-project-folder.md).
+[Create a project folder](../02-session-1-data-analysis/10-project-folder.md).
 
 ## Ask the first question
 
