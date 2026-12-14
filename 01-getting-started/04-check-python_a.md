@@ -41,18 +41,24 @@ and delete the test folder.
 
 ## Step 3. Read the answer
 
-Expected result: within a minute, a table with three rows, all **OK**:
+Expected result: within a minute, a table of results. The agent writes it in
+its own words, so it differs from run to run. What matters:
 
-| Item | Looks like |
+| Item | Ready when |
 |---|---|
-| Python | `python` (Windows) or `python3` (macOS, Linux), version **3.10** or newer |
-| pip | `pip 25.x` or newer, *from* a folder of that Python |
-| venv | the test environment was created, ran, and was deleted |
+| Python | **one** of the commands works, with version **3.10** or newer: usually `python` on Windows, `python3` on macOS and Linux |
+| pip | `python -m pip --version` (or with `python3`, `py`) prints `pip` and a version |
+| venv | the test environment was created, its Python ran, and the folder was deleted |
 
-<!-- TODO screenshot: the agent's table after the check prompt, all three rows OK. -->
+The other Python command names may show *not found* or a warning. That is
+normal: `py` exists only on Windows, and Ubuntu and Debian have no `python`
+command, only `python3`. The agent may also list optional fixes for them, such
+as `sudo apt install python-is-python3`; you do not need them.
 
-Note which Python command the agent used (for example `python`, `python3` or
-`py`). If an exercise later fails to find Python, tell the agent that command.
+<img src="images/04-check-1-linux-result.png" alt="Linux: the agent's results after Used 6 Shell: python3 works with Python 3.12.3, python and py not found, pip 24.0 OK, the virtual environment created, run and deleted; notes on optional fixes; bottom line: ready, use python3" width="700">
+
+Note which Python command the agent used (here `python3`). If an exercise
+later fails to find Python, tell the agent that command.
 
 All OK? You are ready for the exercises:
 [session 1](../02-session-1-data-analysis/README.md).

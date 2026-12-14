@@ -3,8 +3,7 @@
 Screenshots used by the pages in `01-getting-started`. Each file name starts
 with the number of the page it belongs to, then the part of the setup
 (`install`, `endpoint`, `key`, or `quick` for part 2a; `project` for part 3;
-`python` for part 4b),
-then the step.
+`check` for part 4a; `python` for part 4b), then the step.
 
 | Image | Used in |
 |---|---|
@@ -41,6 +40,7 @@ then the step.
 | [03-project-4-name-folder.png](03-project-4-name-folder.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 3 (Windows): typing the name of the new folder |
 | [03-project-5-select-folder.png](03-project-5-select-folder.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 3 (Windows): inside the empty folder, Select Folder |
 | [03-project-6-project-open.png](03-project-6-project-open.png) | [3. First steps](../03-first-steps.md#create-a-project-folder), step 4: opencode with the new project open |
+| [04-check-1-linux-result.png](04-check-1-linux-result.png) | [4a. Check Python: let opencode do it](../04-check-python_a.md), step 3: the agent's results on Linux, ready with `python3` |
 | [04-python-1-version.png](04-python-1-version.png) | [4b. Check Python by hand](../04-check-python_b.md), Windows, step 2: `python --version` prints the version |
 | [04-python-2-pip.png](04-python-2-pip.png) | 4, Windows, step 3: `python -m pip --version` prints the pip version |
 | [04-python-3-python-org.png](04-python-3-python-org.png) | 4, Windows, Install Python: the python.org home page |
