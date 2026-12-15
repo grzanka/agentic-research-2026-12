@@ -1,6 +1,6 @@
 # Exercise 2.3: where does the word "regression" come from?
 
-Every PhD student does literature research: finding where an idea started,
+Every researcher does literature research: finding where an idea started,
 reading the original paper, and sometimes getting the numbers out of an old
 table or plot to check them. An agent can do much of the legwork. It can
 search Wikipedia and arXiv, download papers, read PDFs, transcribe a table
@@ -106,7 +106,7 @@ files. In short:
 
 opencode reads `opencode.json` when it starts. Close the opencode app
 completely, open it again, and choose the project `research-literature`. Start a
-new session (**+** or **Ctrl+T**), so that the agent also reads `AGENTS.md`.
+new session (**+** or **Ctrl+T**; macOS: **Cmd+T**), so that the agent also reads `AGENTS.md`.
 Then:
 
 ```text
@@ -362,7 +362,7 @@ goes wrong".
 ## Part E: the primary source
 
 The notes are in files, so you can start fresh. Start a **new session**
-(**+** or **Ctrl+T**).
+(**+** or **Ctrl+T**; macOS: **Cmd+T**).
 
 ### E1. What does Galton himself say?
 
@@ -665,7 +665,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   is called exactly `research-library` and is next to `research-literature`, and that
   you restarted opencode after A3.
 - **The agent says it cannot see images.** The model you chose cannot read
-  images. Check that you use a model marked **(PLGrid)** from the course
+  images. Check that you use a model marked **(PLGrid)** from the training
   settings (see [First steps in opencode](../01-getting-started/03-first-steps.md)).
   If it still cannot, be its eyes: open `results/table-i.png` yourself, and
   type the numbers of one row at a time into the prompt.

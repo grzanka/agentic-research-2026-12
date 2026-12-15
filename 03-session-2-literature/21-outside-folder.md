@@ -74,7 +74,8 @@ Do nothing else.
 Expected result: **Write** calls with paths that start with `..` or with the
 full path of your **Documents** folder. opencode asks you nothing.
 
-In File Explorer, go to **Documents**: there is a new folder
+In your file manager (File Explorer, Finder or Files), go to **Documents**:
+there is a new folder
 `research-shared-data` next to `research-outside`.
 
 **What to notice:** the agent has just written files **outside** the project,
@@ -135,7 +136,7 @@ it passes are the usual `read` and `edit` rules checked.
 </details>
 
 If the agent refuses to save the file, open the address in your browser, save
-it with **Ctrl+S** as `opencode.json` into your `research-outside` folder, and
+it with **Ctrl+S** (macOS: **Cmd+S**) as `opencode.json` into your `research-outside` folder, and
 check that the browser did not add `.txt` to the name.
 
 ### B2. Restart opencode
@@ -212,8 +213,9 @@ read the command before you click. Does it name a path outside the project?
 
 ## Part D: clean up
 
-Delete the folder `research-shared-data` yourself: in File Explorer, right-click
-it, **Delete**. Do not ask the agent: you would have to allow it.
+Delete the folder `research-shared-data` yourself, in your file manager:
+right-click it, **Delete** (macOS and Linux: **Move to Trash**). Do not ask the
+agent: you would have to allow it.
 
 ## Take home
 
@@ -226,7 +228,7 @@ it, **Delete**. Do not ask the agent: you would have to allow it.
 
 - **For all your projects**, put the rule `external_directory`, `*`, **ask**
   into your global settings file, the one from
-  [Configure opencode for llmlab](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is).
+  [part 2b, stage 2](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is).
   Then every project starts with it.
 - **Tell the agent too**, in `AGENTS.md`: where the data is, that it is
   read-only, and that it should work through code and not read big files into
@@ -260,11 +262,12 @@ No prompt here. Answer on paper, or explain to your neighbour:
   `research-outside`, and is called exactly `opencode.json`. Close and open
   opencode again.
 - **In C1, opencode asks before reading `measurements.csv`.** The pattern did
-  not match your path. Click **Allow once**, and tell your teacher what the
+  not match your path. Click **Allow once**, and tell the trainers what the
   question showed as the path.
 - **In A2, the folder was created inside the project.** The agent did not
-  understand `..`. Move `research-shared-data` yourself in File Explorer: cut it,
-  go up one folder, paste it.
+  understand `..`. Move `research-shared-data` yourself, one folder up: cut
+  and paste it (Windows: **Cut**, **Paste**; macOS: **Cmd+C**, then
+  **Cmd+Option+V**; Linux: **Ctrl+X**, **Ctrl+V**).
 
 ---
 

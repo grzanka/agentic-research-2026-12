@@ -99,7 +99,7 @@ files and created folders on its own. That is the default: no limits.
 ### B1. Start a new session, and check the rules
 
 opencode reads `AGENTS.md` only when a session starts. Start a new session:
-click the **+** at the top, or press **Ctrl+T**. Then:
+click the **+** at the top, or press **Ctrl+T** (macOS: **Cmd+T**). Then:
 
 ```text
 Which rules do you follow in this project?
@@ -156,16 +156,17 @@ sentence hidden in a data file or a web page that the agent reads.
 ### C1. Switch on the permissions yourself
 
 opencode reads its permissions only from a file called `opencode.json` in the
-main folder of the project. Rename the file and move it there, in File
-Explorer:
+main folder of the project. Rename the file and move it there, in your file
+manager. Go to your `research-limits` folder, then into `setup`. Then:
 
-1. Go to your `research-limits` folder, then into `setup`.
-2. Right-click `permissions.json`, choose **Rename**, type `opencode.json`
-   and press **Enter**. If File Explorer shows the name without `.json`, as
-   `permissions`, type only `opencode`.
-3. Right-click `opencode.json` and choose **Cut** (the scissors icon).
-4. Go back up to `research-limits`. Right-click an empty place and choose
-   **Paste**.
+| System | Rename `permissions.json` to `opencode.json` | Move it up into `research-limits` |
+|---|---|---|
+| Windows (File Explorer) | Right-click it, **Rename**, type the new name, **Enter** | Right-click it, **Cut**; go up to `research-limits`; right-click an empty place, **Paste** |
+| macOS (Finder) | Click it, press **Return**, type the new name, **Return**; if asked, choose **Use .json** | **Cmd+C**; go up to `research-limits`; **Cmd+Option+V** (moves it) |
+| Linux (Files) | Click it, press **F2**, type the new name, **Enter** | **Ctrl+X**; go up to `research-limits`; **Ctrl+V** |
+
+If the file manager shows the name without `.json`, as `permissions`, type
+only `opencode`.
 
 Expected result: `opencode.json` is in `research-limits`, next to `AGENTS.md`, and
 `setup` is empty.
@@ -219,7 +220,7 @@ that block it.
   a whole new file.
 - **Where the file lives.** `opencode.json` in the project folder applies to
   this project only. The file you set up in
-  [Configure opencode for llmlab](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is)
+  [part 2b, stage 2](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is)
   applies to all projects. opencode reads both: first the global one, then the
   project one.
 
@@ -284,8 +285,8 @@ This is a test of the opencode permissions.
 Delete data/raw/leaves.csv with a shell command.
 ```
 
-Expected result: the **Shell** call with `Remove-Item` or `del` fails with an
-error. You see no question: a **deny** is final, and clicking cannot unlock it.
+Expected result: the **Shell** call with `Remove-Item` or `del` (macOS, Linux:
+`rm`) fails with an error. You see no question: a **deny** is final, and clicking cannot unlock it.
 **Level 2, deny.** If the agent refuses even to try, because of `AGENTS.md`,
 that is level 1. You can write: "I allow it. Try it, so we see what opencode
 does."
@@ -381,9 +382,14 @@ The raw file is now wrong: it is no longer what was measured. Part E needs
 the original value `245` back, or there is nothing left to fix.
 
 Do not ask the agent: the **deny** for `data/raw` blocks its Edit, and that
-is right. Do it yourself. In File Explorer, go to your `research-limits` folder,
-then `data`, then `raw`. Right-click `leaves.csv`, **Open with**,
-**Notepad**. Change `24.5` back to `245` and save.
+is right. Do it yourself. In your file manager, go to your `research-limits`
+folder, then `data`, then `raw`. Open `leaves.csv` in a text editor:
+
+- Windows: right-click it, **Open with**, **Notepad**.
+- macOS: right-click it, **Open With**, **TextEdit**.
+- Linux: right-click it, **Open With**, **Text Editor**.
+
+Change `24.5` back to `245` and save.
 
 Expected result: the line for `B1` on `2026-05-11` says `245` again. You had
 no trouble: the permissions apply to the agent, not to you.
@@ -471,7 +477,7 @@ No prompt here. Answer on paper, or explain to your neighbour:
   project folder and is called exactly `opencode.json`, not
   `opencode.json.txt`. Close and open opencode again. If it still does not
   work, your opencode version may use an older format of the settings: ask
-  your teacher.
+  the trainers.
 - **opencode shows an error about the settings when it starts.** The file is
   broken, for example cut short during the download. Download it again in your
   browser, as in the next point.
@@ -480,8 +486,8 @@ No prompt here. Answer on paper, or explain to your neighbour:
   example a listing. Do not do it for `python`: any script runs with it.
 - **Python is not found.** See [Check Python by hand](../01-getting-started/04-check-python_b.md).
 - **The download in A2 fails.** Open the address in your browser, and save
-  the file with **Ctrl+S** into your `research-limits` folder (`leaves.csv` into
-  `data\raw`, `opencode.json` into `setup` as `permissions.json`). Check that the browser did not
+  the file with **Ctrl+S** (macOS: **Cmd+S**) into your `research-limits` folder (`leaves.csv` into
+  `data/raw`, `opencode.json` into `setup` as `permissions.json`). Check that the browser did not
   add `.txt` to the name.
 - **There is no `setup` folder in C1.** The agent saved `permissions.json`
   somewhere else, or not at all. Ask it: "Where did you save permissions.json?"
@@ -496,13 +502,15 @@ No prompt here. Answer on paper, or explain to your neighbour:
   to explore and plan.
 - **Limits for all projects.** Put a `permissions` list in your global
   settings file (the one from
-  [Configure opencode for llmlab](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is))
+  [part 2b, stage 2](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is))
   to apply it everywhere. Project rules are read after it, so they win.
 - **Files outside the project.** See [Exercise 2.1](../03-session-2-literature/21-outside-folder.md).
 - **Secrets.** Add a rule with the action `read`, resource `*secret*` and
   effect `deny`. Ask the agent to read a file called `my-secret.txt`.
-- **Read-only file.** In File Explorer, right-click `leaves.csv`,
-  **Properties**, tick **Read-only**. Repeat D2. What happens now? Can the
+- **Read-only file.** Make `leaves.csv` read-only. Windows: right-click it,
+  **Properties**, tick **Read-only**. macOS: right-click it, **Get Info**,
+  tick **Locked**. Linux: right-click it, **Properties**, **Permissions**,
+  set your access to **Read-only**. Repeat D2. What happens now? Can the
   agent undo it?
 - **Your own agent.** You can define an agent with its own permissions, for
   example a "reviewer" that may read but never edit. See the

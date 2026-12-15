@@ -2,7 +2,7 @@
 
 You probably know chatbots such as ChatGPT, Gemini or Claude.ai: a web page
 where you ask, and a **model** (large language model, LLM) answers. opencode,
-the tool in this course, is an **AI agent**. It uses the same kind of model, but
+the tool in this training, is an **AI agent**. It uses the same kind of model, but
 works differently.
 
 ## Chatbot: you are the loop

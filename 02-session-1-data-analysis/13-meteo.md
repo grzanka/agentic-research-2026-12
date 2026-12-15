@@ -31,12 +31,12 @@ The agent does this for you, because the rules in `AGENTS.md` say so.
 
 So that 30 people do not download 1,000 files each from a small institute's
 server at the same time, we keep an unchanged copy of the whole archive as one
-ZIP file (16 MB) in this course's
+ZIP file (16 MB) in this training's
 [GitHub release](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026).
 
 </details>
 
-## Part A: rules and plan (session 1)
+## Part A: rules and plan (first agent session)
 
 ### A1. Create the project folder
 
@@ -67,7 +67,7 @@ project. Read them: this is what the agent will follow from now on.
 
 opencode reads `AGENTS.md` only when a session **starts**. The current session
 started before the file existed, so it does not know the rules yet. Start a new
-session: click the **+** at the top, or press **Ctrl+T**. Then:
+session: click the **+** at the top, or press **Ctrl+T** (macOS: **Cmd+T**). Then:
 
 ```text
 What rules do you follow in this project?
@@ -172,9 +172,9 @@ where you stopped?
 
 This session is done.
 
-## Part B: from 1,000 text files to one fast file (session 2)
+## Part B: from 1,000 text files to one fast file (second agent session)
 
-Start a **new session** (**+** or **Ctrl+T**). It knows nothing about part A,
+Start a **new session** (**+** or **Ctrl+T**; macOS: **Cmd+T**). It knows nothing about part A,
 except what is in the files.
 
 ### B1. Continue from the files
@@ -409,7 +409,7 @@ read about 5 million tokens. That is why part C starts a new session.
 
 This session is done.
 
-## Part C: analysis (session 3)
+## Part C: analysis (third agent session)
 
 Start a **new session**.
 
@@ -475,8 +475,9 @@ In which file and on which line is the 90% threshold set?
 Do not change it. Just tell me.
 ```
 
-Open that file in Notepad (in File Explorer, go to your `research-meteo` folder,
-right-click the file, **Open with**, **Notepad**). Change `90` to `80`, and save.
+Open that file in a text editor: in your `research-meteo` folder, right-click
+the file, **Open with**, **Notepad** (macOS: **Open With**, **TextEdit**;
+Linux: **Open With**, **Text Editor**). Change `90` to `80`, and save.
 Predict: more humid hours or fewer? Then:
 
 ```text

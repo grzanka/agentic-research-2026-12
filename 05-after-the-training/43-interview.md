@@ -62,7 +62,7 @@ time, your answers written down in your own words, open questions in
 `questions.csv`, no code and no access to files outside the folder. At the
 end, a description of your data and draft rules for your project.
 
-Start a new session (**+** or **Ctrl+T**), so that the agent reads the rules.
+Start a new session (**+** or **Ctrl+T**; macOS: **Cmd+T**), so that the agent reads the rules.
 
 ## Part B: the interview
 
@@ -139,9 +139,9 @@ Open `AGENTS.draft.md`. Does it say where your data is, that it is read-only,
 what to cite, and what never to do? Change what is wrong, by hand or with the
 agent. This is the start of the `AGENTS.md` of your real project.
 
-## After the course: your own project
+## After the training: your own project
 
-The course in one list. In the folder of your real project:
+The training in one list. In the folder of your real project:
 
 1. **Rules:** rename `AGENTS.draft.md` to `AGENTS.md`
    ([Learning with an agent](../02-session-1-data-analysis/12-learning-with-an-agent.md)). Keep the

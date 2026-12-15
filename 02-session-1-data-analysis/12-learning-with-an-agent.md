@@ -1,4 +1,4 @@
-# Learning with an agent: sessions, AGENTS.md and learning mode
+# Exercise 1.2: Learning with an agent: sessions, AGENTS.md and learning mode
 
 In [Exercise 1.1](11-pendulum.md) you watched what an agent can do. From now on
 we change roles: **the agent explains, you learn.** This page explains why, and
@@ -50,7 +50,7 @@ goes into files: the plan, notes, scripts, results. Not only into the chat.
 
 ### When to start a new session
 
-Start a new session (the **+** at the top, or **Ctrl+T**) when:
+Start a new session (the **+** at the top, or **Ctrl+T**; macOS: **Cmd+T**) when:
 
 - you start a new task, or a new phase of the same work;
 - the session is long, and each answer gets slower;

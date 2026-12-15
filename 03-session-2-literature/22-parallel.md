@@ -73,7 +73,7 @@ If you did Exercise 1.3, you can copy your own `data/meteo.parquet` from the
 
 ### A3. Prepare what all agents share
 
-Start a new session (**+** or **Ctrl+T**), so that the agent reads
+Start a new session (**+** or **Ctrl+T**; macOS: **Cmd+T**), so that the agent reads
 `AGENTS.md`. Then:
 
 ```text

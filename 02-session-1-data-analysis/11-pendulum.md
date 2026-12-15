@@ -204,12 +204,12 @@ decide what to do with raw data. Keep the row; it matters in step 5.
 opencode can show you the files of the project, next to the conversation.
 
 1. At the top right of the window, click the **Toggle review** button (the
-   square with a bar on the right), or press **Ctrl+Shift+R**.
+   square with a bar on the right), or press **Ctrl+Shift+R** (macOS: **Cmd+Shift+R**).
 
    <img src="images/11-pendulum-3c-review-button.png" alt="The top bar of opencode; at the right, the Toggle review button with the tooltip Toggle review Ctrl Shift R" width="700">
 
 2. A panel opens on the right with a **New tab**. Click **Open file** (or press
-   **Ctrl+Alt+P**).
+   **Ctrl+Alt+P**; macOS: **Cmd+Option+P**).
 
    ![The New tab in the right panel: Review, Browser, Terminal, and Open file](images/11-pendulum-3d-new-tab.png)
 
@@ -227,8 +227,9 @@ in English CSV files, so it splits the Polish decimal commas instead of the
 semicolons. Your own analysis must not make the same mistake. Watch whether the
 agent's script does in step 4.
 
-You can also open the file in File Explorer: go to your `research-pendulum` folder
-and open `pendulum.csv` in Notepad.
+You can also open the file outside opencode: in your `research-pendulum`
+folder, right-click `pendulum.csv` and open it with a text editor (Windows:
+Notepad; macOS: TextEdit; Linux: Text Editor).
 
 ## Step 4: Analyse (`Write` + `Shell` + the loop)
 
@@ -567,8 +568,8 @@ credits. The plot was already visible after step 8; this step was not needed,
 but now you know where to find it.
 
 In the right panel, the zoom buttons at the bottom right make the plot larger.
-You can also open `pendulum.png` from File Explorer, in your `research-pendulum`
-folder.
+You can also open `pendulum.png` from your file manager (File Explorer, Finder
+or Files), in your `research-pendulum` folder.
 
 
 ## Step 10: Write the report (`Write` from results)
@@ -662,7 +663,7 @@ See also [why one prompt costs many model calls](../01-getting-started/01-chatbo
 
 Because the whole conversation is sent again with every call, a session that
 goes on and on gets slower and costs more credits per prompt. For a new task,
-start a new session (the **+** at the top, or **Ctrl+T**). Things the agent
+start a new session (the **+** at the top, or **Ctrl+T**; macOS: **Cmd+T**). Things the agent
 should always know, such as "use .venv", go into `AGENTS.md` (see
 [`/init`](../01-getting-started/03-first-steps.md)), not into a long
 conversation.
@@ -720,7 +721,8 @@ typed as 0,61, would pass silently. You are still the scientist.
 <details>
 <summary>Going further</summary>
 
-- **Change the data yourself.** Open `pendulum.csv` in Notepad, add a row
+- **Change the data yourself.** Open `pendulum.csv` in a text editor (Notepad,
+  TextEdit or Text Editor), add a row
   `1,40;23,8`, save, and ask the agent to "run the analysis again". It reads the
   current file, not what it remembers.
 - **Plan first.** Ask: "Do not change any files yet. How would you estimate g
@@ -747,8 +749,9 @@ test run.
 
 - `text` is your prompt exactly as typed. The line breaks of the copy-paste
   blocks arrive as `\n`, plain new lines; they do not change the meaning.
-- `metadata.agent` is `"build"`: the opencode agent that may change files. (The
-  terminal version of opencode also has a read-only `plan` agent.)
+- `metadata.agent` is `"build"`: the opencode agent that may change files.
+  (opencode also has a read-only **Plan** agent: see Going further in
+  [Exercise 1.4](14-limits.md).)
 - `metadata.model` names the provider `"plgrid"` and the model
   `"deepseek-ai/DeepSeek-V4.1-Flash"`. Both come from the settings file of
   [part 2](../01-getting-started/02-setup-opencode-llmlab_b.md#stage-2-tell-opencode-where-llmlab-is): `plgrid` is
