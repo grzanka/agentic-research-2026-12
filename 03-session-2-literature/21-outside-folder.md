@@ -114,8 +114,10 @@ Expected result: a file with seven rules. In plain words:
 | Changing anything in `research-shared-data` | **deny**: read-only for the agent |
 | Changing `opencode.json` | **deny** |
 
-The last matching rule wins, as in Exercise 3. So `private-notes.txt` is in an
-allowed folder, but the rule about `private` comes later, and blocks it.
+The last matching rule wins, as in
+[Exercise 1.4](../02-session-1-data-analysis/14-limits.md). So
+`private-notes.txt` is in an allowed folder, but the rule about `private`
+comes later, and blocks it.
 
 <details>
 <summary>Explain: the permission external_directory</summary>
@@ -250,8 +252,9 @@ No prompt here. Answer on paper, or explain to your neighbour:
 ## If something goes wrong
 
 - **The agent refuses to download `opencode.json`, and names a rule in
-  `AGENTS.md`.** You are in the folder of Exercise 3. Open the project
-  `research-outside` (**Ctrl+Shift+O**), or create it, and start from A1.
+  `AGENTS.md`.** You are still in `research-limits`, the folder of Exercise
+  1.4. Open the project `research-outside` (**Ctrl+Shift+O**, macOS:
+  **Cmd+Shift+O**), or create it, and start from A1.
 - **In C1 to C4, opencode asks nothing, and everything runs.** opencode has
   not read `opencode.json`. Check that the file is in the main folder of
   `research-outside`, and is called exactly `opencode.json`. Close and open

@@ -161,8 +161,9 @@ colleague, or you.
 - **The agent changes the check so that it passes.** Look at the edits: a
   check that was weakened is not a fix. Say: "Do not change
   check_wiki.py; fix the wiki."
-- **`build_facts.py` does not exist.** You skipped Exercise 9. Ask the agent
-  to leave out the last item of the check.
+- **`build_facts.py` does not exist.** You skipped
+  [Exercise 4.1](../05-after-the-training/41-registry.md). Ask the agent to
+  leave out the last item of the check.
 
 <details>
 <summary>Going further</summary>

@@ -191,8 +191,9 @@ Among the others: a paper on George Udny Yule and regression, and one called
 *Galton's Law of Mediocrity: Why Large Language Models Regress to the Mean*.
 
 **What to notice:** only the main agent writes `sources/SOURCES.md`. Two
-subagents that write the same file overwrite each other's work, as you saw in
-Exercise 5.
+subagents that write the same file overwrite each other's work, without an
+error message (rule 2 in the
+[take-home of Exercise 2.2](22-parallel.md#take-home-when-to-use-parallel-agents)).
 
 <details>
 <summary>Explain: why the raw Wikipedia address, and what an API is</summary>
