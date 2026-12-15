@@ -287,11 +287,11 @@ sys.exit(0 if ok else 1)
 
     # ---- 3. API key ---------------------------------------------------------
     step 'Your llmlab API key'
-    say '    Use the key the trainers sent you (it starts with plg-). With a PLGrid account you can create one at https://llmlab.plgrid.pl.'
-    say '    Paste it below with Ctrl+Shift+V (or right-click, Paste) and press Enter. Nothing appears while you paste: that is normal.'
-    say '    Press Enter without pasting to skip this step (for example, to keep a key stored earlier).'
+    say '    Paste your llmlab API key: it starts with plg-. Use the key the trainers sent you, or one you created at https://llmlab.plgrid.pl.'
+    say '    Paste it with Ctrl+Shift+V (or right-click, Paste), then press Enter. Nothing appears while you paste: that is normal.'
     local key='' got_key=0 attempt count
     for attempt in 1 2 3; do
+        [ "$attempt" -gt 1 ] && say "    Paste the key again (try $attempt of 3), then press Enter."
         printf '    API key: ' > /dev/tty
         IFS= read -rs key < /dev/tty || key=''
         printf '\n' > /dev/tty
@@ -299,15 +299,18 @@ sys.exit(0 if ok else 1)
         key=${key//$'\r'/}
         key=${key#"${key%%[![:space:]]*}"}
         key=${key%"${key##*[![:space:]]}"}
-        [ -z "$key" ] && break
+        if [ -z "$key" ]; then
+            fail 'nothing was pasted. Copy your key (it starts with plg-) and paste it here.'
+            continue
+        fi
         case $key in
             *[!A-Za-z0-9._~+/=-]*)
-                fail "this has characters an API key does not have (spaces or quotes inside?). Copy it again."
+                fail 'this is not an API key: it has spaces, quotes or other characters a key does not have. Copy only the key.'
                 key=''; continue ;;
         esac
         case $key in
             plg-*) ;;
-            *) warn "this does not start with plg- (it has ${#key} characters). Testing it anyway." ;;
+            *) warn "this does not look like an llmlab key: it does not start with plg- (it has ${#key} characters). Testing it anyway." ;;
         esac
         say '    Testing the key with llmlab ...'
         http_get "$GATEWAY_MODELS" "$key"
@@ -330,6 +333,7 @@ except Exception: print(0)')
             *)   fail "unexpected answer from llmlab (HTTP $HTTP_STATUS). Try again later."; key='' ;;
         esac
     done
+    [ "$got_key" = 1 ] || fail 'no working API key after 3 tries. The key was not stored.'
 
     # ---- 4. Store the key ---------------------------------------------------
     local stored=0

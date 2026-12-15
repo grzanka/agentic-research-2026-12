@@ -287,14 +287,13 @@ function Invoke-LlmlabSetup {
 
     # ---- 3. API key ---------------------------------------------------------
     Step 'Your llmlab API key'
-    Say '    Use the key the trainers sent you (it starts with plg-). With a PLGrid account you can create one at https://llmlab.plgrid.pl.'
-    Say '    Paste it below with Ctrl+V or right-click and press Enter. Nothing appears while you paste: that is normal.'
-    Say '    Press Enter without pasting to skip this step (for example, to keep a key stored earlier).'
+    Say '    Paste your llmlab API key: it starts with plg-. Use the key the trainers sent you, or one you created at https://llmlab.plgrid.pl.'
+    Say '    Paste it with Ctrl+V (or right-click), then press Enter. Nothing appears while you paste: that is normal.'
     $plain = $null
     $gotKey = $false
     for ($attempt = 1; $attempt -le 3 -and -not $gotKey; $attempt++) {
+        if ($attempt -gt 1) { Say "    Paste the key again (try $attempt of 3), then press Enter." }
         $secure = Read-Host '    API key' -AsSecureString
-        if ($secure.Length -eq 0) { break }
         $bstr = [System.Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure)
         try {
             $plain = [System.Runtime.InteropServices.Marshal]::PtrToStringBSTR($bstr).Trim()
@@ -302,8 +301,18 @@ function Invoke-LlmlabSetup {
             [System.Runtime.InteropServices.Marshal]::ZeroFreeBSTR($bstr)
         }
         $secure.Dispose()
+        if ($plain.Length -eq 0) {
+            Fail 'nothing was pasted. Copy your key (it starts with plg-) and paste it here.'
+            $plain = $null
+            continue
+        }
+        if ($plain -cmatch '[^A-Za-z0-9._~+/=-]') {
+            Fail 'this is not an API key: it has spaces, quotes or other characters a key does not have. Copy only the key.'
+            $plain = $null
+            continue
+        }
         if (-not $plain.StartsWith('plg-')) {
-            Warn "this does not start with plg- (it has $($plain.Length) characters). Testing it anyway."
+            Warn "this does not look like an llmlab key: it does not start with plg- (it has $($plain.Length) characters). Testing it anyway."
         }
         Say '    Testing the key with llmlab ...'
         $test = Invoke-HttpGet -Url $GatewayModels -BearerToken $plain
@@ -320,6 +329,7 @@ function Invoke-LlmlabSetup {
             default { Fail "unexpected answer from llmlab (HTTP $($test.Status)). Try again later."; $plain = $null }
         }
     }
+    if (-not $gotKey) { Fail 'no working API key after 3 tries. The key was not stored.' }
 
     # ---- 4. Store the key ---------------------------------------------------
     $stored = $false

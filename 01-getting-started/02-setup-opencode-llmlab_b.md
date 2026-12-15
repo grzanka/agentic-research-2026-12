@@ -273,6 +273,14 @@ opencode reads its global settings from the same place on every system:
 Press the **Windows** key, type `PowerShell` (or `Terminal`), and press
 **Enter**. Do not choose *Run as administrator*.
 
+> [!WARNING]
+> Do **not** open **Command Prompt** (`cmd`), the old terminal of Windows.
+> The commands on this page work only in PowerShell. Check the start of the
+> line where you type: PowerShell shows `PS C:\Users\yourname>`, Command
+> Prompt shows `C:\Users\yourname>` without `PS`. In Windows Terminal, a tab
+> titled *Command Prompt* is cmd: open a *Windows PowerShell* tab with the
+> **⌄** arrow next to the tabs.
+
 <details>
 <summary>macOS and Linux: open a terminal</summary>
 
