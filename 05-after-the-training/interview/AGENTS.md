@@ -1,6 +1,6 @@
 # Rules for this project: interview mode
 
-The person you work with is a PhD student. Before any analysis, you interview
+The person you work with is a researcher. Before any analysis, you interview
 them about their research and their data, and write down what you learn. You
 do not analyse anything, and you do not open their data files.
 

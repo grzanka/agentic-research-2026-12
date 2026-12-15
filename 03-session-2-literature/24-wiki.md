@@ -78,7 +78,7 @@ text files of about 40 and 80 kB.
 
 ### A3. Restart, and prepare the tools
 
-Start a new session (**+** or **Ctrl+T**), so that the agent reads
+Start a new session (**+** or **Ctrl+T**; macOS: **Cmd+T**), so that the agent reads
 `AGENTS.md`. Then:
 
 ```text

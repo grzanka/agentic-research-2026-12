@@ -485,9 +485,11 @@ means the file is not there: repeat steps 2.2 and 2.3.
 The file [config/opencode.json](config/opencode.json) tells opencode:
 
 - the address of llmlab: `https://llmlab.plgrid.pl/api/v1`;
-- two models, with their limits (how much text each can read and write at once):
-  `deepseek-ai/DeepSeek-V4.1-Flash` as the default, and `google/gemma-4-31B`
-  as a fallback;
+- three models, with their limits (how much text each can read and write at
+  once): `deepseek-ai/DeepSeek-V4.1-Flash` as the default,
+  `google/gemma-4-31B` as a fallback, and
+  `deepseek-ai/DeepSeek-V4.1-Flash-1017` as a backup, only for when the
+  trainers ask you to switch;
 - to use Gemma for the short session titles, so no text goes to opencode's
   free models;
 - that the API key comes separately: you paste it in the opencode app in
@@ -521,9 +523,12 @@ shortcut for this: **Ctrl+'** (macOS: **Cmd+'**).
 
 In the search box at the top of the list, type `plgr`.
 
-Expected result: a group **PLGrid Forge (Cyfronet)** with two models,
+Expected result: a group **PLGrid Forge (Cyfronet)** with
 **DeepSeek V4.1 Flash (PLGrid)** and **Gemma 4 31B (PLGrid)**. This means
-opencode has read the settings file. The word *Default* on the highlighted row
+opencode has read the settings file. A third model,
+**DeepSeek V4.1 Flash 1017 (PLGrid, backup)**, may also be listed (the
+screenshot below does not show it): a spare, to use only when the trainers
+ask. The word *Default* on the highlighted row
 is a button; you can ignore it.
 
 <img src="images/02-endpoint-5b-search-plgr.png" alt="Model list searched for &quot;plgr&quot;: the PLGrid Forge group with DeepSeek and Gemma" width="700">
@@ -753,7 +758,7 @@ shown in full.
 #### 3.2e. Choose the model
 
 Expected result: the window **Connected to PLGrid Forge (Cyfronet)** with the
-two models, and a message in the corner *PLGrid Forge (Cyfronet) connected*.
+PLGrid models (two or three; the screenshot shows two), and a message in the corner *PLGrid Forge (Cyfronet) connected*.
 Keep **DeepSeek V4.1 Flash (PLGrid)** ticked and click **Continue**.
 
 ![Connected to PLGrid Forge (Cyfronet): DeepSeek V4.1 Flash (PLGrid) ticked, Gemma 4 31B (PLGrid) below, and the message "PLGrid Forge (Cyfronet) connected"](images/02-key-14-connected.png)

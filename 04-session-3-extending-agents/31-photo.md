@@ -9,7 +9,7 @@ You will read the time on a street clock and measure its dial, using a public
 photo from Wikimedia Commons:
 [Robbins NC Clock](https://commons.wikimedia.org/wiki/File:Robbins_NC_Clock.jpg),
 photo by Jayron32, licence CC BY-SA 4.0. You download an unchanged copy from
-this course's
+this training's
 [GitHub release](https://github.com/grzanka/agentic-research-2026-12/releases/tag/data-gig-meteo-2006-2026),
 so that the whole class does not download it from Wikimedia at the same time.
 
@@ -100,7 +100,7 @@ measurement with its reference, a range and a marked image.
 
 ### A3. Prepare the tools
 
-Start a new session (**+** or **Ctrl+T**), so that the agent reads
+Start a new session (**+** or **Ctrl+T**; macOS: **Cmd+T**), so that the agent reads
 `AGENTS.md`. Then:
 
 ```text

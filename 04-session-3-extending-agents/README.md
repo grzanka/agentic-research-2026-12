@@ -1,8 +1,9 @@
 # Session 3 · 15:15–16:00 · Extending agents
 
 Multimodality, skills and paid tools compared with the free opencode + llmlab
-setup, followed by questions and answers. Each exercise runs in its own new
-project folder ([how to create one](../01-getting-started/03-first-steps.md#create-a-project-folder)).
+setup, followed by questions and answers. Exercise 3.1 runs in its own new
+project folder ([how to create one](../01-getting-started/03-first-steps.md#create-a-project-folder));
+Exercise 3.2 continues in `research-wiki`.
 
 | # | Exercise | What you learn |
 |---|---|---|

@@ -202,6 +202,7 @@ Useful keys and commands in the text box (type `/` to see them all):
 |---|---|---|
 | DeepSeek V4.1 Flash (PLGrid) | `deepseek-ai/DeepSeek-V4.1-Flash` | Default. Fast, large context, good at agentic work. **Only some grants can use it.** |
 | Gemma 4 31B (PLGrid) | `google/gemma-4-31B` | Fallback. Also used for the short session titles. |
+| DeepSeek V4.1 Flash 1017 (PLGrid, backup) | `deepseek-ai/DeepSeek-V4.1-Flash-1017` | Backup. Use it only when the trainers ask. |
 
 If you see the error *"not available for grant 'N'"*, the grant behind your key cannot use the
 default model. Pick **Gemma 4 31B (PLGrid)** in the model list, or ask the PLGrid
@@ -209,8 +210,8 @@ Helpdesk for access.
 
 > [!IMPORTANT]
 > The model list also contains free models run by opencode, among them a
-> **DeepSeek V4.1 Flash** without "(PLGrid)". Use only the models that end with
-> **(PLGrid)**.
+> **DeepSeek V4.1 Flash** without "(PLGrid)". Use only the models in the group
+> **PLGrid Forge (Cyfronet)**: their names contain **(PLGrid**.
 
 Only use models marked **FC** (function calling) on <https://llmlab.plgrid.pl>.
 An agent needs function calling to run commands and edit files.

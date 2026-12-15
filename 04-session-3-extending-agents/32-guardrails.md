@@ -85,7 +85,7 @@ Run it, and show me its output. Do not fix anything yet.
 ```
 
 Expected result: a script, a run, and a list of problems. Most wikis have a
-few after Exercises 2.4, 4.1 and 4.2: a page missing from the index, a link to a page
+few after Exercises 2.4 and 4.1 (and 4.2, if you did it): a page missing from the index, a link to a page
 that was never written. If it prints "wiki OK" at once, break a rule on
 purpose (B4) to see that the check works.
 
