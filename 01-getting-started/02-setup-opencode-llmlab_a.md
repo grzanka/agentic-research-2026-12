@@ -80,7 +80,15 @@ Something went wrong (SmartScreen, a blocked file, a missing library)? See
 ### Windows
 
 Press the **Windows** key, type `PowerShell`, press **Enter** (not as
-administrator). Paste this command and press **Enter** (PowerShell):
+administrator).
+
+> [!WARNING]
+> Do **not** open **Command Prompt** (`cmd`), the old terminal of Windows.
+> The command below works only in PowerShell. Check the start of the line
+> where you type: PowerShell shows `PS C:\Users\yourname>`, Command Prompt
+> shows `C:\Users\yourname>` without `PS`.
+
+Paste this command and press **Enter** (PowerShell):
 
 ```powershell
 irm https://raw.githubusercontent.com/grzanka/agentic-research-2026-12/main/01-getting-started/scripts/setup-windows.ps1 | iex
@@ -128,6 +136,10 @@ Windows and Linux: a few steps marked `==>`, green `OK:` lines, and at the end
 `==> Done` with the next steps.
 
 <!-- TODO screenshot: the Windows script run in PowerShell, ending with ==> Done (and the same on Linux) -->
+
+*'irm' is not recognized as an internal or external command*? You are in
+Command Prompt, not PowerShell. Close it, open PowerShell as above, and paste
+the command again.
 
 A red `PROBLEM:` line, *running scripts is disabled*, or a warning from your
 antivirus (common on laptops managed by your institution)? Do stages 2 and 3 of
