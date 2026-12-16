@@ -183,4 +183,4 @@ colleague, or you.
 
 ---
 
-← Previous: [Exercise 3.1](31-photo.md) · [Overview](README.md) · Next: [Exercise 4.1 →](../05-after-the-training/41-registry.md)
+← Previous: [Exercise 3.1](31-photo.md) · [Overview](README.md) · Next: [Best practices to take home →](../05-after-the-training/40-best-practices.md)

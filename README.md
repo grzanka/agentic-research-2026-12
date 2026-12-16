@@ -82,6 +82,7 @@ The folders are numbered in the order you use them.
    [3.1 Measuring a photo](04-session-3-extending-agents/31-photo.md) ·
    [3.2 Rules that run](04-session-3-extending-agents/32-guardrails.md)
 5. [`05-after-the-training/`](05-after-the-training/README.md) — after the training:
+   [Best practices to take home](05-after-the-training/40-best-practices.md) ([slides](05-after-the-training/slides/tools-not-made-for-us.pptx)) ·
    [4.1 Facts with a source](05-after-the-training/41-registry.md) ·
    [4.2 A second opinion](05-after-the-training/42-second-opinion.md) ·
    [4.3 The agent interviews you](05-after-the-training/43-interview.md)

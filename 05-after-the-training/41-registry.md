@@ -194,4 +194,4 @@ request, as you know from [Exercise 1.4](../02-session-1-data-analysis/14-limits
 
 ---
 
-← Previous: [Exercise 3.2](../04-session-3-extending-agents/32-guardrails.md) · [Overview](README.md) · Next: [Exercise 4.2 →](42-second-opinion.md)
+← Previous: [Best practices to take home](40-best-practices.md) · [Overview](README.md) · Next: [Exercise 4.2 →](42-second-opinion.md)
